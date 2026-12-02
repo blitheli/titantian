@@ -78,7 +78,15 @@ assert.equal(pickEnglishVoice([{ lang: "zh-CN", localService: true, name: "Huihu
 
 const bank = JSON.parse(readFileSync(new URL("../src/data/words.json", import.meta.url), "utf8")) as {
   count: number
-  words: { id: string; word: string; meanings: string[]; accept: string[]; phonetic: string }[]
+  words: {
+    id: string
+    word: string
+    meanings: string[]
+    accept: string[]
+    phonetic: string
+    example?: string
+    exampleZh?: string
+  }[]
 }
 assert.ok(bank.count >= 1000, `词库只有 ${bank.count} 个`)
 assert.equal(bank.words.length, bank.count)
@@ -87,6 +95,8 @@ for (const word of bank.words) {
   assert.ok(word.id && word.word)
   assert.ok(word.meanings.length > 0, word.word)
   assert.ok(word.accept.length >= word.meanings.length, word.word)
+  assert.ok(typeof word.example === "string" && word.example.trim().length > 0, `缺例句: ${word.word}`)
+  assert.ok(typeof word.exampleZh === "string" && word.exampleZh.trim().length > 0, `缺中文例句: ${word.word}`)
   assert.ok(!ids.has(word.id), word.id)
   ids.add(word.id)
 }

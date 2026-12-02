@@ -1855,7 +1855,9 @@
         "状态",
         "州",
         "国家"
-      ]
+      ],
+      "example": "New York is a state.",
+      "exampleZh": "纽约是一个州。"
     },
     {
       "id": "never",
@@ -2205,7 +2207,9 @@
         "组",
         "群",
         "小组"
-      ]
+      ],
+      "example": "We work in a group.",
+      "exampleZh": "我们分组工作。"
     },
     {
       "id": "begin",
@@ -2383,7 +2387,9 @@
       "accept": [
         "也许",
         "可能"
-      ]
+      ],
+      "example": "It might rain today.",
+      "exampleZh": "今天可能会下雨。"
     },
     {
       "id": "show",
@@ -2426,7 +2432,9 @@
       "accept": [
         "反对",
         "靠着"
-      ]
+      ],
+      "example": "We played against them.",
+      "exampleZh": "我们和他们比赛。"
     },
     {
       "id": "place",
@@ -2451,7 +2459,9 @@
       ],
       "accept": [
         "这样的"
-      ]
+      ],
+      "example": "I have never seen such a dog.",
+      "exampleZh": "我从没见过这样的狗。"
     },
     {
       "id": "again",
@@ -2506,7 +2516,9 @@
       ],
       "accept": [
         "公司"
-      ]
+      ],
+      "example": "He works for a big company.",
+      "exampleZh": "他在一家大公司工作。"
     },
     {
       "id": "each",
@@ -2609,7 +2621,9 @@
       ],
       "accept": [
         "政府"
-      ]
+      ],
+      "example": "The government helps people.",
+      "exampleZh": "政府帮助人民。"
     },
     {
       "id": "run",
@@ -2668,7 +2682,9 @@
       "accept": [
         "离开",
         "关掉"
-      ]
+      ],
+      "example": "Turn the light off.",
+      "exampleZh": "把灯关掉。"
     },
     {
       "id": "always",
@@ -2748,7 +2764,9 @@
         "指",
         "点",
         "要点"
-      ]
+      ],
+      "example": "That is a good point.",
+      "exampleZh": "那是个好观点。"
     },
     {
       "id": "believe",
@@ -2777,7 +2795,9 @@
         "举行",
         "举办",
         "拿着"
-      ]
+      ],
+      "example": "Hold my hand, please.",
+      "exampleZh": "请握住我的手。"
     },
     {
       "id": "today",
@@ -2873,7 +2893,9 @@
         "大的",
         "巨大",
         "很大"
-      ]
+      ],
+      "example": "This room is very large.",
+      "exampleZh": "这个房间很大。"
     },
     {
       "id": "must",
@@ -2983,7 +3005,9 @@
         "区域",
         "面积"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "This is a quiet area.",
+      "exampleZh": "这是一个安静的区域。"
     },
     {
       "id": "national",
@@ -2997,7 +3021,9 @@
         "国家的",
         "国立的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "It is a national holiday.",
+      "exampleZh": "今天是国定假日。"
     },
     {
       "id": "money",
@@ -3064,7 +3090,9 @@
       "accept": [
         "月",
         "月份"
-      ]
+      ],
+      "example": "Next month is July.",
+      "exampleZh": "下个月是七月。"
     },
     {
       "id": "different",
@@ -3191,7 +3219,9 @@
       "accept": [
         "生意",
         "商业"
-      ]
+      ],
+      "example": "Her business is doing well.",
+      "exampleZh": "她的生意很好。"
     },
     {
       "id": "four",
@@ -3204,7 +3234,9 @@
       "accept": [
         "四",
         "四个"
-      ]
+      ],
+      "example": "I have four books.",
+      "exampleZh": "我有四本书。"
     },
     {
       "id": "side",
@@ -3217,7 +3249,9 @@
       "accept": [
         "一边",
         "旁边"
-      ]
+      ],
+      "example": "Sit on this side.",
+      "exampleZh": "坐这一边。"
     },
     {
       "id": "kind",
@@ -3382,7 +3416,9 @@
         "作准备",
         "抚养"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Schools provide free lunch.",
+      "exampleZh": "学校提供免费午餐。"
     },
     {
       "id": "service",
@@ -3401,7 +3437,9 @@
         "维修",
         "武装部队的",
         "服务性的"
-      ]
+      ],
+      "example": "Thank you for your service.",
+      "exampleZh": "谢谢你的服务。"
     },
     {
       "id": "around",
@@ -3581,7 +3619,9 @@
         "顺……排列",
         "行",
         "排队"
-      ]
+      ],
+      "example": "Draw a straight line.",
+      "exampleZh": "画一条直线。"
     },
     {
       "id": "end",
@@ -3597,7 +3637,9 @@
         "终点",
         "终结",
         "末尾"
-      ]
+      ],
+      "example": "The game will end soon.",
+      "exampleZh": "比赛很快就要结束了。"
     },
     {
       "id": "among",
@@ -3624,7 +3666,9 @@
         "曾经",
         "究竟"
       ],
-      "pos": "副词"
+      "pos": "副词",
+      "example": "Have you ever been there?",
+      "exampleZh": "你去过那里吗？"
     },
     {
       "id": "stand",
@@ -3757,7 +3801,9 @@
         "见面",
         "开会",
         "碰头"
-      ]
+      ],
+      "example": "Nice to meet you.",
+      "exampleZh": "很高兴认识你。"
     },
     {
       "id": "car",
@@ -3813,7 +3859,9 @@
         "包括",
         "把……算入"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "The price includes breakfast.",
+      "exampleZh": "价格包括早餐。"
     },
     {
       "id": "continue",
@@ -3831,7 +3879,9 @@
         "使继续",
         "使延长"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Please continue reading.",
+      "exampleZh": "请继续读。"
     },
     {
       "id": "set",
@@ -3849,7 +3899,9 @@
         "放",
         "安置",
         "凝固"
-      ]
+      ],
+      "example": "Set the table for dinner.",
+      "exampleZh": "摆好餐桌准备吃晚饭。"
     },
     {
       "id": "name",
@@ -3878,7 +3930,9 @@
         "五",
         "五个"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "There are five apples.",
+      "exampleZh": "有五个苹果。"
     },
     {
       "id": "once",
@@ -3917,7 +3971,9 @@
       ],
       "accept": [
         "最少"
-      ]
+      ],
+      "example": "At least try once.",
+      "exampleZh": "至少试一次。"
     },
     {
       "id": "president",
@@ -3932,7 +3988,9 @@
         "总裁",
         "主席"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "He is the class president.",
+      "exampleZh": "他是班长。"
     },
     {
       "id": "learn",
@@ -3965,7 +4023,9 @@
         "实数",
         "现实",
         "真正地"
-      ]
+      ],
+      "example": "This is a real problem.",
+      "exampleZh": "这是一个真正的问题。"
     },
     {
       "id": "change",
@@ -3980,7 +4040,9 @@
         "零钱",
         "变化",
         "更换"
-      ]
+      ],
+      "example": "We need to change the plan.",
+      "exampleZh": "我们需要改变计划。"
     },
     {
       "id": "team",
@@ -4030,7 +4092,9 @@
         "几个的",
         "一些的",
         "几个"
-      ]
+      ],
+      "example": "I have several friends.",
+      "exampleZh": "我有几个朋友。"
     },
     {
       "id": "idea",
@@ -4146,7 +4210,9 @@
         "带领",
         "领导",
         "带头"
-      ]
+      ],
+      "example": "You lead, I will follow.",
+      "exampleZh": "你带路，我跟着。"
     },
     {
       "id": "social",
@@ -4161,7 +4227,9 @@
         "社会的",
         "群居的",
         "联欢会"
-      ]
+      ],
+      "example": "We have a social studies class.",
+      "exampleZh": "我们有社会课。"
     },
     {
       "id": "understand",
@@ -4193,7 +4261,9 @@
         "是否",
         "不论",
         "两个中的哪一个"
-      ]
+      ],
+      "example": "I do not know whether to go.",
+      "exampleZh": "我不知道去不去。"
     },
     {
       "id": "watch",
@@ -4239,7 +4309,9 @@
         "沿行",
         "接着",
         "追随"
-      ]
+      ],
+      "example": "Follow me, please.",
+      "exampleZh": "请跟着我。"
     },
     {
       "id": "parent",
@@ -4251,7 +4323,9 @@
       "accept": [
         "父或母",
         "家长"
-      ]
+      ],
+      "example": "A parent loves their child.",
+      "exampleZh": "父母爱自己的孩子。"
     },
     {
       "id": "stop",
@@ -4311,7 +4385,9 @@
         "创造",
         "建造"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Artists create beautiful works.",
+      "exampleZh": "艺术家创造美丽的作品。"
     },
     {
       "id": "public",
@@ -4328,7 +4404,9 @@
         "民众",
         "公众的",
         "公共的"
-      ]
+      ],
+      "example": "The park is open to the public.",
+      "exampleZh": "公园对公众开放。"
     },
     {
       "id": "already",
@@ -4390,7 +4468,9 @@
         "平坦的",
         "弄平",
         "夷平"
-      ]
+      ],
+      "example": "What is your English level?",
+      "exampleZh": "你的英语水平怎么样？"
     },
     {
       "id": "allow",
@@ -4408,7 +4488,9 @@
         "容许",
         "猜想"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Parents allow me to go out.",
+      "exampleZh": "父母允许我出去。"
     },
     {
       "id": "add",
@@ -4426,7 +4508,9 @@
         "做加法",
         "积累而成"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Add sugar to the tea.",
+      "exampleZh": "往茶里加糖。"
     },
     {
       "id": "office",
@@ -4714,7 +4798,9 @@
         "消沉的",
         "低下地",
         "谦卑地"
-      ]
+      ],
+      "example": "The price is very low.",
+      "exampleZh": "价格很低。"
     },
     {
       "id": "win",
@@ -4741,7 +4827,9 @@
       "accept": [
         "研究",
         "调查"
-      ]
+      ],
+      "example": "We do research at school.",
+      "exampleZh": "我们在学校做研究。"
     },
     {
       "id": "girl",
@@ -4798,7 +4886,9 @@
         "他自己",
         "他亲自"
       ],
-      "pos": "代词"
+      "pos": "代词",
+      "example": "He did it himself.",
+      "exampleZh": "他自己做的。"
     },
     {
       "id": "moment",
@@ -4812,7 +4902,9 @@
         "片刻",
         "瞬间"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Wait a moment, please.",
+      "exampleZh": "请等一下。"
     },
     {
       "id": "air",
@@ -4829,7 +4921,9 @@
         "旋律",
         "晾",
         "使通风"
-      ]
+      ],
+      "example": "The air is fresh today.",
+      "exampleZh": "今天的空气很新鲜。"
     },
     {
       "id": "force",
@@ -4846,7 +4940,9 @@
         "武力",
         "强迫",
         "强夺"
-      ]
+      ],
+      "example": "Push with more force.",
+      "exampleZh": "用更大的力推。"
     },
     {
       "id": "offer",
@@ -4864,7 +4960,9 @@
         "提供",
         "出现",
         "献祭"
-      ]
+      ],
+      "example": "They offer free help.",
+      "exampleZh": "他们提供免费帮助。"
     },
     {
       "id": "enough",
@@ -4893,7 +4991,9 @@
         "教育",
         "训练"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Education is very important.",
+      "exampleZh": "教育很重要。"
     },
     {
       "id": "across",
@@ -5037,7 +5137,9 @@
         "变老",
         "成熟",
         "时代"
-      ]
+      ],
+      "example": "What is your age?",
+      "exampleZh": "你多大了？"
     },
     {
       "id": "policy",
@@ -5051,7 +5153,9 @@
         "政策",
         "方针"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "School has a new policy.",
+      "exampleZh": "学校有了新政策。"
     },
     {
       "id": "everything",
@@ -5110,7 +5214,9 @@
         "考虑",
         "思考"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Please consider my idea.",
+      "exampleZh": "请考虑我的意见。"
     },
     {
       "id": "appear",
@@ -5124,7 +5230,9 @@
         "出现",
         "显得"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Stars appear at night.",
+      "exampleZh": "星星在晚上出现。"
     },
     {
       "id": "buy",
@@ -5168,7 +5276,9 @@
         "人类",
         "人类的",
         "似人类的"
-      ]
+      ],
+      "example": "Every human needs water.",
+      "exampleZh": "每个人都需要水。"
     },
     {
       "id": "wait",
@@ -5205,7 +5315,9 @@
         "服役",
         "发球",
         "轮到发球"
-      ]
+      ],
+      "example": "Waiters serve food to guests.",
+      "exampleZh": "服务员给客人上菜。"
     },
     {
       "id": "market",
@@ -5263,7 +5375,9 @@
         "寄信",
         "派人",
         "上升运动"
-      ]
+      ],
+      "example": "Please send me a message.",
+      "exampleZh": "请给我发一条消息。"
     },
     {
       "id": "expect",
@@ -5277,7 +5391,9 @@
         "预期",
         "盼望"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "I expect good news.",
+      "exampleZh": "我期待好消息。"
     },
     {
       "id": "sense",
@@ -5292,7 +5408,9 @@
         "感应",
         "感觉",
         "觉察"
-      ]
+      ],
+      "example": "Use your common sense.",
+      "exampleZh": "用常识想一想。"
     },
     {
       "id": "build",
@@ -5395,7 +5513,9 @@
         "学院",
         "大学"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "She wants to go to college.",
+      "exampleZh": "她想上大学。"
     },
     {
       "id": "interest",
@@ -5426,7 +5546,9 @@
       "accept": [
         "死亡"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Death is part of life.",
+      "exampleZh": "死亡是生命的一部分。"
     },
     {
       "id": "course",
@@ -5439,7 +5561,9 @@
       "accept": [
         "课程",
         "过程"
-      ]
+      ],
+      "example": "I take an English course.",
+      "exampleZh": "我上英语课。"
     },
     {
       "id": "someone",
@@ -5465,7 +5589,9 @@
       "accept": [
         "经历",
         "经验"
-      ]
+      ],
+      "example": "It was a good experience.",
+      "exampleZh": "那是一次很好的经历。"
     },
     {
       "id": "behind",
@@ -5495,7 +5621,9 @@
         "延伸",
         "到达",
         "达到"
-      ]
+      ],
+      "example": "We reach school at eight.",
+      "exampleZh": "我们八点到学校。"
     },
     {
       "id": "six",
@@ -5509,7 +5637,9 @@
         "六",
         "六个"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "I have six pencils.",
+      "exampleZh": "我有六支铅笔。"
     },
     {
       "id": "kill",
@@ -5526,7 +5656,9 @@
         "杀戮",
         "破坏",
         "杀死"
-      ]
+      ],
+      "example": "Too much sun can kill plants.",
+      "exampleZh": "烈日会晒死植物。"
     },
     {
       "id": "remain",
@@ -5540,7 +5672,9 @@
         "保持",
         "逗留"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Please remain seated.",
+      "exampleZh": "请保持就座。"
     },
     {
       "id": "suggest",
@@ -5554,7 +5688,9 @@
         "提议",
         "建议"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "I suggest we leave early.",
+      "exampleZh": "我建议我们早点走。"
     },
     {
       "id": "class",
@@ -5585,7 +5721,9 @@
         "控制",
         "管理",
         "操纵"
-      ]
+      ],
+      "example": "Control your voice in class.",
+      "exampleZh": "在课堂上控制好你的声音。"
     },
     {
       "id": "raise",
@@ -5602,7 +5740,9 @@
         "高地",
         "升起",
         "举起"
-      ]
+      ],
+      "example": "Raise your hand, please.",
+      "exampleZh": "请举手。"
     },
     {
       "id": "care",
@@ -5691,7 +5831,9 @@
         "使上场",
         "田间的",
         "野生的"
-      ]
+      ],
+      "example": "Cows are in the field.",
+      "exampleZh": "牛在田里。"
     },
     {
       "id": "else",
@@ -5708,7 +5850,9 @@
         "其他的",
         "另外",
         "否则"
-      ]
+      ],
+      "example": "What else do you need?",
+      "exampleZh": "你还需要什么？"
     },
     {
       "id": "pass",
@@ -5725,7 +5869,9 @@
         "要隘",
         "越过",
         "变化"
-      ]
+      ],
+      "example": "Please pass the salt.",
+      "exampleZh": "请把盐递过来。"
     },
     {
       "id": "sell",
@@ -5767,7 +5913,9 @@
         "需要",
         "命令"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "This job requires hard work.",
+      "exampleZh": "这份工作需要努力。"
     },
     {
       "id": "along",
@@ -5792,7 +5940,9 @@
       "accept": [
         "发展"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "City development is fast.",
+      "exampleZh": "城市发展很快。"
     },
     {
       "id": "themselves",
@@ -5806,7 +5956,9 @@
         "他们自己",
         "她们自己"
       ],
-      "pos": "代词"
+      "pos": "代词",
+      "example": "They did it themselves.",
+      "exampleZh": "他们自己做这件事。"
     },
     {
       "id": "report",
@@ -5823,7 +5975,9 @@
         "报道",
         "汇报",
         "写报道"
-      ]
+      ],
+      "example": "Write a short report.",
+      "exampleZh": "写一份简短的报告。"
     },
     {
       "id": "role",
@@ -5837,7 +5991,9 @@
         "角色",
         "职责"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "She plays an important role.",
+      "exampleZh": "她扮演重要角色。"
     },
     {
       "id": "effort",
@@ -5931,7 +6087,9 @@
         "吸毒",
         "使服麻醉药",
         "使麻木"
-      ]
+      ],
+      "example": "Take this drug after meals.",
+      "exampleZh": "饭后吃这种药。"
     },
     {
       "id": "leader",
@@ -5945,7 +6103,9 @@
         "领导者",
         "社论"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "He is our team leader.",
+      "exampleZh": "他是我们队的队长。"
     },
     {
       "id": "light",
@@ -6014,7 +6174,9 @@
         "全体",
         "所有的",
         "完整的"
-      ]
+      ],
+      "example": "I ate the whole cake.",
+      "exampleZh": "我把整个蛋糕都吃了。"
     },
     {
       "id": "police",
@@ -6046,7 +6208,9 @@
       "accept": [
         "介意",
         "头脑"
-      ]
+      ],
+      "example": "Do you mind the noise?",
+      "exampleZh": "你介意这噪音吗？"
     },
     {
       "id": "pull",
@@ -6059,7 +6223,9 @@
       "accept": [
         "拉",
         "拖"
-      ]
+      ],
+      "example": "Pull the door open.",
+      "exampleZh": "把门拉开。"
     },
     {
       "id": "return",
@@ -6140,7 +6306,9 @@
         "解释",
         "说明"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Can you explain this word?",
+      "exampleZh": "你能解释这个词吗？"
     },
     {
       "id": "son",
@@ -6186,7 +6354,9 @@
         "使发达",
         "生长"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Children develop quickly.",
+      "exampleZh": "孩子们成长得很快。"
     },
     {
       "id": "carry",
@@ -6328,7 +6498,9 @@
         "不同",
         "差异"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "What is the difference?",
+      "exampleZh": "有什么区别？"
     },
     {
       "id": "receive",
@@ -6344,7 +6516,9 @@
         "接到",
         "会客"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "I receive a letter today.",
+      "exampleZh": "我今天收到一封信。"
     },
     {
       "id": "thank",
@@ -6374,7 +6548,9 @@
         "价格",
         "评价",
         "估价"
-      ]
+      ],
+      "example": "Honesty has great value.",
+      "exampleZh": "诚实很有价值。"
     },
     {
       "id": "international",
@@ -6387,7 +6563,9 @@
       "accept": [
         "国际的",
         "国别设定"
-      ]
+      ],
+      "example": "English is an international language.",
+      "exampleZh": "英语是一门国际语言。"
     },
     {
       "id": "building",
@@ -6401,7 +6579,9 @@
         "建筑物",
         "建筑"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "That building is very tall.",
+      "exampleZh": "那栋楼很高。"
     },
     {
       "id": "action",
@@ -6416,7 +6596,9 @@
         "行动",
         "活动",
         "对……起诉"
-      ]
+      ],
+      "example": "Actions speak louder than words.",
+      "exampleZh": "行动胜于言语。"
     },
     {
       "id": "full",
@@ -6449,7 +6631,9 @@
         "作模型用的",
         "做模型",
         "做模特儿"
-      ]
+      ],
+      "example": "This is a model plane.",
+      "exampleZh": "这是一架模型飞机。"
     },
     {
       "id": "join",
@@ -6483,7 +6667,9 @@
         "给……调味",
         "使成熟",
         "变干燥"
-      ]
+      ],
+      "example": "Spring is my favorite season.",
+      "exampleZh": "春天是我最喜欢的季节。"
     },
     {
       "id": "society",
@@ -6497,7 +6683,9 @@
         "社会",
         "社交界"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We live in a modern society.",
+      "exampleZh": "我们生活在现代社会。"
     },
     {
       "id": "director",
@@ -6511,7 +6699,9 @@
         "主管",
         "导演"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "She is the school director.",
+      "exampleZh": "她是校长。"
     },
     {
       "id": "position",
@@ -6528,7 +6718,9 @@
         "地位",
         "安置",
         "决定……的位置"
-      ]
+      ],
+      "example": "What is your position on the team?",
+      "exampleZh": "你在队里是什么位置？"
     },
     {
       "id": "agree",
@@ -6556,7 +6748,9 @@
         "尤其",
         "特别"
       ],
-      "pos": "副词"
+      "pos": "副词",
+      "example": "I like fruit, especially apples.",
+      "exampleZh": "我喜欢水果，尤其是苹果。"
     },
     {
       "id": "record",
@@ -6573,7 +6767,9 @@
         "履历",
         "记载",
         "录音"
-      ]
+      ],
+      "example": "She broke the world record.",
+      "exampleZh": "她打破了世界纪录。"
     },
     {
       "id": "pick",
@@ -6590,7 +6786,9 @@
         "选择",
         "摘",
         "掘"
-      ]
+      ],
+      "example": "Pick a card from the box.",
+      "exampleZh": "从盒子里抽一张牌。"
     },
     {
       "id": "wear",
@@ -6660,7 +6858,9 @@
         "隔开",
         "分隔",
         "留间隔"
-      ]
+      ],
+      "example": "There is little space left.",
+      "exampleZh": "剩下的空间很少。"
     },
     {
       "id": "ground",
@@ -6679,7 +6879,9 @@
         "地面上的",
         "放在地上",
         "使搁浅"
-      ]
+      ],
+      "example": "The ball is on the ground.",
+      "exampleZh": "球在地上。"
     },
     {
       "id": "form",
@@ -6697,7 +6899,9 @@
         "形成",
         "排列",
         "表单"
-      ]
+      ],
+      "example": "Fill in this form, please.",
+      "exampleZh": "请填写这张表格。"
     },
     {
       "id": "whose",
@@ -6709,7 +6913,9 @@
       "accept": [
         "谁的"
       ],
-      "pos": "代词"
+      "pos": "代词",
+      "example": "Whose book is this?",
+      "exampleZh": "这是谁的书？"
     },
     {
       "id": "everyone",
@@ -6741,7 +6947,9 @@
         "连接",
         "结合",
         "成婚"
-      ]
+      ],
+      "example": "A couple walked in the park.",
+      "exampleZh": "一对夫妇在公园里散步。"
     },
     {
       "id": "hit",
@@ -6757,7 +6965,9 @@
         "打",
         "打中",
         "碰撞"
-      ]
+      ],
+      "example": "The ball hit the wall.",
+      "exampleZh": "球打中了墙。"
     },
     {
       "id": "activity",
@@ -6771,7 +6981,9 @@
         "活动",
         "行动"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Reading is a good activity.",
+      "exampleZh": "阅读是一项好活动。"
     },
     {
       "id": "star",
@@ -6783,7 +6995,9 @@
       "accept": [
         "星星",
         "明星"
-      ]
+      ],
+      "example": "I see a bright star.",
+      "exampleZh": "我看到一颗明亮的星星。"
     },
     {
       "id": "table",
@@ -6794,7 +7008,9 @@
       ],
       "accept": [
         "桌子"
-      ]
+      ],
+      "example": "The book is on the table.",
+      "exampleZh": "书在桌子上。"
     },
     {
       "id": "produce",
@@ -6812,7 +7028,9 @@
         "产生",
         "生产",
         "制造"
-      ]
+      ],
+      "example": "Farms produce food for us.",
+      "exampleZh": "农场为我们生产食物。"
     },
     {
       "id": "eat",
@@ -6861,7 +7079,9 @@
         "使融化成油状",
         "加燃油",
         "融化"
-      ]
+      ],
+      "example": "Cook with a little oil.",
+      "exampleZh": "用一点油做饭。"
     },
     {
       "id": "half",
@@ -6880,7 +7100,9 @@
         "不完全的",
         "一半地",
         "部分地"
-      ]
+      ],
+      "example": "I ate half the apple.",
+      "exampleZh": "我吃了半个苹果。"
     },
     {
       "id": "situation",
@@ -6894,7 +7116,9 @@
         "情形",
         "境遇"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The situation is getting better.",
+      "exampleZh": "情况正在好转。"
     },
     {
       "id": "easy",
@@ -6939,7 +7163,9 @@
         "勤劳",
         "工业"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Shanghai has a big industry.",
+      "exampleZh": "上海工业发达。"
     },
     {
       "id": "street",
@@ -6971,7 +7197,9 @@
         "它本身",
         "它自己"
       ],
-      "pos": "代词"
+      "pos": "代词",
+      "example": "The door opened by itself.",
+      "exampleZh": "门自己开了。"
     },
     {
       "id": "phone",
@@ -7017,7 +7245,9 @@
         "封面",
         "覆盖",
         "掩饰"
-      ]
+      ],
+      "example": "Cover the pot with a lid.",
+      "exampleZh": "用盖子盖住锅。"
     },
     {
       "id": "quite",
@@ -7099,7 +7329,9 @@
         "修补",
         "修理",
         "吃零食"
-      ]
+      ],
+      "example": "Give me a piece of cake.",
+      "exampleZh": "给我一块蛋糕。"
     },
     {
       "id": "land",
@@ -7118,7 +7350,9 @@
         "登岸",
         "使上岸",
         "使登陆"
-      ]
+      ],
+      "example": "China has much land.",
+      "exampleZh": "中国土地辽阔。"
     },
     {
       "id": "recent",
@@ -7132,7 +7366,9 @@
         "最近的",
         "近代的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "This is recent news.",
+      "exampleZh": "这是最近的新闻。"
     },
     {
       "id": "describe",
@@ -7146,7 +7382,9 @@
         "描述",
         "描绘"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Describe your hometown.",
+      "exampleZh": "描述一下你的家乡。"
     },
     {
       "id": "doctor",
@@ -7178,7 +7416,9 @@
         "墙的",
         "给……建墙",
         "禁闭"
-      ]
+      ],
+      "example": "There is a map on the wall.",
+      "exampleZh": "墙上有一张地图。"
     },
     {
       "id": "patient",
@@ -7268,7 +7508,9 @@
         "确定的",
         "某一个的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "I am certain about the answer.",
+      "exampleZh": "我对答案很确定。"
     },
     {
       "id": "north",
@@ -7287,7 +7529,9 @@
         "北方的",
         "向北方",
         "在北方"
-      ]
+      ],
+      "example": "Beijing is in the north.",
+      "exampleZh": "北京在北方。"
     },
     {
       "id": "personal",
@@ -7301,7 +7545,9 @@
         "私人的",
         "涉及隐私的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "This is my personal diary.",
+      "exampleZh": "这是我的私人日记。"
     },
     {
       "id": "third",
@@ -7331,7 +7577,9 @@
         "技术",
         "工业技术"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Technology changes our lives.",
+      "exampleZh": "科技改变我们的生活。"
     },
     {
       "id": "catch",
@@ -7365,7 +7613,9 @@
         "以步测量",
         "跨步",
         "轻快地走"
-      ]
+      ],
+      "example": "Take one step at a time.",
+      "exampleZh": "一步一步来。"
     },
     {
       "id": "baby",
@@ -7407,7 +7657,9 @@
         "注意",
         "注意力"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Pay attention in class.",
+      "exampleZh": "上课要注意听讲。"
     },
     {
       "id": "draw",
@@ -7481,7 +7733,9 @@
         "几乎",
         "密切地"
       ],
-      "pos": "副词"
+      "pos": "副词",
+      "example": "It is nearly eight o'clock.",
+      "exampleZh": "快八点了。"
     },
     {
       "id": "choose",
@@ -7512,7 +7766,9 @@
         "目标",
         "引起",
         "使产生"
-      ]
+      ],
+      "example": "What caused the fire?",
+      "exampleZh": "什么引起了火灾？"
     },
     {
       "id": "hair",
@@ -7542,7 +7798,9 @@
         "世纪",
         "百年"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We live in the twenty-first century.",
+      "exampleZh": "我们生活在二十一世纪。"
     },
     {
       "id": "window",
@@ -7620,7 +7878,9 @@
         "修养",
         "耕种",
         "培养"
-      ]
+      ],
+      "example": "China has a long culture.",
+      "exampleZh": "中国有悠久的文化。"
     },
     {
       "id": "chance",
@@ -7669,7 +7929,9 @@
         "精力",
         "精神"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Eat well for more energy.",
+      "exampleZh": "吃好才有精力。"
     },
     {
       "id": "period",
@@ -7688,7 +7950,9 @@
         "过去某段时期的",
         "就是这话",
         "就是这么回事"
-      ]
+      ],
+      "example": "We have a break period.",
+      "exampleZh": "我们有一段休息时间。"
     },
     {
       "id": "summer",
@@ -7705,7 +7969,9 @@
         "全盛时期",
         "避暑",
         "过夏天"
-      ]
+      ],
+      "example": "Summer is very hot here.",
+      "exampleZh": "这里的夏天很热。"
     },
     {
       "id": "hundred",
@@ -7723,7 +7989,9 @@
         "百个",
         "一百的",
         "许多的"
-      ]
+      ],
+      "example": "One hundred students came.",
+      "exampleZh": "一百名学生来了。"
     },
     {
       "id": "available",
@@ -7737,7 +8005,9 @@
         "可利用的",
         "可获得的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "Tickets are still available.",
+      "exampleZh": "票还有。"
     },
     {
       "id": "plant",
@@ -7754,7 +8024,9 @@
         "作物",
         "种植",
         "栽培"
-      ]
+      ],
+      "example": "Water the plant every day.",
+      "exampleZh": "每天给植物浇水。"
     },
     {
       "id": "term",
@@ -7771,7 +8043,9 @@
         "专有名词",
         "称",
         "呼"
-      ]
+      ],
+      "example": "Learn new terms in science.",
+      "exampleZh": "在科学课上学新术语。"
     },
     {
       "id": "short",
@@ -7824,7 +8098,9 @@
         "条件",
         "使健康",
         "以……为条件"
-      ]
+      ],
+      "example": "The car is in good condition.",
+      "exampleZh": "这辆车状况良好。"
     },
     {
       "id": "choice",
@@ -7861,7 +8137,9 @@
         "一个",
         "单打",
         "选出"
-      ]
+      ],
+      "example": "I did not hear a single word.",
+      "exampleZh": "我一个字也没听到。"
     },
     {
       "id": "rule",
@@ -7913,7 +8191,9 @@
         "南的",
         "向南的",
         "在南方"
-      ]
+      ],
+      "example": "Guangzhou is in the south.",
+      "exampleZh": "广州在南方。"
     },
     {
       "id": "husband",
@@ -7950,7 +8230,9 @@
         "铺地板",
         "打倒",
         "地面"
-      ]
+      ],
+      "example": "My room is on the third floor.",
+      "exampleZh": "我的房间在三楼。"
     },
     {
       "id": "population",
@@ -7964,7 +8246,9 @@
         "人口",
         "人口数"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "China has a large population.",
+      "exampleZh": "中国人口很多。"
     },
     {
       "id": "medical",
@@ -7981,7 +8265,9 @@
         "体格检查",
         "医学的",
         "内科的"
-      ]
+      ],
+      "example": "She needs medical help.",
+      "exampleZh": "她需要医疗帮助。"
     },
     {
       "id": "hospital",
@@ -8011,7 +8297,9 @@
         "礼拜",
         "使人接受宗教仪式",
         "教堂的"
-      ]
+      ],
+      "example": "They go to church on Sunday.",
+      "exampleZh": "他们星期天去教堂。"
     },
     {
       "id": "close",
@@ -8046,7 +8334,9 @@
         "危险",
         "冒……的危险",
         "冒险干"
-      ]
+      ],
+      "example": "Smoking is a health risk.",
+      "exampleZh": "吸烟有害健康。"
     },
     {
       "id": "thousand",
@@ -8063,7 +8353,9 @@
         "成千的",
         "许多的",
         "许许多多"
-      ]
+      ],
+      "example": "It costs two thousand yuan.",
+      "exampleZh": "它要两千元。"
     },
     {
       "id": "fire",
@@ -8082,7 +8374,9 @@
         "烧制",
         "着火",
         "烧火"
-      ]
+      ],
+      "example": "Do not play with fire.",
+      "exampleZh": "不要玩火。"
     },
     {
       "id": "future",
@@ -8144,7 +8438,9 @@
         "增进",
         "加大",
         "繁殖"
-      ]
+      ],
+      "example": "We increase our effort.",
+      "exampleZh": "我们加大努力。"
     },
     {
       "id": "myself",
@@ -8158,7 +8454,9 @@
         "我自己",
         "我亲自"
       ],
-      "pos": "代词"
+      "pos": "代词",
+      "example": "I did it by myself.",
+      "exampleZh": "我自己做的。"
     },
     {
       "id": "bank",
@@ -8194,7 +8492,9 @@
         "向西的",
         "向西",
         "自西方"
-      ]
+      ],
+      "example": "The sun sets in the west.",
+      "exampleZh": "太阳从西边落下。"
     },
     {
       "id": "sport",
@@ -8206,7 +8506,9 @@
       "accept": [
         "运动",
         "体育运动"
-      ]
+      ],
+      "example": "Basketball is a popular sport.",
+      "exampleZh": "篮球是一项受欢迎的运动。"
     },
     {
       "id": "board",
@@ -8224,7 +8526,9 @@
         "乘船",
         "供膳食",
         "搭伙"
-      ]
+      ],
+      "example": "He wrote on the board.",
+      "exampleZh": "他在黑板上写字。"
     },
     {
       "id": "officer",
@@ -8240,7 +8544,9 @@
         "主管",
         "指挥",
         "官员"
-      ]
+      ],
+      "example": "The police officer helped us.",
+      "exampleZh": "警察帮助了我们。"
     },
     {
       "id": "private",
@@ -8257,7 +8563,9 @@
         "秘密的",
         "士兵",
         "隐士"
-      ]
+      ],
+      "example": "This is a private letter.",
+      "exampleZh": "这是一封私人信件。"
     },
     {
       "id": "rest",
@@ -8291,7 +8599,9 @@
         "应付",
         "分配",
         "发牌"
-      ]
+      ],
+      "example": "It is a good deal.",
+      "exampleZh": "这笔交易很划算。"
     },
     {
       "id": "fight",
@@ -8306,7 +8616,9 @@
         "打架",
         "争吵",
         "对抗"
-      ]
+      ],
+      "example": "Do not fight with your brother.",
+      "exampleZh": "不要和你弟弟打架。"
     },
     {
       "id": "throw",
@@ -8324,7 +8636,9 @@
         "丢",
         "投掷",
         "掷骰子"
-      ]
+      ],
+      "example": "Throw the ball to me.",
+      "exampleZh": "把球扔给我。"
     },
     {
       "id": "top",
@@ -8342,7 +8656,9 @@
         "最高的",
         "顶上的",
         "加以顶"
-      ]
+      ],
+      "example": "Put the book on top.",
+      "exampleZh": "把书放在最上面。"
     },
     {
       "id": "past",
@@ -8381,7 +8697,9 @@
         "提供宿处",
         "栽种",
         "形成坚实的一层"
-      ]
+      ],
+      "example": "I go to bed at ten.",
+      "exampleZh": "我十点睡觉。"
     },
     {
       "id": "order",
@@ -8421,7 +8739,9 @@
         "充满",
         "变得沉重",
         "满足"
-      ]
+      ],
+      "example": "Fill the cup with water.",
+      "exampleZh": "把杯子装满水。"
     },
     {
       "id": "foreign",
@@ -8435,7 +8755,9 @@
         "外国的",
         "外交的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "She speaks a foreign language.",
+      "exampleZh": "她说一门外语。"
     },
     {
       "id": "drop",
@@ -8453,7 +8775,9 @@
         "放下",
         "掉下",
         "使滴下"
-      ]
+      ],
+      "example": "Do not drop the glass.",
+      "exampleZh": "别把玻璃杯摔了。"
     },
     {
       "id": "blood",
@@ -8470,7 +8794,9 @@
         "血统",
         "使出血",
         "用血涂"
-      ]
+      ],
+      "example": "Blood is red.",
+      "exampleZh": "血是红色的。"
     },
     {
       "id": "upon",
@@ -8484,7 +8810,9 @@
         "在……之上",
         "迫近"
       ],
-      "pos": "介词"
+      "pos": "介词",
+      "example": "Once upon a time…",
+      "exampleZh": "从前……"
     },
     {
       "id": "push",
@@ -8499,7 +8827,9 @@
         "推",
         "推动",
         "推进"
-      ]
+      ],
+      "example": "Push the door to open it.",
+      "exampleZh": "推开门。"
     },
     {
       "id": "nature",
@@ -8513,7 +8843,9 @@
         "自然",
         "大自然"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We should protect nature.",
+      "exampleZh": "我们应该保护大自然。"
     },
     {
       "id": "store",
@@ -8528,7 +8860,9 @@
         "商店",
         "贮藏",
         "储存"
-      ]
+      ],
+      "example": "I buy milk at the store.",
+      "exampleZh": "我在商店买牛奶。"
     },
     {
       "id": "sound",
@@ -8565,7 +8899,9 @@
         "笔记",
         "记录",
         "注解"
-      ]
+      ],
+      "example": "Take notes in class.",
+      "exampleZh": "上课做笔记。"
     },
     {
       "id": "fine",
@@ -8630,7 +8966,9 @@
         "参加",
         "进去"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Enter the room quietly.",
+      "exampleZh": "安静地进房间。"
     },
     {
       "id": "common",
@@ -8664,7 +9002,9 @@
         "均分",
         "分担",
         "分享"
-      ]
+      ],
+      "example": "Share the cake with friends.",
+      "exampleZh": "和朋友分蛋糕。"
     },
     {
       "id": "poor",
@@ -8677,7 +9017,9 @@
       "accept": [
         "穷的",
         "差的"
-      ]
+      ],
+      "example": "He is a poor student.",
+      "exampleZh": "他是个穷学生。"
     },
     {
       "id": "natural",
@@ -8692,7 +9034,9 @@
         "白痴",
         "自然的",
         "自然界的"
-      ]
+      ],
+      "example": "It is natural to feel nervous.",
+      "exampleZh": "紧张是自然的。"
     },
     {
       "id": "race",
@@ -8711,7 +9055,9 @@
         "竞赛",
         "与……赛跑",
         "使疾走"
-      ]
+      ],
+      "example": "They race to the finish line.",
+      "exampleZh": "他们冲向终点。"
     },
     {
       "id": "similar",
@@ -8726,7 +9072,9 @@
         "相似的",
         "类似的",
         "相似的东西"
-      ]
+      ],
+      "example": "Our ideas are similar.",
+      "exampleZh": "我们的想法相似。"
     },
     {
       "id": "hot",
@@ -8771,7 +9119,9 @@
         "死者",
         "完全地",
         "直接地"
-      ]
+      ],
+      "example": "The plant is dead.",
+      "exampleZh": "这株植物死了。"
     },
     {
       "id": "rise",
@@ -8789,7 +9139,9 @@
         "升起",
         "起身",
         "使飞起"
-      ]
+      ],
+      "example": "Prices rise every year.",
+      "exampleZh": "物价每年上涨。"
     },
     {
       "id": "animal",
@@ -8851,7 +9203,9 @@
         "向东的",
         "向东方",
         "朝东方"
-      ]
+      ],
+      "example": "Japan is east of China.",
+      "exampleZh": "日本在中国的东面。"
     },
     {
       "id": "seven",
@@ -8865,7 +9219,9 @@
         "七",
         "七个"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "A week has seven days.",
+      "exampleZh": "一周有七天。"
     },
     {
       "id": "save",
@@ -8900,7 +9256,9 @@
         "八",
         "八个"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "School starts at eight.",
+      "exampleZh": "学校八点开始上课。"
     },
     {
       "id": "treatment",
@@ -8914,7 +9272,9 @@
         "治疗",
         "待遇"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "He needs medical treatment.",
+      "exampleZh": "他需要治疗。"
     },
     {
       "id": "beyond",
@@ -8931,7 +9291,9 @@
         "在那一边",
         "在远处",
         "更远处"
-      ]
+      ],
+      "example": "The shop is beyond the bridge.",
+      "exampleZh": "商店在桥那边。"
     },
     {
       "id": "happy",
@@ -8964,7 +9326,9 @@
         "防卫",
         "保护"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Wear a hat to protect your skin.",
+      "exampleZh": "戴帽子保护皮肤。"
     },
     {
       "id": "lie",
@@ -9002,7 +9366,9 @@
         "上浆",
         "依大小排列",
         "可比拟"
-      ]
+      ],
+      "example": "What size shoes do you wear?",
+      "exampleZh": "你穿多大号的鞋？"
     },
     {
       "id": "dog",
@@ -9060,7 +9426,9 @@
         "想法",
         "思想"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "That is a good thought.",
+      "exampleZh": "那是个好想法。"
     },
     {
       "id": "list",
@@ -9077,7 +9445,9 @@
         "名单",
         "列出",
         "列于表上"
-      ]
+      ],
+      "example": "Make a list of books.",
+      "exampleZh": "列一份书单。"
     },
     {
       "id": "simple",
@@ -9112,7 +9482,9 @@
         "承认",
         "同意"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Please accept my thanks.",
+      "exampleZh": "请接受我的感谢。"
     },
     {
       "id": "answer",
@@ -9125,7 +9497,9 @@
       "accept": [
         "回答",
         "答案"
-      ]
+      ],
+      "example": "Answer the question, please.",
+      "exampleZh": "请回答问题。"
     },
     {
       "id": "left",
@@ -9172,7 +9546,9 @@
         "筹备",
         "预备"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Prepare for the test.",
+      "exampleZh": "为考试做准备。"
     },
     {
       "id": "disease",
@@ -9186,7 +9562,9 @@
         "疾病",
         "弊病"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Wash hands to stop disease.",
+      "exampleZh": "洗手预防疾病。"
     },
     {
       "id": "whatever",
@@ -9198,7 +9576,9 @@
       "accept": [
         "无论什么"
       ],
-      "pos": "代词"
+      "pos": "代词",
+      "example": "Do whatever you like.",
+      "exampleZh": "你想做什么就做什么。"
     },
     {
       "id": "success",
@@ -9247,7 +9627,9 @@
         "能力",
         "才干"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "She has the ability to sing.",
+      "exampleZh": "她有唱歌的能力。"
     },
     {
       "id": "degree",
@@ -9261,7 +9643,9 @@
         "程度",
         "度数"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Water freezes at zero degrees.",
+      "exampleZh": "水在零度结冰。"
     },
     {
       "id": "wonder",
@@ -9279,7 +9663,9 @@
         "想知道",
         "惊讶",
         "怀疑"
-      ]
+      ],
+      "example": "I wonder what time it is.",
+      "exampleZh": "我想知道几点了。"
     },
     {
       "id": "herself",
@@ -9293,7 +9679,9 @@
         "她自己",
         "她亲自"
       ],
-      "pos": "代词"
+      "pos": "代词",
+      "example": "She made it herself.",
+      "exampleZh": "她自己做的。"
     },
     {
       "id": "television",
@@ -9305,7 +9693,9 @@
       "accept": [
         "电视",
         "电视机"
-      ]
+      ],
+      "example": "We watch television at night.",
+      "exampleZh": "我们晚上看电视。"
     },
     {
       "id": "box",
@@ -9323,7 +9713,9 @@
         "装……入盒中",
         "装箱",
         "拳击"
-      ]
+      ],
+      "example": "Put toys in the box.",
+      "exampleZh": "把玩具放进盒子里。"
     },
     {
       "id": "pretty",
@@ -9337,7 +9729,9 @@
         "好看",
         "漂亮",
         "美丽"
-      ]
+      ],
+      "example": "The flowers are pretty.",
+      "exampleZh": "花儿很漂亮。"
     },
     {
       "id": "everybody",
@@ -9348,7 +9742,9 @@
       ],
       "accept": [
         "每个人"
-      ]
+      ],
+      "example": "Everybody is here now.",
+      "exampleZh": "大家现在都到了。"
     },
     {
       "id": "trade",
@@ -9366,7 +9762,9 @@
         "进行交易",
         "做买卖",
         "用……进行交换"
-      ]
+      ],
+      "example": "China does trade with many countries.",
+      "exampleZh": "中国与许多国家贸易。"
     },
     {
       "id": "lay",
@@ -9384,7 +9782,9 @@
         "下蛋",
         "打赌",
         "位置"
-      ]
+      ],
+      "example": "Lay the book on the desk.",
+      "exampleZh": "把书放在桌上。"
     },
     {
       "id": "general",
@@ -9402,7 +9802,9 @@
         "全面的",
         "大体的",
         "常规"
-      ]
+      ],
+      "example": "In general, I like school.",
+      "exampleZh": "总的来说，我喜欢学校。"
     },
     {
       "id": "feeling",
@@ -9419,7 +9821,9 @@
         "触觉",
         "有同情心的",
         "有感觉的"
-      ]
+      ],
+      "example": "I have a good feeling.",
+      "exampleZh": "我感觉很好。"
     },
     {
       "id": "standard",
@@ -9436,7 +9840,9 @@
         "规格",
         "标准的",
         "合规格的"
-      ]
+      ],
+      "example": "This is the gold standard.",
+      "exampleZh": "这是黄金标准。"
     },
     {
       "id": "message",
@@ -9522,7 +9928,9 @@
         "促进……的生长",
         "转寄",
         "向前地"
-      ]
+      ],
+      "example": "Move forward, please.",
+      "exampleZh": "请往前走。"
     },
     {
       "id": "present",
@@ -9573,7 +9981,9 @@
         "技术",
         "技巧"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Practice improves your skill.",
+      "exampleZh": "练习能提高你的技能。"
     },
     {
       "id": "sister",
@@ -9603,7 +10013,9 @@
         "操作",
         "动作"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The operation was successful.",
+      "exampleZh": "手术很成功。"
     },
     {
       "id": "compare",
@@ -9618,7 +10030,9 @@
         "比较",
         "比喻",
         "相比"
-      ]
+      ],
+      "example": "Compare the two pictures.",
+      "exampleZh": "比较这两幅图。"
     },
     {
       "id": "miss",
@@ -9654,7 +10068,9 @@
         "排序",
         "交往",
         "协调"
-      ]
+      ],
+      "example": "What sort of music do you like?",
+      "exampleZh": "你喜欢哪种音乐？"
     },
     {
       "id": "act",
@@ -9672,7 +10088,9 @@
         "表演",
         "扮演",
         "装作"
-      ]
+      ],
+      "example": "Act now, do not wait.",
+      "exampleZh": "现在就行动，别等。"
     },
     {
       "id": "ten",
@@ -9686,7 +10104,9 @@
         "十",
         "十个"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "I can count to ten.",
+      "exampleZh": "我能数到十。"
     },
     {
       "id": "knowledge",
@@ -9700,7 +10120,9 @@
         "知识",
         "学问"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Reading gives us knowledge.",
+      "exampleZh": "阅读给我们知识。"
     },
     {
       "id": "gun",
@@ -9712,7 +10134,9 @@
       "accept": [
         "枪"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Police carry a gun.",
+      "exampleZh": "警察带枪。"
     },
     {
       "id": "station",
@@ -9745,7 +10169,9 @@
         "讨论",
         "论述"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Let us discuss the plan.",
+      "exampleZh": "我们讨论一下计划。"
     },
     {
       "id": "truth",
@@ -9810,7 +10236,9 @@
         "阻止",
         "逐项相符",
         "开支票"
-      ]
+      ],
+      "example": "Check your answers again.",
+      "exampleZh": "再检查一遍答案。"
     },
     {
       "id": "environment",
@@ -9824,7 +10252,9 @@
         "环境",
         "外界"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Keep our environment clean.",
+      "exampleZh": "保持环境清洁。"
     },
     {
       "id": "leg",
@@ -9860,7 +10290,9 @@
         "夜",
         "黑暗的",
         "暗的"
-      ]
+      ],
+      "example": "It is dark outside.",
+      "exampleZh": "外面很黑。"
     },
     {
       "id": "rather",
@@ -9874,7 +10306,9 @@
         "宁可",
         "稍微"
       ],
-      "pos": "副词"
+      "pos": "副词",
+      "example": "I am rather tired today.",
+      "exampleZh": "我今天有点累。"
     },
     {
       "id": "laugh",
@@ -9906,7 +10340,9 @@
       "accept": [
         "猜测",
         "臆测"
-      ]
+      ],
+      "example": "Can you guess the answer?",
+      "exampleZh": "你能猜出答案吗？"
     },
     {
       "id": "prove",
@@ -9922,7 +10358,9 @@
         "查验",
         "证明是"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "You must prove you are right.",
+      "exampleZh": "你必须证明你是对的。"
     },
     {
       "id": "hang",
@@ -9940,7 +10378,9 @@
         "附着",
         "悬着",
         "垂下"
-      ]
+      ],
+      "example": "Hang your coat on the hook.",
+      "exampleZh": "把外套挂在钩子上。"
     },
     {
       "id": "rock",
@@ -9951,7 +10391,9 @@
       ],
       "accept": [
         "岩石"
-      ]
+      ],
+      "example": "The rock is very hard.",
+      "exampleZh": "这块岩石很硬。"
     },
     {
       "id": "forget",
@@ -10032,7 +10474,9 @@
         "结局",
         "最后的",
         "终极的"
-      ]
+      ],
+      "example": "We have a final exam tomorrow.",
+      "exampleZh": "我们明天有期末考试。"
     },
     {
       "id": "main",
@@ -10049,7 +10493,9 @@
         "干线",
         "主要的",
         "重要的"
-      ]
+      ],
+      "example": "The main idea is simple.",
+      "exampleZh": "主要意思很简单。"
     },
     {
       "id": "science",
@@ -10094,7 +10540,9 @@
         "记忆力",
         "内存"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "I have a good memory.",
+      "exampleZh": "我记忆力很好。"
     },
     {
       "id": "card",
@@ -10112,7 +10560,9 @@
         "备置卡片",
         "记于卡片上",
         "名片"
-      ]
+      ],
+      "example": "I sent her a birthday card.",
+      "exampleZh": "我给她寄了一张生日贺卡。"
     },
     {
       "id": "above",
@@ -10191,7 +10641,9 @@
         "无线电",
         "收音机",
         "用无线电发送"
-      ]
+      ],
+      "example": "Turn on the radio, please.",
+      "exampleZh": "请打开收音机。"
     },
     {
       "id": "visit",
@@ -10221,7 +10673,9 @@
         "避免",
         "防止"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Try to avoid fast food.",
+      "exampleZh": "尽量少吃快餐。"
     },
     {
       "id": "imagine",
@@ -10237,7 +10691,9 @@
         "设想",
         "想像起来"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Can you imagine life on Mars?",
+      "exampleZh": "你能想象火星上的生活吗？"
     },
     {
       "id": "tonight",
@@ -10250,7 +10706,9 @@
       "accept": [
         "今晚",
         "今夜"
-      ]
+      ],
+      "example": "We will study together tonight.",
+      "exampleZh": "我们今晚一起学习。"
     },
     {
       "id": "huge",
@@ -10264,7 +10722,9 @@
         "极大的",
         "巨大的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "The elephant is huge.",
+      "exampleZh": "这头大象非常大。"
     },
     {
       "id": "ball",
@@ -10289,7 +10749,9 @@
       "accept": [
         "你自己"
       ],
-      "pos": "代词"
+      "pos": "代词",
+      "example": "You must do it yourself.",
+      "exampleZh": "你必须自己做。"
     },
     {
       "id": "finish",
@@ -10303,7 +10765,9 @@
         "完成",
         "结束",
         "做完"
-      ]
+      ],
+      "example": "Please finish your homework.",
+      "exampleZh": "请完成你的作业。"
     },
     {
       "id": "popular",
@@ -10333,7 +10797,9 @@
         "传统的",
         "惯例的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "We eat traditional food.",
+      "exampleZh": "我们吃传统食物。"
     },
     {
       "id": "direction",
@@ -10347,7 +10813,9 @@
         "方向",
         "指导"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Which direction should we go?",
+      "exampleZh": "我们该往哪个方向走？"
     },
     {
       "id": "peace",
@@ -10384,7 +10852,9 @@
         "广阔地",
         "遍及各处地",
         "大千世界"
-      ]
+      ],
+      "example": "The river is very wide.",
+      "exampleZh": "这条河很宽。"
     },
     {
       "id": "shake",
@@ -10401,7 +10871,9 @@
         "震动",
         "动摇",
         "发抖"
-      ]
+      ],
+      "example": "Shake the bottle before you drink.",
+      "exampleZh": "喝之前先摇一摇瓶子。"
     },
     {
       "id": "fly",
@@ -10439,7 +10911,9 @@
         "访问",
         "接见",
         "对……进行面谈"
-      ]
+      ],
+      "example": "She had a job interview today.",
+      "exampleZh": "她今天有个工作面试。"
     },
     {
       "id": "manage",
@@ -10455,7 +10929,9 @@
         "管理",
         "控制"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "I can manage the small shop.",
+      "exampleZh": "我能管理这家小店。"
     },
     {
       "id": "chair",
@@ -10498,7 +10974,9 @@
         "摄影机",
         "相机"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Take a photo with your camera.",
+      "exampleZh": "用相机拍张照片。"
     },
     {
       "id": "bit",
@@ -10515,7 +10993,9 @@
         "马嚼子",
         "给马上嚼子",
         "控制"
-      ]
+      ],
+      "example": "Wait a bit, please.",
+      "exampleZh": "请等一下。"
     },
     {
       "id": "weight",
@@ -10532,7 +11012,9 @@
         "重量",
         "加重量于",
         "压迫"
-      ]
+      ],
+      "example": "What is your weight?",
+      "exampleZh": "你的体重是多少？"
     },
     {
       "id": "discover",
@@ -10546,7 +11028,9 @@
         "发现",
         "找到"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Scientists discover new stars.",
+      "exampleZh": "科学家发现新的星星。"
     },
     {
       "id": "evening",
@@ -10605,7 +11089,9 @@
       "accept": [
         "会议"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The conference starts at nine.",
+      "exampleZh": "会议九点开始。"
     },
     {
       "id": "unit",
@@ -10622,7 +11108,9 @@
         "分队",
         "单位的",
         "单元的"
-      ]
+      ],
+      "example": "A meter is a unit of length.",
+      "exampleZh": "米是长度单位。"
     },
     {
       "id": "worry",
@@ -10656,7 +11144,9 @@
         "提到",
         "言及",
         "提及"
-      ]
+      ],
+      "example": "Don't mention it to anyone.",
+      "exampleZh": "别对任何人提起这事。"
     },
     {
       "id": "deep",
@@ -10673,7 +11163,9 @@
         "深入地",
         "深渊",
         "深处"
-      ]
+      ],
+      "example": "The lake is very deep.",
+      "exampleZh": "这个湖很深。"
     },
     {
       "id": "edge",
@@ -10691,7 +11183,9 @@
         "使锐利",
         "挤进",
         "缓缓移动"
-      ]
+      ],
+      "example": "Be careful near the edge.",
+      "exampleZh": "靠近边缘时要小心。"
     },
     {
       "id": "trouble",
@@ -10761,7 +11255,9 @@
         "肩负",
         "负担",
         "用肩推挤"
-      ]
+      ],
+      "example": "My shoulder hurts a little.",
+      "exampleZh": "我的肩膀有点疼。"
     },
     {
       "id": "middle",
@@ -10778,7 +11274,9 @@
         "中间",
         "中央的",
         "中庸的"
-      ]
+      ],
+      "example": "She sits in the middle.",
+      "exampleZh": "她坐在中间。"
     },
     {
       "id": "sea",
@@ -10842,7 +11340,9 @@
         "作为替代",
         "反而"
       ],
-      "pos": "副词"
+      "pos": "副词",
+      "example": "Drink water instead of cola.",
+      "exampleZh": "喝水，不要喝可乐。"
     },
     {
       "id": "improve",
@@ -10860,7 +11360,9 @@
         "变得更好",
         "增加"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Practice can improve your English.",
+      "exampleZh": "练习能提高你的英语。"
     },
     {
       "id": "method",
@@ -10874,7 +11376,9 @@
         "方法",
         "办法"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "This is a good study method.",
+      "exampleZh": "这是个好的学习方法。"
     },
     {
       "id": "somebody",
@@ -10885,7 +11389,9 @@
       ],
       "accept": [
         "某人"
-      ]
+      ],
+      "example": "Somebody is at the door.",
+      "exampleZh": "有人在门口。"
     },
     {
       "id": "magazine",
@@ -10899,7 +11405,9 @@
         "杂志",
         "仓库"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "I read a fashion magazine.",
+      "exampleZh": "我看了一本时尚杂志。"
     },
     {
       "id": "hotel",
@@ -10990,7 +11498,9 @@
         "激昂",
         "把……加热",
         "使激动"
-      ]
+      ],
+      "example": "The heat makes me thirsty.",
+      "exampleZh": "天热让我口渴。"
     },
     {
       "id": "marriage",
@@ -11004,7 +11514,9 @@
         "婚姻",
         "结婚"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Their marriage is happy.",
+      "exampleZh": "他们的婚姻很幸福。"
     },
     {
       "id": "sing",
@@ -11040,7 +11552,9 @@
         "意向",
         "意欲",
         "企图"
-      ]
+      ],
+      "example": "What is the purpose of this?",
+      "exampleZh": "这样做目的是什么？"
     },
     {
       "id": "surface",
@@ -11059,7 +11573,9 @@
         "外观的",
         "使成平面",
         "使浮出水面"
-      ]
+      ],
+      "example": "The table has a smooth surface.",
+      "exampleZh": "这张桌子表面很光滑。"
     },
     {
       "id": "whom",
@@ -11071,7 +11587,9 @@
       "accept": [
         "谁"
       ],
-      "pos": "代词"
+      "pos": "代词",
+      "example": "Whom did you call yesterday?",
+      "exampleZh": "你昨天给谁打电话了？"
     },
     {
       "id": "owner",
@@ -11085,7 +11603,9 @@
         "拥有者",
         "物主"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The owner of the dog smiled.",
+      "exampleZh": "狗的主人笑了。"
     },
     {
       "id": "machine",
@@ -11100,7 +11620,9 @@
         "机器",
         "机械装置",
         "以机器制造"
-      ]
+      ],
+      "example": "The washing machine is broken.",
+      "exampleZh": "洗衣机坏了。"
     },
     {
       "id": "address",
@@ -11112,7 +11634,9 @@
       "accept": [
         "地址",
         "住址"
-      ]
+      ],
+      "example": "Write your address on the form.",
+      "exampleZh": "在表格上写下你的地址。"
     },
     {
       "id": "cancer",
@@ -11126,7 +11650,9 @@
         "癌",
         "恶性肿瘤"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Cancer is a serious illness.",
+      "exampleZh": "癌症是一种严重的病。"
     },
     {
       "id": "coach",
@@ -11145,7 +11671,9 @@
         "指导",
         "坐马车旅行",
         "作指导"
-      ]
+      ],
+      "example": "Our coach is very kind.",
+      "exampleZh": "我们的教练很和蔼。"
     },
     {
       "id": "yard",
@@ -11159,7 +11687,9 @@
         "码",
         "庭院"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The kids play in the yard.",
+      "exampleZh": "孩子们在院子里玩。"
     },
     {
       "id": "beat",
@@ -11177,7 +11707,9 @@
         "拍打",
         "疲乏的",
         "颓废的"
-      ]
+      ],
+      "example": "Don't beat the drum at night.",
+      "exampleZh": "晚上别敲鼓。"
     },
     {
       "id": "total",
@@ -11195,7 +11727,9 @@
         "计算……的总和",
         "共计为",
         "合计"
-      ]
+      ],
+      "example": "The total price is fifty yuan.",
+      "exampleZh": "总价是五十元。"
     },
     {
       "id": "discussion",
@@ -11207,7 +11741,9 @@
       "accept": [
         "讨论"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We had a class discussion.",
+      "exampleZh": "我们进行了一次课堂讨论。"
     },
     {
       "id": "finger",
@@ -11260,7 +11796,9 @@
         "注意",
         "布告",
         "通知"
-      ]
+      ],
+      "example": "Did you see the notice on the wall?",
+      "exampleZh": "你看到墙上的通知了吗？"
     },
     {
       "id": "modern",
@@ -11277,7 +11815,9 @@
         "有思想的人",
         "现代的",
         "时髦的"
-      ]
+      ],
+      "example": "This is a modern building.",
+      "exampleZh": "这是一座现代建筑。"
     },
     {
       "id": "task",
@@ -11294,7 +11834,9 @@
         "任务",
         "派给……工作",
         "使辛劳"
-      ]
+      ],
+      "example": "Finish the task on time.",
+      "exampleZh": "按时完成任务。"
     },
     {
       "id": "kitchen",
@@ -11368,7 +11910,9 @@
         "同意",
         "合约"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "They signed an agreement.",
+      "exampleZh": "他们签了一份协议。"
     },
     {
       "id": "mouth",
@@ -11423,7 +11967,9 @@
         "也不",
         "也没有"
       ],
-      "pos": "连词"
+      "pos": "连词",
+      "example": "He can't swim, nor can I.",
+      "exampleZh": "他不会游泳，我也不会。"
     },
     {
       "id": "newspaper",
@@ -11435,7 +11981,9 @@
       "accept": [
         "报纸"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "My dad reads the newspaper.",
+      "exampleZh": "我爸爸看报纸。"
     },
     {
       "id": "smile",
@@ -11503,7 +12051,9 @@
       "accept": [
         "富有的",
         "丰富的"
-      ]
+      ],
+      "example": "The rich man helped the school.",
+      "exampleZh": "那个有钱人帮助了学校。"
     },
     {
       "id": "dinner",
@@ -11546,7 +12096,9 @@
         "预防",
         "防止"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Wash hands to prevent illness.",
+      "exampleZh": "洗手可以预防疾病。"
     },
     {
       "id": "none",
@@ -11576,7 +12128,9 @@
         "开头",
         "面对",
         "朝向"
-      ]
+      ],
+      "example": "Stand in front of the class.",
+      "exampleZh": "站到全班同学前面。"
     },
     {
       "id": "born",
@@ -11610,7 +12164,9 @@
         "嗅出",
         "嗅出猎物",
         "吹响号角"
-      ]
+      ],
+      "example": "The wind is very strong.",
+      "exampleZh": "风很大。"
     },
     {
       "id": "key",
@@ -11658,7 +12214,9 @@
         "孤独的",
         "单独的",
         "独自地"
-      ]
+      ],
+      "example": "She lives alone in the city.",
+      "exampleZh": "她独自住在城里。"
     },
     {
       "id": "speech",
@@ -11672,7 +12230,9 @@
         "演讲",
         "说话"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "He gave a short speech.",
+      "exampleZh": "他作了一个简短的演讲。"
     },
     {
       "id": "successful",
@@ -11705,7 +12265,9 @@
         "男风",
         "向南方的",
         "来自南方的"
-      ]
+      ],
+      "example": "Guangzhou is a southern city.",
+      "exampleZh": "广州是一座南方城市。"
     },
     {
       "id": "university",
@@ -11775,7 +12337,9 @@
         "图像的",
         "电视的",
         "视频"
-      ]
+      ],
+      "example": "We watched a funny video.",
+      "exampleZh": "我们看了一个有趣的视频。"
     },
     {
       "id": "restaurant",
@@ -11805,7 +12369,9 @@
         "关系",
         "联系"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We have a good relation.",
+      "exampleZh": "我们关系很好。"
     },
     {
       "id": "bird",
@@ -11837,7 +12403,9 @@
         "迫至一隅",
         "垄断",
         "相交成角"
-      ]
+      ],
+      "example": "The shop is on the corner.",
+      "exampleZh": "商店在街角。"
     },
     {
       "id": "safety",
@@ -11889,7 +12457,9 @@
         "直接地",
         "立刻"
       ],
-      "pos": "副词"
+      "pos": "副词",
+      "example": "Come here immediately, please.",
+      "exampleZh": "请马上过来。"
     },
     {
       "id": "basic",
@@ -11906,7 +12476,9 @@
         "要素",
         "基本的",
         "碱性的"
-      ]
+      ],
+      "example": "Learn the basic rules first.",
+      "exampleZh": "先学基本规则。"
     },
     {
       "id": "sky",
@@ -11924,7 +12496,9 @@
         "击向空中",
         "挂在高处",
         "高涨"
-      ]
+      ],
+      "example": "The sky is blue today.",
+      "exampleZh": "今天天空很蓝。"
     },
     {
       "id": "plane",
@@ -11943,7 +12517,9 @@
         "平面的",
         "将……刨平",
         "刨平"
-      ]
+      ],
+      "example": "The plane landed safely.",
+      "exampleZh": "飞机安全降落了。"
     },
     {
       "id": "nobody",
@@ -11960,7 +12536,9 @@
         "无名小卒",
         "无人",
         "没有人"
-      ]
+      ],
+      "example": "Nobody knows the answer.",
+      "exampleZh": "没人知道答案。"
     },
     {
       "id": "achieve",
@@ -11976,7 +12554,9 @@
         "达到",
         "如愿以偿"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Work hard to achieve your dream.",
+      "exampleZh": "努力实现你的梦想。"
     },
     {
       "id": "object",
@@ -11994,7 +12574,9 @@
         "反对",
         "抱反感",
         "提出……来反对"
-      ]
+      ],
+      "example": "Don't throw hard objects.",
+      "exampleZh": "不要扔硬东西。"
     },
     {
       "id": "nine",
@@ -12008,7 +12590,9 @@
         "九",
         "九个"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "There are nine boys here.",
+      "exampleZh": "这里有九个男孩。"
     },
     {
       "id": "perfect",
@@ -12042,7 +12626,9 @@
         "会话",
         "说话"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We had a long conversation.",
+      "exampleZh": "我们聊了很久。"
     },
     {
       "id": "examine",
@@ -12056,7 +12642,9 @@
         "检查",
         "调查"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "The doctor will examine you.",
+      "exampleZh": "医生会给你检查。"
     },
     {
       "id": "touch",
@@ -12074,7 +12662,9 @@
         "接触",
         "触摸",
         "接近"
-      ]
+      ],
+      "example": "Please do not touch the art.",
+      "exampleZh": "请不要碰艺术品。"
     },
     {
       "id": "please",
@@ -12123,7 +12713,9 @@
         "心灵",
         "诱拐",
         "鼓励"
-      ]
+      ],
+      "example": "Team spirit is very important.",
+      "exampleZh": "团队精神很重要。"
     },
     {
       "id": "encourage",
@@ -12137,7 +12729,9 @@
         "鼓励",
         "支持"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Teachers encourage us every day.",
+      "exampleZh": "老师每天都鼓励我们。"
     },
     {
       "id": "camp",
@@ -12154,7 +12748,9 @@
         "帐篷",
         "扎营",
         "使扎营"
-      ]
+      ],
+      "example": "We will camp by the lake.",
+      "exampleZh": "我们将在湖边露营。"
     },
     {
       "id": "brain",
@@ -12167,7 +12763,9 @@
       "accept": [
         "脑",
         "打碎脑部"
-      ]
+      ],
+      "example": "Use your brain to solve it.",
+      "exampleZh": "动脑筋解决它。"
     },
     {
       "id": "afternoon",
@@ -12195,7 +12793,9 @@
         "周末",
         "周末休假"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "I rest at the weekend.",
+      "exampleZh": "我周末休息。"
     },
     {
       "id": "dozen",
@@ -12210,7 +12810,9 @@
         "打",
         "十二个",
         "一打的"
-      ]
+      ],
+      "example": "A dozen eggs cost twelve yuan.",
+      "exampleZh": "一打鸡蛋十二元。"
     },
     {
       "id": "date",
@@ -12221,7 +12823,9 @@
       ],
       "accept": [
         "日期"
-      ]
+      ],
+      "example": "What is the date today?",
+      "exampleZh": "今天几号？"
     },
     {
       "id": "sorry",
@@ -12255,7 +12859,9 @@
         "十足的",
         "完成",
         "完工"
-      ]
+      ],
+      "example": "Please complete the form.",
+      "exampleZh": "请把表格填完整。"
     },
     {
       "id": "fan",
@@ -12274,7 +12880,9 @@
         "刺激",
         "飘动",
         "成扇形散开"
-      ]
+      ],
+      "example": "I am a football fan.",
+      "exampleZh": "我是足球迷。"
     },
     {
       "id": "stick",
@@ -12293,7 +12901,9 @@
         "刺入",
         "粘住",
         "停留"
-      ]
+      ],
+      "example": "Don't stick gum on the desk.",
+      "exampleZh": "别把口香糖粘在桌子上。"
     },
     {
       "id": "hole",
@@ -12312,7 +12922,9 @@
         "掘坑",
         "进洞",
         "凿洞"
-      ]
+      ],
+      "example": "There is a hole in my sock.",
+      "exampleZh": "我的袜子有个洞。"
     },
     {
       "id": "normal",
@@ -12329,7 +12941,9 @@
         "标准",
         "正常的",
         "正规的"
-      ]
+      ],
+      "example": "This is quite normal.",
+      "exampleZh": "这很正常。"
     },
     {
       "id": "ship",
@@ -12348,7 +12962,9 @@
         "装船",
         "上船",
         "乘船"
-      ]
+      ],
+      "example": "The big ship left the port.",
+      "exampleZh": "大船离开了港口。"
     },
     {
       "id": "stone",
@@ -12367,7 +12983,9 @@
         "铺石头",
         "石的",
         "石制的"
-      ]
+      ],
+      "example": "He picked up a small stone.",
+      "exampleZh": "他捡起一块小石头。"
     },
     {
       "id": "introduce",
@@ -12381,7 +12999,9 @@
         "介绍",
         "引入"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Let me introduce my friend.",
+      "exampleZh": "我来介绍我的朋友。"
     },
     {
       "id": "ice",
@@ -12399,7 +13019,9 @@
         "使结冰",
         "冰镇",
         "结冰"
-      ]
+      ],
+      "example": "The drink has ice in it.",
+      "exampleZh": "饮料里加了冰。"
     },
     {
       "id": "boat",
@@ -12414,7 +13036,9 @@
         "船",
         "乘船",
         "以船运"
-      ]
+      ],
+      "example": "We crossed the river by boat.",
+      "exampleZh": "我们坐船过了河。"
     },
     {
       "id": "christmas",
@@ -12426,7 +13050,9 @@
       "accept": [
         "圣诞节"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We get gifts at Christmas.",
+      "exampleZh": "圣诞节我们收礼物。"
     },
     {
       "id": "drink",
@@ -12477,7 +13103,9 @@
         "植林于",
         "给……添加木柴",
         "收集木材"
-      ]
+      ],
+      "example": "The chair is made of wood.",
+      "exampleZh": "椅子是木头做的。"
     },
     {
       "id": "truck",
@@ -12496,7 +13124,9 @@
         "交往",
         "驾驶卡车",
         "以物易物"
-      ]
+      ],
+      "example": "The truck is very big.",
+      "exampleZh": "这辆卡车很大。"
     },
     {
       "id": "mountain",
@@ -12529,7 +13159,9 @@
         "萧条期",
         "冬天的",
         "使度过冬天"
-      ]
+      ],
+      "example": "It snows a lot in winter.",
+      "exampleZh": "冬天雪下得很多。"
     },
     {
       "id": "village",
@@ -12562,7 +13194,9 @@
         "拒绝",
         "谢绝",
         "废物"
-      ]
+      ],
+      "example": "I refuse to tell lies.",
+      "exampleZh": "我拒绝说谎。"
     },
     {
       "id": "communication",
@@ -12576,7 +13210,9 @@
         "交流",
         "交通"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Good communication helps us learn.",
+      "exampleZh": "良好的交流有助于学习。"
     },
     {
       "id": "screen",
@@ -12594,7 +13230,9 @@
         "掩蔽",
         "放映",
         "拍电影"
-      ]
+      ],
+      "example": "Don't sit too close to the screen.",
+      "exampleZh": "别坐得离屏幕太近。"
     },
     {
       "id": "hide",
@@ -12612,7 +13250,9 @@
         "藏",
         "隐瞒",
         "躲藏"
-      ]
+      ],
+      "example": "The cat likes to hide.",
+      "exampleZh": "猫喜欢躲起来。"
     },
     {
       "id": "gold",
@@ -12629,7 +13269,9 @@
         "钱财",
         "金的",
         "似金的"
-      ]
+      ],
+      "example": "The ring is made of gold.",
+      "exampleZh": "这枚戒指是金子做的。"
     },
     {
       "id": "club",
@@ -12687,7 +13329,9 @@
         "使成形",
         "成形",
         "形成"
-      ]
+      ],
+      "example": "What shape is the table?",
+      "exampleZh": "桌子是什么形状？"
     },
     {
       "id": "express",
@@ -12706,7 +13350,9 @@
         "丝毫不差的",
         "表达",
         "表示"
-      ]
+      ],
+      "example": "Please express your ideas clearly.",
+      "exampleZh": "请清楚地表达你的想法。"
     },
     {
       "id": "horse",
@@ -12725,7 +13371,9 @@
         "取笑",
         "使骑马",
         "系马于"
-      ]
+      ],
+      "example": "The horse runs on the field.",
+      "exampleZh": "马在田野上奔跑。"
     },
     {
       "id": "prison",
@@ -12738,7 +13386,9 @@
       "accept": [
         "监狱",
         "监禁"
-      ]
+      ],
+      "example": "He went to prison for theft.",
+      "exampleZh": "他因盗窃进了监狱。"
     },
     {
       "id": "ride",
@@ -12776,7 +13426,9 @@
         "看守",
         "防止",
         "警惕"
-      ]
+      ],
+      "example": "The guard stands at the gate.",
+      "exampleZh": "卫兵站在大门口。"
     },
     {
       "id": "text",
@@ -12810,7 +13462,9 @@
         "机床",
         "用工具加工",
         "使用工具"
-      ]
+      ],
+      "example": "A hammer is a useful tool.",
+      "exampleZh": "锤子是有用的工具。"
     },
     {
       "id": "vehicle",
@@ -12824,7 +13478,9 @@
         "交通工具",
         "车辆"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Cars are common vehicles.",
+      "exampleZh": "汽车是常见的交通工具。"
     },
     {
       "id": "advantage",
@@ -12839,7 +13495,9 @@
         "优点",
         "便利",
         "有助于"
-      ]
+      ],
+      "example": "Reading has many advantages.",
+      "exampleZh": "阅读有很多好处。"
     },
     {
       "id": "quick",
@@ -12874,7 +13532,9 @@
         "捣烂",
         "连续重击",
         "苦干"
-      ]
+      ],
+      "example": "This bag weighs one pound.",
+      "exampleZh": "这个包重一磅。"
     },
     {
       "id": "bright",
@@ -12891,7 +13551,9 @@
         "聪明的",
         "明亮地",
         "欢快地"
-      ]
+      ],
+      "example": "The sun is bright today.",
+      "exampleZh": "今天阳光很明亮。"
     },
     {
       "id": "guest",
@@ -12905,7 +13567,9 @@
         "客人",
         "来宾"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We have a guest tonight.",
+      "exampleZh": "今晚我们有客人。"
     },
     {
       "id": "tiny",
@@ -12919,7 +13583,9 @@
         "很少的",
         "微小的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "The baby has tiny hands.",
+      "exampleZh": "宝宝的手很小。"
     },
     {
       "id": "feed",
@@ -12938,7 +13604,9 @@
         "饲养",
         "吃东西",
         "用餐"
-      ]
+      ],
+      "example": "Don't forget to feed the fish.",
+      "exampleZh": "别忘了喂鱼。"
     },
     {
       "id": "collect",
@@ -12955,7 +13623,9 @@
         "聚集",
         "由收到者付款的",
         "由收到者付款地"
-      ]
+      ],
+      "example": "I collect old stamps.",
+      "exampleZh": "我收集旧邮票。"
     },
     {
       "id": "lesson",
@@ -13015,7 +13685,9 @@
         "视为",
         "计数",
         "合计"
-      ]
+      ],
+      "example": "Count from one to ten.",
+      "exampleZh": "从一数到十。"
     },
     {
       "id": "unless",
@@ -13028,7 +13700,9 @@
       "accept": [
         "除非",
         "除……之外"
-      ]
+      ],
+      "example": "You can't go unless you finish.",
+      "exampleZh": "不完成作业不能走。"
     },
     {
       "id": "marry",
@@ -13074,7 +13748,9 @@
         "路径",
         "小路"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Follow the path to the hill.",
+      "exampleZh": "沿着小路到小山。"
     },
     {
       "id": "ear",
@@ -13131,7 +13807,9 @@
         "提高",
         "升起",
         "消散"
-      ]
+      ],
+      "example": "Can you lift this box?",
+      "exampleZh": "你能举起这个箱子吗？"
     },
     {
       "id": "competition",
@@ -13145,7 +13823,9 @@
         "竞争",
         "竞赛"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "She won the singing competition.",
+      "exampleZh": "她赢得了歌唱比赛。"
     },
     {
       "id": "jump",
@@ -13162,7 +13842,9 @@
         "跳动",
         "跃过",
         "跳"
-      ]
+      ],
+      "example": "The cat can jump high.",
+      "exampleZh": "猫能跳得很高。"
     },
     {
       "id": "fit",
@@ -13181,7 +13863,9 @@
         "对的",
         "适合",
         "安装"
-      ]
+      ],
+      "example": "These shoes fit me well.",
+      "exampleZh": "这双鞋我穿很合脚。"
     },
     {
       "id": "cry",
@@ -13220,7 +13904,9 @@
         "财产",
         "值……的",
         "值得的"
-      ]
+      ],
+      "example": "This book is worth reading.",
+      "exampleZh": "这本书值得一读。"
     },
     {
       "id": "warm",
@@ -13248,7 +13934,9 @@
         "坚持",
         "坚决主张"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "I insist on telling the truth.",
+      "exampleZh": "我坚持要说实话。"
     },
     {
       "id": "spread",
@@ -13267,7 +13955,9 @@
         "伸展的",
         "展开",
         "铺开"
-      ]
+      ],
+      "example": "Don't spread rumors at school.",
+      "exampleZh": "别在学校里传谣言。"
     },
     {
       "id": "chairman",
@@ -13281,7 +13971,9 @@
         "主席",
         "会长"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The chairman opened the meeting.",
+      "exampleZh": "主席宣布会议开始。"
     },
     {
       "id": "baseball",
@@ -13293,7 +13985,9 @@
       "accept": [
         "棒球"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We play baseball after school.",
+      "exampleZh": "我们放学后打棒球。"
     },
     {
       "id": "soft",
@@ -13312,7 +14006,9 @@
         "笨人",
         "柔软地",
         "温和地"
-      ]
+      ],
+      "example": "The bed is soft and warm.",
+      "exampleZh": "床又软又暖和。"
     },
     {
       "id": "egg",
@@ -13337,7 +14033,9 @@
       ],
       "accept": [
         "任何人"
-      ]
+      ],
+      "example": "Can anybody answer the question?",
+      "exampleZh": "有人能回答这个问题吗？"
     },
     {
       "id": "murder",
@@ -13352,7 +14050,9 @@
         "谋杀",
         "损毁",
         "犯杀人罪"
-      ]
+      ],
+      "example": "Murder is a terrible crime.",
+      "exampleZh": "谋杀是可怕的罪行。"
     },
     {
       "id": "gift",
@@ -13384,7 +14084,9 @@
         "温习",
         "复习功课",
         "写评论"
-      ]
+      ],
+      "example": "Let's review the lesson tonight.",
+      "exampleZh": "今晚我们复习这一课。"
     },
     {
       "id": "coffee",
@@ -13419,7 +14121,9 @@
         "超速",
         "快速传送",
         "促进"
-      ]
+      ],
+      "example": "The car moved at high speed.",
+      "exampleZh": "汽车高速行驶。"
     },
     {
       "id": "cross",
@@ -13430,7 +14134,9 @@
       ],
       "accept": [
         "穿过"
-      ]
+      ],
+      "example": "Look both ways before you cross.",
+      "exampleZh": "过马路前两边都要看。"
     },
     {
       "id": "influence",
@@ -13447,7 +14153,9 @@
         "权力",
         "影响",
         "改变"
-      ]
+      ],
+      "example": "Parents influence their children.",
+      "exampleZh": "父母会影响孩子。"
     },
     {
       "id": "anyway",
@@ -13461,7 +14169,9 @@
         "无论如何",
         "至少"
       ],
-      "pos": "副词"
+      "pos": "副词",
+      "example": "I am tired, but I will go anyway.",
+      "exampleZh": "我很累，但我还是会去。"
     },
     {
       "id": "afraid",
@@ -13494,7 +14204,9 @@
         "肢解",
         "驻扎",
         "住宿"
-      ]
+      ],
+      "example": "It is a quarter past three.",
+      "exampleZh": "现在三点一刻。"
     },
     {
       "id": "background",
@@ -13508,7 +14220,9 @@
         "背景",
         "背景资料"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Trees are in the background.",
+      "exampleZh": "背景里有树。"
     },
     {
       "id": "wonderful",
@@ -13552,7 +14266,9 @@
         "吹",
         "打击",
         "风吹"
-      ]
+      ],
+      "example": "The wind began to blow hard.",
+      "exampleZh": "风开始用力地吹。"
     },
     {
       "id": "cook",
@@ -13587,7 +14303,9 @@
         "发热",
         "烧伤",
         "烙印"
-      ]
+      ],
+      "example": "The fire will burn the paper.",
+      "exampleZh": "火会把纸烧掉。"
     },
     {
       "id": "shoe",
@@ -13598,7 +14316,9 @@
       ],
       "accept": [
         "鞋"
-      ]
+      ],
+      "example": "I need a new pair of shoes.",
+      "exampleZh": "我需要一双新鞋。"
     },
     {
       "id": "grade",
@@ -13738,7 +14458,9 @@
         "葡萄酒",
         "果酒",
         "喝酒"
-      ]
+      ],
+      "example": "Adults sometimes drink red wine.",
+      "exampleZh": "大人有时喝红酒。"
     },
     {
       "id": "below",
@@ -13764,7 +14486,9 @@
         "凉快的",
         "酷",
         "凉"
-      ]
+      ],
+      "example": "The water feels cool and nice.",
+      "exampleZh": "水凉凉的，很舒服。"
     },
     {
       "id": "bus",
@@ -13808,7 +14532,9 @@
         "胜利",
         "战胜"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Our team won the victory.",
+      "exampleZh": "我们队赢得了胜利。"
     },
     {
       "id": "healthy",
@@ -13857,7 +14583,9 @@
         "旅行",
         "周游",
         "观光"
-      ]
+      ],
+      "example": "We took a tour of the city.",
+      "exampleZh": "我们游览了这座城市。"
     },
     {
       "id": "depend",
@@ -13871,7 +14599,9 @@
         "靠",
         "视……而定"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Plans depend on the weather.",
+      "exampleZh": "计划要看天气。"
     },
     {
       "id": "direct",
@@ -13889,7 +14619,9 @@
         "指示",
         "指挥",
         "指导"
-      ]
+      ],
+      "example": "Take the direct bus home.",
+      "exampleZh": "坐直达车回家。"
     },
     {
       "id": "classroom",
@@ -13920,7 +14652,9 @@
         "照片",
         "照相",
         "摄影"
-      ]
+      ],
+      "example": "She took a photograph of me.",
+      "exampleZh": "她给我拍了一张照片。"
     },
     {
       "id": "daily",
@@ -13938,7 +14672,9 @@
         "每日地",
         "日常地",
         "日报"
-      ]
+      ],
+      "example": "Exercise is part of my daily life.",
+      "exampleZh": "锻炼是我日常生活的一部分。"
     },
     {
       "id": "fair",
@@ -13957,7 +14693,9 @@
         "按规则进行的",
         "公平地",
         "正面地"
-      ]
+      ],
+      "example": "That is not fair to us.",
+      "exampleZh": "这对我们不公平。"
     },
     {
       "id": "pair",
@@ -13972,7 +14710,9 @@
         "一双",
         "一对",
         "成对"
-      ]
+      ],
+      "example": "I bought a pair of gloves.",
+      "exampleZh": "我买了一副手套。"
     },
     {
       "id": "famous",
@@ -14026,7 +14766,9 @@
         "膝盖",
         "膝行",
         "用膝盖碰"
-      ]
+      ],
+      "example": "He hurt his knee playing football.",
+      "exampleZh": "他踢球时膝盖受伤了。"
     },
     {
       "id": "flower",
@@ -14056,7 +14798,9 @@
         "录音带",
         "以带子绑起",
         "测量"
-      ]
+      ],
+      "example": "Stick the note with tape.",
+      "exampleZh": "用胶带把便条贴好。"
     },
     {
       "id": "supply",
@@ -14071,7 +14815,9 @@
         "补给",
         "供给",
         "替代"
-      ]
+      ],
+      "example": "Schools supply books to students.",
+      "exampleZh": "学校给学生发书本。"
     },
     {
       "id": "birth",
@@ -14085,7 +14831,9 @@
         "出生",
         "起源"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The birth of the baby was happy.",
+      "exampleZh": "宝宝的出生令人高兴。"
     },
     {
       "id": "search",
@@ -14100,7 +14848,9 @@
         "搜寻",
         "查究",
         "搜查"
-      ]
+      ],
+      "example": "They search for the lost dog.",
+      "exampleZh": "他们在找丢失的狗。"
     },
     {
       "id": "tie",
@@ -14118,7 +14868,9 @@
         "系",
         "打结",
         "结合"
-      ]
+      ],
+      "example": "Tie your shoes before running.",
+      "exampleZh": "跑步前先系好鞋带。"
     },
     {
       "id": "primary",
@@ -14135,7 +14887,9 @@
         "原色",
         "主要的",
         "初期的"
-      ]
+      ],
+      "example": "Math is a primary subject.",
+      "exampleZh": "数学是主科。"
     },
     {
       "id": "yesterday",
@@ -14168,7 +14922,9 @@
         "环绕",
         "盘旋",
         "循环"
-      ]
+      ],
+      "example": "Draw a circle on the paper.",
+      "exampleZh": "在纸上画一个圆。"
     },
     {
       "id": "progress",
@@ -14183,7 +14939,9 @@
         "进步",
         "发展",
         "进行"
-      ]
+      ],
+      "example": "You are making good progress.",
+      "exampleZh": "你进步很大。"
     },
     {
       "id": "bottom",
@@ -14200,7 +14958,9 @@
         "底部的",
         "给……装底",
         "查明真相"
-      ]
+      ],
+      "example": "The key is at the bottom.",
+      "exampleZh": "钥匙在最下面。"
     },
     {
       "id": "island",
@@ -14217,7 +14977,9 @@
         "岛屿",
         "使成岛状",
         "孤立"
-      ]
+      ],
+      "example": "We visited a small island.",
+      "exampleZh": "我们参观了一座小岛。"
     },
     {
       "id": "clean",
@@ -14263,7 +15025,9 @@
         "淑女",
         "夫人"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The lady smiled at the child.",
+      "exampleZh": "那位女士对孩子笑了笑。"
     },
     {
       "id": "neck",
@@ -14281,7 +15045,9 @@
         "拥抱",
         "拥吻",
         "割颈"
-      ]
+      ],
+      "example": "Wear a scarf around your neck.",
+      "exampleZh": "脖子上围条围巾。"
     },
     {
       "id": "plastic",
@@ -14298,7 +15064,9 @@
         "可塑体",
         "塑料的",
         "塑造的"
-      ]
+      ],
+      "example": "This bottle is made of plastic.",
+      "exampleZh": "这个瓶子是塑料做的。"
     },
     {
       "id": "tall",
@@ -14369,7 +15137,9 @@
         "活着的",
         "活泼的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "The fish is still alive.",
+      "exampleZh": "鱼还活着。"
     },
     {
       "id": "football",
@@ -14413,7 +15183,9 @@
         "军队",
         "陆军"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "He joined the army last year.",
+      "exampleZh": "他去年参军了。"
     },
     {
       "id": "shut",
@@ -14431,7 +15203,9 @@
         "闭起",
         "停止营业",
         "闭"
-      ]
+      ],
+      "example": "Please shut the door quietly.",
+      "exampleZh": "请轻轻关上门。"
     },
     {
       "id": "map",
@@ -14528,7 +15302,9 @@
         "绘",
         "绘画",
         "涂漆"
-      ]
+      ],
+      "example": "We paint the wall white.",
+      "exampleZh": "我们把墙刷成白色。"
     },
     {
       "id": "nod",
@@ -14545,7 +15321,9 @@
         "打盹",
         "点头表示",
         "点"
-      ]
+      ],
+      "example": "He nodded to say yes.",
+      "exampleZh": "他点头表示同意。"
     },
     {
       "id": "leaf",
@@ -14563,7 +15341,9 @@
         "翻书页",
         "在……上长叶",
         "翻……的页"
-      ]
+      ],
+      "example": "A yellow leaf fell down.",
+      "exampleZh": "一片黄叶落了下来。"
     },
     {
       "id": "dry",
@@ -14574,7 +15354,9 @@
       ],
       "accept": [
         "干的"
-      ]
+      ],
+      "example": "Hang the clothes until dry.",
+      "exampleZh": "把衣服晾到干为止。"
     },
     {
       "id": "instruction",
@@ -14588,7 +15370,9 @@
         "指令",
         "教导"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Read the instruction carefully.",
+      "exampleZh": "仔细阅读说明。"
     },
     {
       "id": "pool",
@@ -14607,7 +15391,9 @@
         "共享",
         "汇合成塘",
         "淤积"
-      ]
+      ],
+      "example": "Kids swim in the pool.",
+      "exampleZh": "孩子们在游泳池里游泳。"
     },
     {
       "id": "climb",
@@ -14622,7 +15408,9 @@
         "攀登",
         "上升",
         "爬升"
-      ]
+      ],
+      "example": "We climb the hill slowly.",
+      "exampleZh": "我们慢慢爬山。"
     },
     {
       "id": "sweet",
@@ -14655,7 +15443,9 @@
         "第四",
         "四分之一"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "Today is the fourth of May.",
+      "exampleZh": "今天是五月四日。"
     },
     {
       "id": "salt",
@@ -14674,7 +15464,9 @@
         "咸的",
         "加盐于",
         "用盐腌"
-      ]
+      ],
+      "example": "Add a little salt, please.",
+      "exampleZh": "请加一点盐。"
     },
     {
       "id": "metal",
@@ -14691,7 +15483,9 @@
         "金属制品",
         "金属制的",
         "以金属覆盖"
-      ]
+      ],
+      "example": "Iron is a kind of metal.",
+      "exampleZh": "铁是一种金属。"
     },
     {
       "id": "fat",
@@ -14744,7 +15538,9 @@
         "奇怪的",
         "陌生的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "That is a strange noise.",
+      "exampleZh": "那是奇怪的声音。"
     },
     {
       "id": "lunch",
@@ -14772,7 +15568,9 @@
         "到某处",
         "在某处"
       ],
-      "pos": "副词"
+      "pos": "副词",
+      "example": "My keys are somewhere here.",
+      "exampleZh": "我的钥匙在这附近。"
     },
     {
       "id": "farmer",
@@ -14823,7 +15621,9 @@
         "行星",
         "命运星辰"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Earth is our home planet.",
+      "exampleZh": "地球是我们居住的行星。"
     },
     {
       "id": "enemy",
@@ -14838,7 +15638,9 @@
         "敌人",
         "仇敌",
         "敌人的"
-      ]
+      ],
+      "example": "They were once enemies.",
+      "exampleZh": "他们曾经是敌人。"
     },
     {
       "id": "invite",
@@ -14851,7 +15653,9 @@
       "accept": [
         "邀请",
         "请求"
-      ]
+      ],
+      "example": "I invite you to my party.",
+      "exampleZh": "我邀请你来我的聚会。"
     },
     {
       "id": "repeat",
@@ -14862,7 +15666,9 @@
       ],
       "accept": [
         "重复"
-      ]
+      ],
+      "example": "Please repeat the sentence.",
+      "exampleZh": "请重复这个句子。"
     },
     {
       "id": "impossible",
@@ -14940,7 +15746,9 @@
         "隐藏",
         "袖珍的",
         "小型的"
-      ]
+      ],
+      "example": "Put the coin in your pocket.",
+      "exampleZh": "把硬币放进口袋。"
     },
     {
       "id": "thin",
@@ -14975,7 +15783,9 @@
         "温度",
         "发烧"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The temperature is very high.",
+      "exampleZh": "温度很高。"
     },
     {
       "id": "surprise",
@@ -14992,7 +15802,9 @@
         "奇袭",
         "使惊奇",
         "撞见"
-      ]
+      ],
+      "example": "The gift was a big surprise.",
+      "exampleZh": "这份礼物是个大惊喜。"
     },
     {
       "id": "breath",
@@ -15006,7 +15818,9 @@
         "呼吸",
         "气息"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Take a deep breath, please.",
+      "exampleZh": "请深呼吸。"
     },
     {
       "id": "sight",
@@ -15024,7 +15838,9 @@
         "看见",
         "瞄准",
         "观看"
-      ]
+      ],
+      "example": "The sunset is a beautiful sight.",
+      "exampleZh": "日落是美丽的景象。"
     },
     {
       "id": "connect",
@@ -15038,7 +15854,9 @@
         "连接",
         "联合"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Connect the phone to Wi-Fi.",
+      "exampleZh": "把手机连上无线网络。"
     },
     {
       "id": "advice",
@@ -15086,7 +15904,9 @@
         "起风",
         "猛冲",
         "猛攻"
-      ]
+      ],
+      "example": "A storm is coming tonight.",
+      "exampleZh": "今晚要来暴风雨。"
     },
     {
       "id": "desk",
@@ -15141,7 +15961,9 @@
       ],
       "accept": [
         "黄色的"
-      ]
+      ],
+      "example": "The banana is yellow.",
+      "exampleZh": "香蕉是黄色的。"
     },
     {
       "id": "dance",
@@ -15174,7 +15996,9 @@
         "包围",
         "套住",
         "成环形"
-      ]
+      ],
+      "example": "The phone will ring soon.",
+      "exampleZh": "电话很快会响。"
     },
     {
       "id": "mark",
@@ -15214,7 +16038,9 @@
         "包装",
         "打包",
         "一揽子的"
-      ]
+      ],
+      "example": "A package came for you.",
+      "exampleZh": "有个包裹是给你的。"
     },
     {
       "id": "difficulty",
@@ -15228,7 +16054,9 @@
         "困难",
         "难点"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "I had difficulty with math.",
+      "exampleZh": "我学数学有困难。"
     },
     {
       "id": "bridge",
@@ -15245,7 +16073,9 @@
         "舰桥",
         "架桥于",
         "跨越"
-      ]
+      ],
+      "example": "We walked across the bridge.",
+      "exampleZh": "我们走过了桥。"
     },
     {
       "id": "visitor",
@@ -15277,7 +16107,9 @@
         "舒服的",
         "轻松的",
         "盖被"
-      ]
+      ],
+      "example": "This chair is very comfortable.",
+      "exampleZh": "这把椅子很舒服。"
     },
     {
       "id": "angry",
@@ -15305,7 +16137,9 @@
         "意外事件",
         "机遇"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "He had a car accident.",
+      "exampleZh": "他出了车祸。"
     },
     {
       "id": "meal",
@@ -15321,7 +16155,9 @@
         "膳食",
         "进餐",
         "饭"
-      ]
+      ],
+      "example": "We had a big meal together.",
+      "exampleZh": "我们一起吃了一顿大餐。"
     },
     {
       "id": "traffic",
@@ -15339,7 +16175,9 @@
         "交易",
         "做买卖",
         "用……作交换"
-      ]
+      ],
+      "example": "The traffic is heavy today.",
+      "exampleZh": "今天交通很拥堵。"
     },
     {
       "id": "chest",
@@ -15353,7 +16191,9 @@
         "胸",
         "胸部"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Put your hands on your chest.",
+      "exampleZh": "把手放在胸口。"
     },
     {
       "id": "thick",
@@ -15372,7 +16212,9 @@
         "密地",
         "最浓处",
         "最厚处"
-      ]
+      ],
+      "example": "The book is very thick.",
+      "exampleZh": "这本书很厚。"
     },
     {
       "id": "museum",
@@ -15438,7 +16280,9 @@
         "刚刚",
         "几乎不"
       ],
-      "pos": "副词"
+      "pos": "副词",
+      "example": "I hardly know him.",
+      "exampleZh": "我几乎不认识他。"
     },
     {
       "id": "sick",
@@ -15486,7 +16330,9 @@
         "慢地",
         "迟缓地",
         "慢下来"
-      ]
+      ],
+      "example": "The old bus is slow.",
+      "exampleZh": "这辆旧公交车很慢。"
     },
     {
       "id": "wake",
@@ -15534,7 +16380,9 @@
       "accept": [
         "我们自己"
       ],
-      "pos": "代词"
+      "pos": "代词",
+      "example": "We cooked dinner ourselves.",
+      "exampleZh": "我们自己做了晚饭。"
     },
     {
       "id": "brown",
@@ -15549,7 +16397,9 @@
         "褐色",
         "褐色的",
         "变褐色"
-      ]
+      ],
+      "example": "She has brown eyes.",
+      "exampleZh": "她有棕色的眼睛。"
     },
     {
       "id": "shirt",
@@ -15561,7 +16411,9 @@
       "accept": [
         "衬衫",
         "衬衣"
-      ]
+      ],
+      "example": "He wore a white shirt.",
+      "exampleZh": "他穿了一件白衬衫。"
     },
     {
       "id": "pilot",
@@ -15598,7 +16450,9 @@
         "提醒",
         "发出警告"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "I warn you not to run.",
+      "exampleZh": "我警告你别跑。"
     },
     {
       "id": "cat",
@@ -15631,7 +16485,9 @@
         "似雪般落下",
         "使雪白",
         "用雪覆盖"
-      ]
+      ],
+      "example": "It will snow tomorrow.",
+      "exampleZh": "明天会下雪。"
     },
     {
       "id": "steal",
@@ -15645,7 +16501,9 @@
         "剽窃",
         "偷偷地做"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Do not steal other people's things.",
+      "exampleZh": "不要偷别人的东西。"
     },
     {
       "id": "meat",
@@ -15718,7 +16576,9 @@
       ],
       "accept": [
         "篮球"
-      ]
+      ],
+      "example": "He plays basketball every day.",
+      "exampleZh": "他每天打篮球。"
     },
     {
       "id": "hill",
@@ -15735,7 +16595,9 @@
         "丘陵",
         "作成土堆",
         "堆成小丘"
-      ]
+      ],
+      "example": "We climb the hill.",
+      "exampleZh": "我们爬这座小山。"
     },
     {
       "id": "crazy",
@@ -15749,7 +16611,9 @@
         "发狂的",
         "狂热的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "That idea is crazy.",
+      "exampleZh": "那个想法太疯狂了。"
     },
     {
       "id": "dad",
@@ -15780,7 +16644,9 @@
         "踢",
         "反冲",
         "反抗"
-      ]
+      ],
+      "example": "Don't kick the ball hard.",
+      "exampleZh": "别用力踢球。"
     },
     {
       "id": "ancient",
@@ -15794,7 +16660,9 @@
         "古代的",
         "古老的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "This is an ancient city.",
+      "exampleZh": "这是一座古城。"
     },
     {
       "id": "silence",
@@ -15811,7 +16679,9 @@
         "无声",
         "使缄默",
         "安静"
-      ]
+      ],
+      "example": "Please keep silence.",
+      "exampleZh": "请保持安静。"
     },
     {
       "id": "golden",
@@ -15825,7 +16695,9 @@
         "金的",
         "含金的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "She has golden hair.",
+      "exampleZh": "她有一头金发。"
     },
     {
       "id": "used",
@@ -15839,7 +16711,9 @@
         "使用过的",
         "二手的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "This is a used book.",
+      "exampleZh": "这是一本旧书。"
     },
     {
       "id": "bowl",
@@ -15885,7 +16759,9 @@
         "门厅",
         "走廊"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Wait in the hall.",
+      "exampleZh": "在大厅里等。"
     },
     {
       "id": "trust",
@@ -15902,7 +16778,9 @@
         "信赖",
         "信托的",
         "托拉斯的"
-      ]
+      ],
+      "example": "I trust my parents.",
+      "exampleZh": "我信任我的父母。"
     },
     {
       "id": "ocean",
@@ -15916,7 +16794,9 @@
         "海洋",
         "广阔"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The ocean is very big.",
+      "exampleZh": "海洋非常大。"
     },
     {
       "id": "row",
@@ -15935,7 +16815,9 @@
         "划",
         "划船",
         "划动"
-      ]
+      ],
+      "example": "Sit in the front row.",
+      "exampleZh": "坐在前排。"
     },
     {
       "id": "afford",
@@ -15949,7 +16831,9 @@
         "买得起",
         "足以"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "I can't afford it.",
+      "exampleZh": "我买不起它。"
     },
     {
       "id": "fix",
@@ -15968,7 +16852,9 @@
         "注视",
         "困境",
         "方位"
-      ]
+      ],
+      "example": "Can you fix my bike?",
+      "exampleZh": "你能修我的自行车吗？"
     },
     {
       "id": "mirror",
@@ -15985,7 +16871,9 @@
         "写真",
         "反映",
         "映出"
-      ]
+      ],
+      "example": "Look in the mirror.",
+      "exampleZh": "照照镜子。"
     },
     {
       "id": "tooth",
@@ -16041,7 +16929,9 @@
         "电话",
         "电话机",
         "打电话"
-      ]
+      ],
+      "example": "The telephone is ringing.",
+      "exampleZh": "电话在响。"
     },
     {
       "id": "secret",
@@ -16072,7 +16962,9 @@
       "accept": [
         "卧室"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "My bedroom is small.",
+      "exampleZh": "我的卧室很小。"
     },
     {
       "id": "nurse",
@@ -16105,7 +16997,9 @@
       "accept": [
         "无论何处"
       ],
-      "pos": "副词"
+      "pos": "副词",
+      "example": "You can sit anywhere.",
+      "exampleZh": "你可以坐任何地方。"
     },
     {
       "id": "pleasure",
@@ -16120,7 +17014,9 @@
         "快乐",
         "愉快",
         "高兴"
-      ]
+      ],
+      "example": "It's a pleasure to meet you.",
+      "exampleZh": "很高兴见到你。"
     },
     {
       "id": "master",
@@ -16139,7 +17035,9 @@
         "主要的",
         "征服",
         "控制"
-      ]
+      ],
+      "example": "The dog obeyed its master.",
+      "exampleZh": "狗听主人的话。"
     },
     {
       "id": "fun",
@@ -16156,7 +17054,9 @@
         "玩笑",
         "开玩笑",
         "供娱乐用的"
-      ]
+      ],
+      "example": "We had fun today.",
+      "exampleZh": "我们今天玩得很开心。"
     },
     {
       "id": "wing",
@@ -16174,7 +17074,9 @@
         "给……装上翼",
         "飞过",
         "飞行"
-      ]
+      ],
+      "example": "The bird has a broken wing.",
+      "exampleZh": "鸟儿的一只翅膀断了。"
     },
     {
       "id": "separate",
@@ -16193,7 +17095,9 @@
         "各别的",
         "分开",
         "隔开"
-      ]
+      ],
+      "example": "Please separate the books.",
+      "exampleZh": "请把书分开。"
     },
     {
       "id": "doubt",
@@ -16208,7 +17112,9 @@
         "怀疑",
         "疑惑",
         "不信"
-      ]
+      ],
+      "example": "I doubt his words.",
+      "exampleZh": "我怀疑他的话。"
     },
     {
       "id": "hero",
@@ -16243,7 +17149,9 @@
         "笼罩",
         "乌云密布",
         "阴沉"
-      ]
+      ],
+      "example": "There is a white cloud.",
+      "exampleZh": "有一朵白云。"
     },
     {
       "id": "winner",
@@ -16257,7 +17165,9 @@
         "胜利者",
         "优胜者"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "She is the winner.",
+      "exampleZh": "她是获胜者。"
     },
     {
       "id": "busy",
@@ -16288,7 +17198,9 @@
         "摹仿",
         "复印",
         "抄袭"
-      ]
+      ],
+      "example": "Please copy this page.",
+      "exampleZh": "请复印这一页。"
     },
     {
       "id": "cheap",
@@ -16330,7 +17242,9 @@
         "盘子",
         "碟"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Put the dish on the table.",
+      "exampleZh": "把盘子放在桌上。"
     },
     {
       "id": "beach",
@@ -16342,7 +17256,9 @@
       "accept": [
         "海滩"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We play on the beach.",
+      "exampleZh": "我们在海滩上玩。"
     },
     {
       "id": "everywhere",
@@ -16356,7 +17272,9 @@
         "各处",
         "到处"
       ],
-      "pos": "副词"
+      "pos": "副词",
+      "example": "Flowers are everywhere.",
+      "exampleZh": "到处都有花。"
     },
     {
       "id": "divide",
@@ -16373,7 +17291,9 @@
         "分配",
         "分",
         "分水岭"
-      ]
+      ],
+      "example": "Divide ten by two.",
+      "exampleZh": "十除以二。"
     },
     {
       "id": "terrible",
@@ -16439,7 +17359,9 @@
         "奔",
         "使冲",
         "匆忙地做"
-      ]
+      ],
+      "example": "Don't rush to school.",
+      "exampleZh": "别匆忙去学校。"
     },
     {
       "id": "tired",
@@ -16483,7 +17405,9 @@
         "火柴",
         "相配",
         "匹配"
-      ]
+      ],
+      "example": "We watched a football match.",
+      "exampleZh": "我们看了一场足球赛。"
     },
     {
       "id": "beside",
@@ -16530,7 +17454,9 @@
         "废弃的",
         "荒芜的",
         "消耗"
-      ]
+      ],
+      "example": "Don't waste water.",
+      "exampleZh": "别浪费水。"
     },
     {
       "id": "experiment",
@@ -16545,7 +17471,9 @@
         "实验",
         "试验",
         "尝试"
-      ]
+      ],
+      "example": "We did a science experiment.",
+      "exampleZh": "我们做了一个科学实验。"
     },
     {
       "id": "engineer",
@@ -16562,7 +17490,9 @@
         "工兵",
         "设计",
         "监造"
-      ]
+      ],
+      "example": "My uncle is an engineer.",
+      "exampleZh": "我叔叔是工程师。"
     },
     {
       "id": "wheel",
@@ -16581,7 +17511,9 @@
         "转动",
         "旋转",
         "转弯"
-      ]
+      ],
+      "example": "The car has four wheels.",
+      "exampleZh": "这辆车有四个轮子。"
     },
     {
       "id": "secretary",
@@ -16595,7 +17527,9 @@
         "秘书",
         "书记"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "She works as a secretary.",
+      "exampleZh": "她做秘书工作。"
     },
     {
       "id": "gate",
@@ -16610,7 +17544,9 @@
         "门",
         "牌楼",
         "装门于"
-      ]
+      ],
+      "example": "Close the gate, please.",
+      "exampleZh": "请把大门关上。"
     },
     {
       "id": "solid",
@@ -16625,7 +17561,9 @@
         "固体",
         "坚硬的",
         "稳固的"
-      ]
+      ],
+      "example": "Ice is solid water.",
+      "exampleZh": "冰是固态的水。"
     },
     {
       "id": "noise",
@@ -16659,7 +17597,9 @@
         "草",
         "草原"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Don't walk on the grass.",
+      "exampleZh": "勿践踏草地。"
     },
     {
       "id": "hat",
@@ -16672,7 +17612,9 @@
       "accept": [
         "帽子",
         "给……戴帽子"
-      ]
+      ],
+      "example": "He wears a black hat.",
+      "exampleZh": "他戴着一顶黑帽子。"
     },
     {
       "id": "succeed",
@@ -16688,7 +17630,9 @@
         "继承",
         "接替"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "I hope you succeed.",
+      "exampleZh": "我希望你成功。"
     },
     {
       "id": "celebrate",
@@ -16702,7 +17646,9 @@
         "庆祝",
         "祝贺"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "We celebrate Spring Festival.",
+      "exampleZh": "我们庆祝春节。"
     },
     {
       "id": "useful",
@@ -16778,7 +17724,9 @@
         "高度",
         "海拔"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "What is your height?",
+      "exampleZh": "你的身高是多少？"
     },
     {
       "id": "plenty",
@@ -16795,7 +17743,9 @@
         "很多",
         "很多的",
         "足够的"
-      ]
+      ],
+      "example": "We have plenty of time.",
+      "exampleZh": "我们有充足的时间。"
     },
     {
       "id": "proper",
@@ -16812,7 +17762,9 @@
         "固有的",
         "完全地",
         "彻底地"
-      ]
+      ],
+      "example": "Wear proper clothes.",
+      "exampleZh": "穿合适的衣服。"
     },
     {
       "id": "weak",
@@ -16860,7 +17812,9 @@
         "乘客",
         "旅客"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The bus is full of passengers.",
+      "exampleZh": "公共汽车上满是乘客。"
     },
     {
       "id": "regard",
@@ -16877,7 +17831,9 @@
         "注意",
         "视为",
         "注视"
-      ]
+      ],
+      "example": "I regard her as my friend.",
+      "exampleZh": "我把她当作朋友。"
     },
     {
       "id": "twenty",
@@ -16891,7 +17847,9 @@
         "二十",
         "二十个"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "I am twenty years old.",
+      "exampleZh": "我二十岁。"
     },
     {
       "id": "knock",
@@ -16908,7 +17866,9 @@
         "敲打",
         "敲击",
         "互撞"
-      ]
+      ],
+      "example": "Knock on the door first.",
+      "exampleZh": "先敲敲门。"
     },
     {
       "id": "lab",
@@ -16922,7 +17882,9 @@
         "实验室",
         "研究室"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We study in the lab.",
+      "exampleZh": "我们在实验室学习。"
     },
     {
       "id": "cheese",
@@ -16934,7 +17896,9 @@
       "accept": [
         "乳酪"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "I like cheese on bread.",
+      "exampleZh": "我喜欢面包加奶酪。"
     },
     {
       "id": "sir",
@@ -16948,7 +17912,9 @@
         "先生",
         "阁下"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Yes, sir.",
+      "exampleZh": "是的，先生。"
     },
     {
       "id": "bread",
@@ -17007,7 +17973,9 @@
         "航线",
         "航线的设备"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Which airline did you take?",
+      "exampleZh": "你坐哪家航空公司？"
     },
     {
       "id": "library",
@@ -17091,7 +18059,9 @@
         "邮政",
         "帖子",
         "快速行进"
-      ]
+      ],
+      "example": "I will post the letter.",
+      "exampleZh": "我会把信寄出去。"
     },
     {
       "id": "steel",
@@ -17110,7 +18080,9 @@
         "钢制的",
         "使坚强",
         "钢化"
-      ]
+      ],
+      "example": "The bridge is made of steel.",
+      "exampleZh": "这座桥是钢制的。"
     },
     {
       "id": "shout",
@@ -17145,7 +18117,9 @@
         "沉默的",
         "安静的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "The room was silent.",
+      "exampleZh": "房间里鸦雀无声。"
     },
     {
       "id": "suppose",
@@ -17161,7 +18135,9 @@
         "假设",
         "料想"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "I suppose you are right.",
+      "exampleZh": "我想你是对的。"
     },
     {
       "id": "bike",
@@ -17205,7 +18181,9 @@
       "accept": [
         "将"
       ],
-      "pos": "助动词"
+      "pos": "助动词",
+      "example": "We shall meet tomorrow.",
+      "exampleZh": "我们明天见面。"
     },
     {
       "id": "double",
@@ -17222,7 +18200,9 @@
         "两倍的",
         "双重的",
         "使加倍"
-      ]
+      ],
+      "example": "I'll have a double room.",
+      "exampleZh": "我要一间双人房。"
     },
     {
       "id": "sand",
@@ -17239,7 +18219,9 @@
         "沙子",
         "撒沙",
         "以沙掩盖"
-      ]
+      ],
+      "example": "Children play in the sand.",
+      "exampleZh": "孩子们在沙子里玩。"
     },
     {
       "id": "print",
@@ -17254,7 +18236,9 @@
         "打印",
         "版",
         "印刷"
-      ]
+      ],
+      "example": "Please print this file.",
+      "exampleZh": "请打印这个文件。"
     },
     {
       "id": "passage",
@@ -17289,7 +18273,9 @@
       "accept": [
         "答复",
         "回答"
-      ]
+      ],
+      "example": "Please reply soon.",
+      "exampleZh": "请尽快回复。"
     },
     {
       "id": "lock",
@@ -17307,7 +18293,9 @@
         "锁上",
         "锁住",
         "啮合"
-      ]
+      ],
+      "example": "Lock the door at night.",
+      "exampleZh": "晚上把门锁上。"
     },
     {
       "id": "discovery",
@@ -17321,7 +18309,9 @@
         "发现",
         "被发现的事物"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "It was an important discovery.",
+      "exampleZh": "那是一项重要发现。"
     },
     {
       "id": "stream",
@@ -17338,7 +18328,9 @@
         "小河",
         "流出",
         "流动"
-      ]
+      ],
+      "example": "A stream runs by the village.",
+      "exampleZh": "一条小溪流过村子。"
     },
     {
       "id": "sale",
@@ -17352,7 +18344,9 @@
         "出售",
         "卖"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "These shoes are on sale.",
+      "exampleZh": "这些鞋正在打折。"
     },
     {
       "id": "hello",
@@ -17379,7 +18373,9 @@
         "故事",
         "谎言"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Grandma told us a tale.",
+      "exampleZh": "奶奶给我们讲了一个故事。"
     },
     {
       "id": "knife",
@@ -17418,7 +18414,9 @@
         "玩笑",
         "开玩笑",
         "取笑"
-      ]
+      ],
+      "example": "He told a funny joke.",
+      "exampleZh": "他讲了个有趣的笑话。"
     },
     {
       "id": "coat",
@@ -17433,7 +18431,9 @@
         "外套",
         "外面覆盖",
         "给……穿外套"
-      ]
+      ],
+      "example": "Put on your warm coat.",
+      "exampleZh": "穿上你的厚外套。"
     },
     {
       "id": "potato",
@@ -17464,7 +18464,9 @@
         "生存",
         "使喘息"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Breathe deeply and relax.",
+      "exampleZh": "深呼吸，放松。"
     },
     {
       "id": "jacket",
@@ -17481,7 +18483,9 @@
         "外套",
         "给……穿夹克",
         "给……装护套"
-      ]
+      ],
+      "example": "She bought a new jacket.",
+      "exampleZh": "她买了一件新夹克。"
     },
     {
       "id": "glad",
@@ -17516,7 +18520,9 @@
         "熨斗",
         "烫平",
         "熨"
-      ]
+      ],
+      "example": "Pans are often made of iron.",
+      "exampleZh": "平底锅常用铁制成。"
     },
     {
       "id": "kiss",
@@ -17529,7 +18535,9 @@
       "accept": [
         "吻",
         "接吻"
-      ]
+      ],
+      "example": "Mom gave me a kiss.",
+      "exampleZh": "妈妈亲了我一下。"
     },
     {
       "id": "illness",
@@ -17563,7 +18571,9 @@
         "戴帽子",
         "覆盖",
         "脱帽致意"
-      ]
+      ],
+      "example": "He wore a red cap.",
+      "exampleZh": "他戴着一顶红帽子。"
     },
     {
       "id": "habit",
@@ -17615,7 +18625,9 @@
         "每当",
         "不论何时",
         "每逢"
-      ]
+      ],
+      "example": "Call me whenever you need help.",
+      "exampleZh": "需要帮助时随时给我打电话。"
     },
     {
       "id": "boss",
@@ -17648,7 +18660,9 @@
         "符号",
         "象征"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The dove is a symbol of peace.",
+      "exampleZh": "鸽子是和平的象征。"
     },
     {
       "id": "monitor",
@@ -17665,7 +18679,9 @@
         "级长",
         "监视",
         "监听"
-      ]
+      ],
+      "example": "He is our class monitor.",
+      "exampleZh": "他是我们班长。"
     },
     {
       "id": "usual",
@@ -17700,7 +18716,9 @@
         "球形的",
         "围着",
         "附近"
-      ]
+      ],
+      "example": "The ball is round.",
+      "exampleZh": "球是圆的。"
     },
     {
       "id": "breakfast",
@@ -17781,7 +18799,9 @@
         "观光客",
         "旅行者",
         "旅游的"
-      ]
+      ],
+      "example": "Many tourists visit Shanghai.",
+      "exampleZh": "许多游客来上海。"
     },
     {
       "id": "tomato",
@@ -17812,7 +18832,9 @@
         "奶油",
         "黄油",
         "涂黄油于"
-      ]
+      ],
+      "example": "Spread butter on the bread.",
+      "exampleZh": "在面包上涂黄油。"
     },
     {
       "id": "bathroom",
@@ -17826,7 +18848,9 @@
         "浴室",
         "厕所"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The bathroom is upstairs.",
+      "exampleZh": "浴室在楼上。"
     },
     {
       "id": "tower",
@@ -17843,7 +18867,9 @@
         "高楼",
         "高耸",
         "翱翔"
-      ]
+      ],
+      "example": "The tower is very tall.",
+      "exampleZh": "这座塔很高。"
     },
     {
       "id": "smoke",
@@ -17862,7 +18888,9 @@
         "冒烟",
         "以烟熏",
         "抽烟而导致……"
-      ]
+      ],
+      "example": "Don't smoke here.",
+      "exampleZh": "别在这里吸烟。"
     },
     {
       "id": "toy",
@@ -17881,7 +18909,9 @@
         "作为玩具的",
         "玩弄",
         "戏弄"
-      ]
+      ],
+      "example": "The child got a new toy.",
+      "exampleZh": "孩子得到了一个新玩具。"
     },
     {
       "id": "prisoner",
@@ -17895,7 +18925,9 @@
         "囚犯",
         "犯人"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The prisoner escaped.",
+      "exampleZh": "囚犯逃跑了。"
     },
     {
       "id": "smooth",
@@ -17914,7 +18946,9 @@
         "烫平",
         "变平滑",
         "变平静"
-      ]
+      ],
+      "example": "The table feels smooth.",
+      "exampleZh": "桌子摸上去很光滑。"
     },
     {
       "id": "birthday",
@@ -17943,7 +18977,9 @@
         "海岸",
         "滑坡",
         "沿海岸而行"
-      ]
+      ],
+      "example": "We walked along the coast.",
+      "exampleZh": "我们沿着海岸散步。"
     },
     {
       "id": "silver",
@@ -17961,7 +18997,9 @@
         "银的",
         "银制的",
         "镀银"
-      ]
+      ],
+      "example": "She wore a silver ring.",
+      "exampleZh": "她戴着一枚银戒指。"
     },
     {
       "id": "flag",
@@ -17979,7 +19017,9 @@
         "悬旗",
         "打旗号",
         "无力地下垂"
-      ]
+      ],
+      "example": "Raise the national flag.",
+      "exampleZh": "升起国旗。"
     },
     {
       "id": "gentleman",
@@ -17993,7 +19033,9 @@
         "绅士",
         "先生"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "He is a true gentleman.",
+      "exampleZh": "他是个真正的绅士。"
     },
     {
       "id": "moon",
@@ -18005,7 +19047,9 @@
       "accept": [
         "月亮",
         "月球"
-      ]
+      ],
+      "example": "The moon is bright tonight.",
+      "exampleZh": "今晚月亮很亮。"
     },
     {
       "id": "swing",
@@ -18023,7 +19067,9 @@
         "悬挂",
         "挥舞",
         "使旋转"
-      ]
+      ],
+      "example": "The kids play on the swing.",
+      "exampleZh": "孩子们在秋千上玩。"
     },
     {
       "id": "dig",
@@ -18038,7 +19084,9 @@
         "挖",
         "翻土",
         "挖掘"
-      ]
+      ],
+      "example": "They dig a hole in the ground.",
+      "exampleZh": "他们在地上挖了个洞。"
     },
     {
       "id": "wet",
@@ -18049,7 +19097,9 @@
       ],
       "accept": [
         "湿的"
-      ]
+      ],
+      "example": "My shoes are wet.",
+      "exampleZh": "我的鞋湿了。"
     },
     {
       "id": "pink",
@@ -18066,7 +19116,9 @@
         "石竹花",
         "粉红的",
         "石竹科的"
-      ]
+      ],
+      "example": "She likes pink flowers.",
+      "exampleZh": "她喜欢粉色的花。"
     },
     {
       "id": "poem",
@@ -18080,7 +19132,9 @@
         "诗",
         "诗般美的事物"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "He wrote a short poem.",
+      "exampleZh": "他写了一首短诗。"
     },
     {
       "id": "grandmother",
@@ -18112,7 +19166,9 @@
         "第五",
         "五分之一"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "May is the fifth month.",
+      "exampleZh": "五月是第五个月。"
     },
     {
       "id": "stomach",
@@ -18129,7 +19185,9 @@
         "食欲",
         "吃下",
         "忍受"
-      ]
+      ],
+      "example": "My stomach hurts.",
+      "exampleZh": "我胃疼。"
     },
     {
       "id": "weigh",
@@ -18147,7 +19205,9 @@
         "称分量",
         "有意义",
         "过秤"
-      ]
+      ],
+      "example": "How much do you weigh?",
+      "exampleZh": "你体重多少？"
     },
     {
       "id": "suggestion",
@@ -18180,7 +19240,9 @@
         "邮政",
         "邮寄",
         "给……穿盔甲"
-      ]
+      ],
+      "example": "I got some mail today.",
+      "exampleZh": "我今天收到一些邮件。"
     },
     {
       "id": "concert",
@@ -18197,7 +19259,9 @@
         "和声",
         "协力",
         "协调"
-      ]
+      ],
+      "example": "We went to a concert.",
+      "exampleZh": "我们去听了一场音乐会。"
     },
     {
       "id": "intention",
@@ -18211,7 +19275,9 @@
         "意图",
         "目的"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "What is your intention?",
+      "exampleZh": "你的意图是什么？"
     },
     {
       "id": "honest",
@@ -18241,7 +19307,9 @@
         "说话人",
         "讲演者"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The speaker spoke clearly.",
+      "exampleZh": "演讲者讲得很清楚。"
     },
     {
       "id": "cake",
@@ -18280,7 +19348,9 @@
         "热门的",
         "使发出爆裂声",
         "开枪打"
-      ]
+      ],
+      "example": "I like pop music.",
+      "exampleZh": "我喜欢流行音乐。"
     },
     {
       "id": "advise",
@@ -18298,7 +19368,9 @@
         "提意见",
         "商量"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Teachers advise us to study hard.",
+      "exampleZh": "老师劝我们努力学习。"
     },
     {
       "id": "wealth",
@@ -18312,7 +19384,9 @@
         "财富",
         "资源"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Health is better than wealth.",
+      "exampleZh": "健康胜过财富。"
     },
     {
       "id": "flat",
@@ -18331,7 +19405,9 @@
         "断然地",
         "扁平物",
         "平面"
-      ]
+      ],
+      "example": "The land here is flat.",
+      "exampleZh": "这里的地势很平坦。"
     },
     {
       "id": "mad",
@@ -18346,7 +19422,9 @@
         "疯狂的",
         "发疯的",
         "狂怒"
-      ]
+      ],
+      "example": "Don't get mad at me.",
+      "exampleZh": "别对我生气。"
     },
     {
       "id": "vacation",
@@ -18358,7 +19436,9 @@
       "accept": [
         "假期",
         "假日"
-      ]
+      ],
+      "example": "We are on vacation.",
+      "exampleZh": "我们在度假。"
     },
     {
       "id": "heaven",
@@ -18372,7 +19452,9 @@
         "天堂",
         "上帝"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The sky looks like heaven.",
+      "exampleZh": "天空美得像天堂。"
     },
     {
       "id": "clock",
@@ -18417,7 +19499,9 @@
         "打扫",
         "掸去",
         "扫"
-      ]
+      ],
+      "example": "Sweep the floor, please.",
+      "exampleZh": "请扫地。"
     },
     {
       "id": "ceiling",
@@ -18429,7 +19513,9 @@
       "accept": [
         "天花板"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "There is a fan on the ceiling.",
+      "exampleZh": "天花板上有个电扇。"
     },
     {
       "id": "bell",
@@ -18443,7 +19529,9 @@
         "铃",
         "钟"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The school bell rings.",
+      "exampleZh": "学校的铃响了。"
     },
     {
       "id": "furniture",
@@ -18457,7 +19545,9 @@
         "家具",
         "帆具"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We bought new furniture.",
+      "exampleZh": "我们买了新家具。"
     },
     {
       "id": "communicate",
@@ -18473,7 +19563,9 @@
         "传达",
         "通讯"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "We communicate by email.",
+      "exampleZh": "我们用电子邮件交流。"
     },
     {
       "id": "stranger",
@@ -18516,7 +19608,9 @@
         "电的",
         "导电的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "This is an electric fan.",
+      "exampleZh": "这是一台电风扇。"
     },
     {
       "id": "stupid",
@@ -18530,7 +19624,9 @@
         "愚蠢的",
         "麻木的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "That was a stupid mistake.",
+      "exampleZh": "那是个愚蠢的错误。"
     },
     {
       "id": "cousin",
@@ -18568,7 +19664,9 @@
         "瞎的",
         "使失明",
         "蒙蔽"
-      ]
+      ],
+      "example": "The blind man needs help.",
+      "exampleZh": "盲人需要帮助。"
     },
     {
       "id": "translate",
@@ -18584,7 +19682,9 @@
         "解释",
         "被译"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Can you translate this sentence?",
+      "exampleZh": "你能翻译这个句子吗？"
     },
     {
       "id": "rice",
@@ -18618,7 +19718,9 @@
         "正直的",
         "成直角地",
         "对准地"
-      ]
+      ],
+      "example": "Draw a square on the paper.",
+      "exampleZh": "在纸上画一个正方形。"
     },
     {
       "id": "friendly",
@@ -18649,7 +19751,9 @@
       "accept": [
         "色拉"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "I'd like a fruit salad.",
+      "exampleZh": "我想要一份水果色拉。"
     },
     {
       "id": "dialogue",
@@ -18662,7 +19766,9 @@
       "accept": [
         "对话",
         "用对话表达"
-      ]
+      ],
+      "example": "Read the dialogue aloud.",
+      "exampleZh": "大声朗读这段对话。"
     },
     {
       "id": "pride",
@@ -18677,7 +19783,9 @@
         "骄傲",
         "自尊心",
         "以……自豪"
-      ]
+      ],
+      "example": "She takes pride in her work.",
+      "exampleZh": "她对自己的工作感到自豪。"
     },
     {
       "id": "dismiss",
@@ -18691,7 +19799,9 @@
         "解散",
         "开除"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "The teacher dismissed the class.",
+      "exampleZh": "老师让学生下课了。"
     },
     {
       "id": "freeze",
@@ -18710,7 +19820,9 @@
         "使冻住",
         "结冰",
         "凝固"
-      ]
+      ],
+      "example": "Water will freeze in winter.",
+      "exampleZh": "水在冬天会结冰。"
     },
     {
       "id": "god",
@@ -18725,7 +19837,9 @@
         "上帝",
         "神像",
         "使神化"
-      ]
+      ],
+      "example": "Many people believe in God.",
+      "exampleZh": "许多人相信上帝。"
     },
     {
       "id": "joy",
@@ -18742,7 +19856,9 @@
         "乐事",
         "使快乐",
         "令人高兴"
-      ]
+      ],
+      "example": "The news filled us with joy.",
+      "exampleZh": "这消息让我们充满喜悦。"
     },
     {
       "id": "thirty",
@@ -18756,7 +19872,9 @@
         "三十",
         "三十个"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "There are thirty students here.",
+      "exampleZh": "这里有三十名学生。"
     },
     {
       "id": "swim",
@@ -18794,7 +19912,9 @@
         "使松弛",
         "缓和"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Sit down and relax.",
+      "exampleZh": "坐下放松一下。"
     },
     {
       "id": "sudden",
@@ -18811,7 +19931,9 @@
         "忽然",
         "突然的",
         "意外的"
-      ]
+      ],
+      "example": "There was a sudden noise.",
+      "exampleZh": "突然传来一声响。"
     },
     {
       "id": "dirty",
@@ -18844,7 +19966,9 @@
         "斥责",
         "使用舌头",
         "吹管乐器"
-      ]
+      ],
+      "example": "The doctor looked at my tongue.",
+      "exampleZh": "医生看了我的舌头。"
     },
     {
       "id": "license",
@@ -18861,7 +19985,9 @@
         "许可证",
         "许可",
         "特许"
-      ]
+      ],
+      "example": "You need a driver's license.",
+      "exampleZh": "你需要驾驶执照。"
     },
     {
       "id": "introduction",
@@ -18875,7 +20001,9 @@
         "介绍",
         "传入"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Let me make an introduction.",
+      "exampleZh": "让我来介绍一下。"
     },
     {
       "id": "pale",
@@ -18894,7 +20022,9 @@
         "暗淡的",
         "变苍白",
         "变暗"
-      ]
+      ],
+      "example": "You look pale today.",
+      "exampleZh": "你今天脸色苍白。"
     },
     {
       "id": "ill",
@@ -18922,7 +20052,9 @@
         "架子",
         "搁板"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Put the book on the shelf.",
+      "exampleZh": "把书放在架子上。"
     },
     {
       "id": "grandfather",
@@ -18957,7 +20089,9 @@
         "姿态",
         "作手势",
         "作姿态"
-      ]
+      ],
+      "example": "He made a friendly gesture.",
+      "exampleZh": "他做了一个友好的手势。"
     },
     {
       "id": "math",
@@ -18990,7 +20124,9 @@
         "从后面而来的",
         "为……装尾",
         "附于其后"
-      ]
+      ],
+      "example": "The dog wagged its tail.",
+      "exampleZh": "狗摇了摇尾巴。"
     },
     {
       "id": "fifteen",
@@ -19004,7 +20140,9 @@
         "十五",
         "十五个"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "Fifteen minus five is ten.",
+      "exampleZh": "十五减五等于十。"
     },
     {
       "id": "soup",
@@ -19037,7 +20175,9 @@
         "作文",
         "创作"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "I wrote a composition.",
+      "exampleZh": "我写了一篇作文。"
     },
     {
       "id": "satisfy",
@@ -19055,7 +20195,9 @@
         "令人满意",
         "替人赎罪"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Does it satisfy you?",
+      "exampleZh": "这让你满意吗？"
     },
     {
       "id": "besides",
@@ -19070,7 +20212,9 @@
         "除……之外",
         "而且",
         "此外"
-      ]
+      ],
+      "example": "Besides math, I like English.",
+      "exampleZh": "除了数学，我还喜欢英语。"
     },
     {
       "id": "rapid",
@@ -19085,7 +20229,9 @@
         "迅速的",
         "飞快的",
         "急流"
-      ]
+      ],
+      "example": "He made rapid progress.",
+      "exampleZh": "他进步很快。"
     },
     {
       "id": "friendship",
@@ -19115,7 +20261,9 @@
         "五十",
         "五十个"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "My grandpa is fifty.",
+      "exampleZh": "我爷爷五十岁。"
     },
     {
       "id": "helpful",
@@ -19129,7 +20277,9 @@
         "有帮助的",
         "有益的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "You are very helpful.",
+      "exampleZh": "你很有帮助。"
     },
     {
       "id": "examination",
@@ -19143,7 +20293,9 @@
         "考试",
         "测验"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We have an examination next week.",
+      "exampleZh": "我们下周有考试。"
     },
     {
       "id": "tent",
@@ -19162,7 +20314,9 @@
         "宿营",
         "用帐篷遮盖",
         "使住帐篷"
-      ]
+      ],
+      "example": "They slept in a tent.",
+      "exampleZh": "他们睡在帐篷里。"
     },
     {
       "id": "cow",
@@ -19177,7 +20331,9 @@
         "母牛",
         "母兽",
         "威胁"
-      ]
+      ],
+      "example": "The cow gives us milk.",
+      "exampleZh": "奶牛给我们牛奶。"
     },
     {
       "id": "asleep",
@@ -19192,7 +20348,9 @@
         "睡着的",
         "长眠的",
         "熟睡地"
-      ]
+      ],
+      "example": "The baby is asleep.",
+      "exampleZh": "婴儿睡着了。"
     },
     {
       "id": "tennis",
@@ -19203,7 +20361,9 @@
       ],
       "accept": [
         "网球"
-      ]
+      ],
+      "example": "Do you play tennis?",
+      "exampleZh": "你打网球吗？"
     },
     {
       "id": "menu",
@@ -19237,7 +20397,9 @@
         "高声地",
         "大声地",
         "响的"
-      ]
+      ],
+      "example": "Don't speak so loud.",
+      "exampleZh": "别那么大声说话。"
     },
     {
       "id": "glove",
@@ -19250,7 +20412,9 @@
       "accept": [
         "手套",
         "给……戴手套"
-      ]
+      ],
+      "example": "Wear gloves in winter.",
+      "exampleZh": "冬天戴手套。"
     },
     {
       "id": "laboratory",
@@ -19264,7 +20428,9 @@
         "实验室",
         "研究室"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Meet me in the laboratory.",
+      "exampleZh": "在实验室见我。"
     },
     {
       "id": "cotton",
@@ -19279,7 +20445,9 @@
         "棉花",
         "和谐",
         "有好感"
-      ]
+      ],
+      "example": "This shirt is cotton.",
+      "exampleZh": "这件衬衫是棉的。"
     },
     {
       "id": "orange",
@@ -19312,7 +20480,9 @@
         "你的",
         "你们的"
       ],
-      "pos": "代词"
+      "pos": "代词",
+      "example": "This pen is yours.",
+      "exampleZh": "这支笔是你的。"
     },
     {
       "id": "hungry",
@@ -19344,7 +20514,9 @@
         "伤害",
         "损害",
         "打伤"
-      ]
+      ],
+      "example": "He had a wound on his leg.",
+      "exampleZh": "他腿上有一道伤口。"
     },
     {
       "id": "shower",
@@ -19362,7 +20534,9 @@
         "下阵雨",
         "淋湿",
         "倾注"
-      ]
+      ],
+      "example": "I take a shower every day.",
+      "exampleZh": "我每天淋浴。"
     },
     {
       "id": "borrow",
@@ -19376,7 +20550,9 @@
         "借",
         "借入"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "May I borrow your pen?",
+      "exampleZh": "我可以借你的笔吗？"
     },
     {
       "id": "twelve",
@@ -19390,7 +20566,9 @@
         "十二",
         "十二个"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "There are twelve months.",
+      "exampleZh": "一年有十二个月。"
     },
     {
       "id": "brush",
@@ -19408,7 +20586,9 @@
         "刷",
         "擦过",
         "掠过"
-      ]
+      ],
+      "example": "Brush your teeth every day.",
+      "exampleZh": "每天要刷牙。"
     },
     {
       "id": "wise",
@@ -19426,7 +20606,9 @@
         "知道",
         "教导",
         "告诉"
-      ]
+      ],
+      "example": "It is wise to save money.",
+      "exampleZh": "存钱是明智的。"
     },
     {
       "id": "basket",
@@ -19441,7 +20623,9 @@
         "篮",
         "篮子",
         "装入篮"
-      ]
+      ],
+      "example": "Put the apples in the basket.",
+      "exampleZh": "把苹果放进篮子里。"
     },
     {
       "id": "ugly",
@@ -19456,7 +20640,9 @@
         "丑陋的",
         "邪恶的",
         "丑陋的人"
-      ]
+      ],
+      "example": "The building looks ugly.",
+      "exampleZh": "那栋楼看起来很丑。"
     },
     {
       "id": "pet",
@@ -19475,7 +20661,9 @@
         "表示亲昵的",
         "宠爱",
         "溺爱"
-      ]
+      ],
+      "example": "I have a pet cat.",
+      "exampleZh": "我有一只宠物猫。"
     },
     {
       "id": "lovely",
@@ -19505,7 +20693,9 @@
         "每天的",
         "日常的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "These are everyday problems.",
+      "exampleZh": "这些是日常问题。"
     },
     {
       "id": "piano",
@@ -19517,7 +20707,9 @@
       "accept": [
         "钢琴"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "She plays the piano well.",
+      "exampleZh": "她钢琴弹得很好。"
     },
     {
       "id": "mouse",
@@ -19535,7 +20727,9 @@
         "捕鼠",
         "窥探",
         "探出"
-      ]
+      ],
+      "example": "A mouse ran under the table.",
+      "exampleZh": "一只老鼠从桌下跑过。"
     },
     {
       "id": "rope",
@@ -19553,7 +20747,9 @@
         "捆",
         "缚",
         "拧成绳状"
-      ]
+      ],
+      "example": "Tie it with a rope.",
+      "exampleZh": "用绳子把它系紧。"
     },
     {
       "id": "courage",
@@ -19567,7 +20763,9 @@
         "勇气",
         "胆量"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "It takes courage to try.",
+      "exampleZh": "尝试需要勇气。"
     },
     {
       "id": "coal",
@@ -19582,7 +20780,9 @@
         "煤",
         "木炭",
         "加煤"
-      ]
+      ],
+      "example": "They burn coal for heat.",
+      "exampleZh": "他们烧煤取暖。"
     },
     {
       "id": "dear",
@@ -19599,7 +20799,9 @@
         "亲爱的",
         "昂贵的",
         "啊"
-      ]
+      ],
+      "example": "Dear Mom, I miss you.",
+      "exampleZh": "亲爱的妈妈，我想你。"
     },
     {
       "id": "uncle",
@@ -19635,7 +20837,9 @@
         "指挥官",
         "率领",
         "指挥"
-      ]
+      ],
+      "example": "The captain led the team.",
+      "exampleZh": "队长带领队伍。"
     },
     {
       "id": "dare",
@@ -19652,7 +20856,9 @@
         "挑动",
         "敢",
         "胆敢"
-      ]
+      ],
+      "example": "I dare not tell the truth.",
+      "exampleZh": "我不敢说实话。"
     },
     {
       "id": "abroad",
@@ -19669,7 +20875,9 @@
         "到室外",
         "往国外的",
         "在室外的"
-      ]
+      ],
+      "example": "She studies abroad.",
+      "exampleZh": "她在国外学习。"
     },
     {
       "id": "shine",
@@ -19687,7 +20895,9 @@
         "使发光",
         "照耀",
         "发光"
-      ]
+      ],
+      "example": "The sun will shine tomorrow.",
+      "exampleZh": "明天太阳会照耀。"
     },
     {
       "id": "invent",
@@ -19701,7 +20911,9 @@
         "发明",
         "创作"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Who invented the telephone?",
+      "exampleZh": "谁发明了电话？"
     },
     {
       "id": "magic",
@@ -19718,7 +20930,9 @@
         "魔法",
         "魔术的",
         "有魔力的"
-      ]
+      ],
+      "example": "The children love magic shows.",
+      "exampleZh": "孩子们喜欢魔术表演。"
     },
     {
       "id": "physics",
@@ -19732,7 +20946,9 @@
         "物理学",
         "物理过程"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Physics is not easy.",
+      "exampleZh": "物理不容易。"
     },
     {
       "id": "jeans",
@@ -19746,7 +20962,9 @@
         "工装裤",
         "牛仔裤"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "He wears blue jeans.",
+      "exampleZh": "他穿着蓝色牛仔裤。"
     },
     {
       "id": "candy",
@@ -19797,7 +21015,9 @@
         "阴险的人",
         "曲折行进",
         "迂回"
-      ]
+      ],
+      "example": "I saw a snake in the zoo.",
+      "exampleZh": "我在动物园看见一条蛇。"
     },
     {
       "id": "march",
@@ -19816,7 +21036,9 @@
         "前进",
         "使行军",
         "使行进"
-      ]
+      ],
+      "example": "We march on March eighth.",
+      "exampleZh": "我们在三月八日游行。"
     },
     {
       "id": "excuse",
@@ -19848,7 +21070,9 @@
         "猪肉",
         "生小猪",
         "象猪般地生活"
-      ]
+      ],
+      "example": "The pig is pink.",
+      "exampleZh": "猪是粉色的。"
     },
     {
       "id": "beef",
@@ -19881,7 +21105,9 @@
       "accept": [
         "飞机"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The airplane took off.",
+      "exampleZh": "飞机起飞了。"
     },
     {
       "id": "duck",
@@ -19899,7 +21125,9 @@
         "闪避",
         "猛按……入水",
         "躲避"
-      ]
+      ],
+      "example": "The duck swims in the pond.",
+      "exampleZh": "鸭子在池塘里游泳。"
     },
     {
       "id": "sixth",
@@ -19913,7 +21141,9 @@
         "第六",
         "六分之一"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "She lives on the sixth floor.",
+      "exampleZh": "她住在六楼。"
     },
     {
       "id": "sandwich",
@@ -19930,7 +21160,9 @@
         "夹心面包",
         "插入",
         "夹入"
-      ]
+      ],
+      "example": "I ate a ham sandwich.",
+      "exampleZh": "我吃了一个火腿三明治。"
     },
     {
       "id": "lend",
@@ -19946,7 +21178,9 @@
         "贷款给",
         "贷款"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Can you lend me ten yuan?",
+      "exampleZh": "你能借我十元吗？"
     },
     {
       "id": "plain",
@@ -19965,7 +21199,9 @@
         "明白的",
         "清楚地",
         "显然地"
-      ]
+      ],
+      "example": "The answer is plain.",
+      "exampleZh": "答案很明显。"
     },
     {
       "id": "strict",
@@ -19999,7 +21235,9 @@
         "捕鼠",
         "变节",
         "弄蓬松"
-      ]
+      ],
+      "example": "A rat ran into the hole.",
+      "exampleZh": "一只老鼠跑进了洞。"
     },
     {
       "id": "bitter",
@@ -20016,7 +21254,9 @@
         "痛苦的",
         "刺骨",
         "变苦"
-      ]
+      ],
+      "example": "The medicine tastes bitter.",
+      "exampleZh": "药很苦。"
     },
     {
       "id": "pen",
@@ -20063,7 +21303,9 @@
       "accept": [
         "池塘",
         "筑成池塘"
-      ]
+      ],
+      "example": "Fish live in the pond.",
+      "exampleZh": "鱼生活在池塘里。"
     },
     {
       "id": "skirt",
@@ -20081,7 +21323,9 @@
         "位于……边缘",
         "绕过",
         "位于边缘"
-      ]
+      ],
+      "example": "She wore a long skirt.",
+      "exampleZh": "她穿着一条长裙。"
     },
     {
       "id": "guitar",
@@ -20093,7 +21337,9 @@
       "accept": [
         "吉他"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "He plays the guitar.",
+      "exampleZh": "他弹吉他。"
     },
     {
       "id": "towel",
@@ -20108,7 +21354,9 @@
         "手巾",
         "毛巾",
         "擦干身子"
-      ]
+      ],
+      "example": "Dry your hands with a towel.",
+      "exampleZh": "用毛巾擦干手。"
     },
     {
       "id": "prize",
@@ -20126,7 +21374,9 @@
         "得奖的",
         "珍视",
         "估价"
-      ]
+      ],
+      "example": "She won first prize.",
+      "exampleZh": "她赢得了一等奖。"
     },
     {
       "id": "festival",
@@ -20143,7 +21393,9 @@
         "喜庆的",
         "节日",
         "庆祝"
-      ]
+      ],
+      "example": "Spring Festival is important.",
+      "exampleZh": "春节很重要。"
     },
     {
       "id": "praise",
@@ -20160,7 +21412,9 @@
         "称赞",
         "赞扬",
         "表扬"
-      ]
+      ],
+      "example": "The teacher praised her.",
+      "exampleZh": "老师表扬了她。"
     },
     {
       "id": "forty",
@@ -20174,7 +21428,9 @@
         "四十",
         "四十个"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "Forty students passed the test.",
+      "exampleZh": "四十名学生通过了测验。"
     },
     {
       "id": "fork",
@@ -20194,7 +21450,9 @@
         "叉",
         "做成叉形",
         "叉起"
-      ]
+      ],
+      "example": "Use a fork to eat.",
+      "exampleZh": "用餐叉吃饭。"
     },
     {
       "id": "shame",
@@ -20211,7 +21469,9 @@
         "羞愧",
         "使羞愧",
         "侮辱"
-      ]
+      ],
+      "example": "What a shame!",
+      "exampleZh": "真可惜！"
     },
     {
       "id": "pleasant",
@@ -20225,7 +21485,9 @@
         "愉快的",
         "可爱的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "We had a pleasant trip.",
+      "exampleZh": "我们旅途愉快。"
     },
     {
       "id": "noon",
@@ -20239,7 +21501,9 @@
         "正午",
         "中午"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We eat lunch at noon.",
+      "exampleZh": "我们中午吃午饭。"
     },
     {
       "id": "doll",
@@ -20253,7 +21517,9 @@
         "洋娃娃",
         "无头脑的美丽女人"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The girl has a doll.",
+      "exampleZh": "女孩有一个洋娃娃。"
     },
     {
       "id": "handsome",
@@ -20267,7 +21533,9 @@
         "英俊的",
         "大方的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "He is a handsome boy.",
+      "exampleZh": "他是个英俊的男孩。"
     },
     {
       "id": "hers",
@@ -20279,7 +21547,9 @@
       "accept": [
         "她的"
       ],
-      "pos": "代词"
+      "pos": "代词",
+      "example": "The red bag is hers.",
+      "exampleZh": "红色的包是她的。"
     },
     {
       "id": "punish",
@@ -20293,7 +21563,9 @@
         "处罚",
         "惩罚"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Cheating will be punished.",
+      "exampleZh": "作弊会受到惩罚。"
     },
     {
       "id": "repair",
@@ -20308,7 +21580,9 @@
         "修理",
         "补救",
         "修补"
-      ]
+      ],
+      "example": "He can repair the watch.",
+      "exampleZh": "他能修这块表。"
     },
     {
       "id": "gym",
@@ -20322,7 +21596,9 @@
         "+体育馆",
         "体育训练"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We have PE in the gym.",
+      "exampleZh": "我们在体育馆上体育课。"
     },
     {
       "id": "purple",
@@ -20340,7 +21616,9 @@
         "紫色的",
         "帝王的",
         "成紫色"
-      ]
+      ],
+      "example": "She likes purple grapes.",
+      "exampleZh": "她喜欢紫色的葡萄。"
     },
     {
       "id": "cancel",
@@ -20357,7 +21635,9 @@
         "撤消",
         "删去",
         "相互抵销"
-      ]
+      ],
+      "example": "They canceled the meeting.",
+      "exampleZh": "他们取消了会议。"
     },
     {
       "id": "candle",
@@ -20370,7 +21650,9 @@
       "accept": [
         "蜡烛",
         "对着光检查"
-      ]
+      ],
+      "example": "Light a candle, please.",
+      "exampleZh": "请点一根蜡烛。"
     },
     {
       "id": "lamp",
@@ -20383,7 +21665,9 @@
       "accept": [
         "灯",
         "照亮"
-      ]
+      ],
+      "example": "Turn on the lamp.",
+      "exampleZh": "打开灯。"
     },
     {
       "id": "servant",
@@ -20397,7 +21681,9 @@
         "仆人",
         "有用物"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The servant cleaned the room.",
+      "exampleZh": "仆人打扫了房间。"
     },
     {
       "id": "silk",
@@ -20414,7 +21700,9 @@
         "绸",
         "丝的",
         "丝织的"
-      ]
+      ],
+      "example": "China is famous for silk.",
+      "exampleZh": "中国以丝绸闻名。"
     },
     {
       "id": "toilet",
@@ -20431,7 +21719,9 @@
         "梳妆",
         "打扮",
         "给……梳妆打扮"
-      ]
+      ],
+      "example": "Where is the toilet?",
+      "exampleZh": "厕所在哪里？"
     },
     {
       "id": "lonely",
@@ -20461,7 +21751,9 @@
         "愚蠢的",
         "糊涂的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "Don't be silly.",
+      "exampleZh": "别犯傻。"
     },
     {
       "id": "elder",
@@ -20478,7 +21770,9 @@
         "老人",
         "年长的",
         "资深的"
-      ]
+      ],
+      "example": "My elder brother is kind.",
+      "exampleZh": "我哥哥很和蔼。"
     },
     {
       "id": "treasure",
@@ -20495,7 +21789,9 @@
         "财富",
         "珍爱",
         "重视"
-      ]
+      ],
+      "example": "You are my treasure.",
+      "exampleZh": "你是我的宝贝。"
     },
     {
       "id": "ours",
@@ -20507,7 +21803,9 @@
       "accept": [
         "我们的"
       ],
-      "pos": "代词"
+      "pos": "代词",
+      "example": "This house is ours.",
+      "exampleZh": "这房子是我们的。"
     },
     {
       "id": "seventh",
@@ -20521,7 +21819,9 @@
         "第七",
         "七分之一"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "July is the seventh month.",
+      "exampleZh": "七月是第七个月。"
     },
     {
       "id": "drum",
@@ -20539,7 +21839,9 @@
         "击鼓",
         "作鼓声",
         "打鼓奏出"
-      ]
+      ],
+      "example": "He plays the drum.",
+      "exampleZh": "他打鼓。"
     },
     {
       "id": "sail",
@@ -20558,7 +21860,9 @@
         "启航",
         "航行于",
         "驾船"
-      ]
+      ],
+      "example": "We sail on the lake.",
+      "exampleZh": "我们在湖上航行。"
     },
     {
       "id": "accent",
@@ -20575,7 +21879,9 @@
         "口音",
         "重读",
         "加重音号于"
-      ]
+      ],
+      "example": "She has a British accent.",
+      "exampleZh": "她有英国口音。"
     },
     {
       "id": "wolf",
@@ -20592,7 +21898,9 @@
         "残忍贪婪之人",
         "狼吞虎咽",
         "大吃"
-      ]
+      ],
+      "example": "The wolf is dangerous.",
+      "exampleZh": "狼很危险。"
     },
     {
       "id": "aunt",
@@ -20624,7 +21932,9 @@
         "羊",
         "胆小者"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The sheep eats grass.",
+      "exampleZh": "羊吃草。"
     },
     {
       "id": "drawer",
@@ -20638,7 +21948,9 @@
         "抽屉",
         "开票人"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Keys are in the drawer.",
+      "exampleZh": "钥匙在抽屉里。"
     },
     {
       "id": "exam",
@@ -20668,7 +21980,9 @@
         "捕鲸",
         "使惨败",
         "猛揍"
-      ]
+      ],
+      "example": "The whale is very big.",
+      "exampleZh": "鲸鱼很大。"
     },
     {
       "id": "bee",
@@ -20682,7 +21996,9 @@
         "蜜蜂",
         "聚会"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "A bee makes honey.",
+      "exampleZh": "蜜蜂酿蜜。"
     },
     {
       "id": "mathematics",
@@ -20694,7 +22010,9 @@
       "accept": [
         "数学"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "I like mathematics.",
+      "exampleZh": "我喜欢数学。"
     },
     {
       "id": "pork",
@@ -20706,7 +22024,9 @@
       "accept": [
         "猪肉"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We had pork for lunch.",
+      "exampleZh": "我们午饭吃了猪肉。"
     },
     {
       "id": "fisherman",
@@ -20720,7 +22040,9 @@
         "渔夫",
         "钓鱼者"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The fisherman caught a fish.",
+      "exampleZh": "渔夫捕到了鱼。"
     },
     {
       "id": "eleven",
@@ -20734,7 +22056,9 @@
         "十一",
         "十一个"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "There are eleven boys.",
+      "exampleZh": "有十一个男孩。"
     },
     {
       "id": "spell",
@@ -20762,7 +22086,9 @@
         "狮子",
         "狮子座"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The lion is strong.",
+      "exampleZh": "狮子很强壮。"
     },
     {
       "id": "diary",
@@ -20774,7 +22100,9 @@
       "accept": [
         "日记"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "I write in my diary.",
+      "exampleZh": "我写日记。"
     },
     {
       "id": "spoon",
@@ -20810,7 +22138,9 @@
         "肥皂",
         "阿谀",
         "以肥皂洗"
-      ]
+      ],
+      "example": "Wash your hands with soap.",
+      "exampleZh": "用肥皂洗手。"
     },
     {
       "id": "elephant",
@@ -20822,7 +22152,9 @@
       "accept": [
         "象"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The elephant is huge.",
+      "exampleZh": "大象很大。"
     },
     {
       "id": "purse",
@@ -20839,7 +22171,9 @@
         "小钱袋",
         "缩拢",
         "皱起"
-      ]
+      ],
+      "example": "She lost her purse.",
+      "exampleZh": "她丢了钱包。"
     },
     {
       "id": "bicycle",
@@ -20868,7 +22202,9 @@
         "欺骗",
         "作弊",
         "逃脱"
-      ]
+      ],
+      "example": "Don't cheat on the test.",
+      "exampleZh": "考试不要作弊。"
     },
     {
       "id": "fever",
@@ -20899,7 +22235,9 @@
         "兔子",
         "猎兔",
         "让……见鬼去"
-      ]
+      ],
+      "example": "The rabbit has long ears.",
+      "exampleZh": "兔子耳朵很长。"
     },
     {
       "id": "coin",
@@ -20916,7 +22254,9 @@
         "金钱",
         "铸币",
         "创造"
-      ]
+      ],
+      "example": "He put a coin in.",
+      "exampleZh": "他投了一枚硬币。"
     },
     {
       "id": "upstairs",
@@ -20933,7 +22273,9 @@
         "在楼上",
         "向楼上",
         "楼层"
-      ]
+      ],
+      "example": "My room is upstairs.",
+      "exampleZh": "我的房间在楼上。"
     },
     {
       "id": "grandchild",
@@ -20947,7 +22289,9 @@
         "孙",
         "外孙女"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "She has one grandchild.",
+      "exampleZh": "她有一个孙辈。"
     },
     {
       "id": "shy",
@@ -20995,7 +22339,9 @@
         "第八",
         "八分之一"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "This is the eighth lesson.",
+      "exampleZh": "这是第八课。"
     },
     {
       "id": "notebook",
@@ -21009,7 +22355,9 @@
         "笔记本",
         "手册"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Open your notebook, please.",
+      "exampleZh": "请打开笔记本。"
     },
     {
       "id": "swimming",
@@ -21023,7 +22371,9 @@
         "游泳",
         "眩晕"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Swimming is good exercise.",
+      "exampleZh": "游泳是很好的运动。"
     },
     {
       "id": "pioneer",
@@ -21042,7 +22392,9 @@
         "开辟",
         "作先驱",
         "开路"
-      ]
+      ],
+      "example": "He is a young pioneer.",
+      "exampleZh": "他是少先队员。"
     },
     {
       "id": "wheat",
@@ -21054,7 +22406,9 @@
       "accept": [
         "小麦"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Farmers grow wheat here.",
+      "exampleZh": "农民在这里种小麦。"
     },
     {
       "id": "robot",
@@ -21068,7 +22422,9 @@
         "机械人",
         "自动机械"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The robot can talk.",
+      "exampleZh": "这个机器人会说话。"
     },
     {
       "id": "monkey",
@@ -21086,7 +22442,9 @@
         "淘气",
         "胡闹",
         "嘲弄"
-      ]
+      ],
+      "example": "The monkey likes bananas.",
+      "exampleZh": "猴子喜欢香蕉。"
     },
     {
       "id": "disturb",
@@ -21100,7 +22458,9 @@
         "扰乱",
         "妨碍"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Don't disturb me now.",
+      "exampleZh": "现在别打扰我。"
     },
     {
       "id": "spare",
@@ -21119,7 +22479,9 @@
         "备用的",
         "节约",
         "省掉"
-      ]
+      ],
+      "example": "Do you have spare time?",
+      "exampleZh": "你有空吗？"
     },
     {
       "id": "regret",
@@ -21136,7 +22498,9 @@
         "后悔",
         "为……感到遗憾",
         "感到抱歉"
-      ]
+      ],
+      "example": "I regret my mistake.",
+      "exampleZh": "我为错误感到后悔。"
     },
     {
       "id": "cheer",
@@ -21154,7 +22518,9 @@
         "欢呼",
         "喝彩",
         "使振奋"
-      ]
+      ],
+      "example": "Let's cheer for our team.",
+      "exampleZh": "让我们为队加油。"
     },
     {
       "id": "awake",
@@ -21172,7 +22538,9 @@
         "唤起",
         "醒来",
         "被唤起"
-      ]
+      ],
+      "example": "I am still awake.",
+      "exampleZh": "我还醒着。"
     },
     {
       "id": "goat",
@@ -21186,7 +22554,9 @@
         "山羊",
         "替罪羊"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The goat climbed the hill.",
+      "exampleZh": "山羊爬上了小山。"
     },
     {
       "id": "banana",
@@ -21214,7 +22584,9 @@
         "宫",
         "宫殿"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The palace is beautiful.",
+      "exampleZh": "宫殿很美。"
     },
     {
       "id": "grandparent",
@@ -21226,7 +22598,9 @@
       "accept": [
         "祖父母"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "I visit my grandparent often.",
+      "exampleZh": "我常去看望祖父母。"
     },
     {
       "id": "supermarket",
@@ -21238,7 +22612,9 @@
       "accept": [
         "超级市场"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We shop at the supermarket.",
+      "exampleZh": "我们在超市购物。"
     },
     {
       "id": "thread",
@@ -21255,7 +22631,9 @@
         "丝",
         "穿线于",
         "穿过"
-      ]
+      ],
+      "example": "Use thread to sew it.",
+      "exampleZh": "用线把它缝起来。"
     },
     {
       "id": "chemistry",
@@ -21269,7 +22647,9 @@
         "化学",
         "化学过程"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Chemistry is hard for me.",
+      "exampleZh": "化学对我来说很难。"
     },
     {
       "id": "headache",
@@ -21299,7 +22679,9 @@
         "奇妙的",
         "稀奇的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "Your idea is fantastic.",
+      "exampleZh": "你的想法太棒了。"
     },
     {
       "id": "policeman",
@@ -21328,7 +22710,9 @@
         "残酷的",
         "令人极痛苦的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "It is cruel to hit dogs.",
+      "exampleZh": "打狗很残忍。"
     },
     {
       "id": "grape",
@@ -21342,7 +22726,9 @@
         "葡萄",
         "葡萄树"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "These grapes are sweet.",
+      "exampleZh": "这些葡萄很甜。"
     },
     {
       "id": "invention",
@@ -21356,7 +22742,9 @@
         "发明",
         "创作能力"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The telephone is a great invention.",
+      "exampleZh": "电话是一项伟大发明。"
     },
     {
       "id": "balloon",
@@ -21373,7 +22761,9 @@
         "使成气球状",
         "膨胀如气球",
         "激增"
-      ]
+      ],
+      "example": "The balloon is red.",
+      "exampleZh": "气球是红色的。"
     },
     {
       "id": "homework",
@@ -21399,7 +22789,9 @@
       "accept": [
         "沙发"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Sit on the sofa, please.",
+      "exampleZh": "请坐在沙发上。"
     },
     {
       "id": "sweater",
@@ -21413,7 +22805,9 @@
         "毛衣",
         "毛线衫"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Put on your sweater.",
+      "exampleZh": "穿上你的毛衣。"
     },
     {
       "id": "rubber",
@@ -21430,7 +22824,9 @@
         "橡胶",
         "用橡胶制造",
         "涂橡胶于"
-      ]
+      ],
+      "example": "May I borrow your rubber?",
+      "exampleZh": "我能借你的橡皮吗？"
     },
     {
       "id": "brave",
@@ -21463,7 +22859,9 @@
         "阳光充足的",
         "乐观的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "It is sunny today.",
+      "exampleZh": "今天阳光充足。"
     },
     {
       "id": "seldom",
@@ -21480,7 +22878,9 @@
         "稀少的",
         "很少",
         "不常"
-      ]
+      ],
+      "example": "I seldom eat fast food.",
+      "exampleZh": "我很少吃快餐。"
     },
     {
       "id": "zero",
@@ -21499,7 +22899,9 @@
         "没有的",
         "调零",
         "对作协调校正"
-      ]
+      ],
+      "example": "Ten minus ten is zero.",
+      "exampleZh": "十减十等于零。"
     },
     {
       "id": "foreigner",
@@ -21513,7 +22915,9 @@
         "外国人",
         "外地人"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The foreigner asked for help.",
+      "exampleZh": "那位外国人求助。"
     },
     {
       "id": "twentieth",
@@ -21527,7 +22931,9 @@
         "第二十",
         "二十分之一"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "Today is the twentieth.",
+      "exampleZh": "今天是二十号。"
     },
     {
       "id": "till",
@@ -21544,7 +22950,9 @@
         "在……以前",
         "直到……为止",
         "耕种"
-      ]
+      ],
+      "example": "Wait till tomorrow.",
+      "exampleZh": "等到明天。"
     },
     {
       "id": "boring",
@@ -21573,7 +22981,9 @@
       "accept": [
         "蝴蝶"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "A butterfly is flying.",
+      "exampleZh": "一只蝴蝶在飞。"
     },
     {
       "id": "clever",
@@ -21619,7 +23029,9 @@
         "秋天",
         "成熟期"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Leaves fall in autumn.",
+      "exampleZh": "秋天树叶落下。"
     },
     {
       "id": "pupil",
@@ -21633,7 +23045,9 @@
         "学生",
         "门生"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Every pupil must listen.",
+      "exampleZh": "每个学生都要听。"
     },
     {
       "id": "ninth",
@@ -21647,7 +23061,9 @@
         "第九",
         "九分之一"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "Room nine is on the ninth floor.",
+      "exampleZh": "九号房在九楼。"
     },
     {
       "id": "stamp",
@@ -21666,7 +23082,9 @@
         "顿足",
         "捣碎",
         "跺脚"
-      ]
+      ],
+      "example": "Put a stamp on the letter.",
+      "exampleZh": "在信上贴邮票。"
     },
     {
       "id": "taxi",
@@ -21681,7 +23099,9 @@
         "出租车",
         "乘出租车",
         "用出租车送"
-      ]
+      ],
+      "example": "Let's take a taxi.",
+      "exampleZh": "我们打车吧。"
     },
     {
       "id": "geography",
@@ -21695,7 +23115,9 @@
         "地理学",
         "地理"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We study geography on Monday.",
+      "exampleZh": "我们周一学地理。"
     },
     {
       "id": "ink",
@@ -21712,7 +23134,9 @@
         "墨汁",
         "涂墨水于",
         "签署"
-      ]
+      ],
+      "example": "The ink is blue.",
+      "exampleZh": "墨水是蓝色的。"
     },
     {
       "id": "classmate",
@@ -21744,7 +23168,9 @@
         "发酵",
         "使变酸",
         "使失望"
-      ]
+      ],
+      "example": "The lemon tastes sour.",
+      "exampleZh": "柠檬尝起来很酸。"
     },
     {
       "id": "countryside",
@@ -21758,7 +23184,9 @@
         "乡下地方",
         "乡下居民"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We walked in the countryside.",
+      "exampleZh": "我们在乡下散步。"
     },
     {
       "id": "sixteen",
@@ -21772,7 +23200,9 @@
         "十六",
         "十六个"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "She is sixteen years old.",
+      "exampleZh": "她十六岁了。"
     },
     {
       "id": "excite",
@@ -21786,7 +23216,9 @@
         "刺激",
         "使兴奋"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "The news will excite him.",
+      "exampleZh": "这消息会让他兴奋。"
     },
     {
       "id": "pronounce",
@@ -21800,7 +23232,9 @@
         "发音",
         "宣告"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "How do you pronounce this word?",
+      "exampleZh": "这个词怎么发音？"
     },
     {
       "id": "underground",
@@ -21819,7 +23253,9 @@
         "秘密的",
         "在地下",
         "秘密地"
-      ]
+      ],
+      "example": "We take the underground home.",
+      "exampleZh": "我们乘地铁回家。"
     },
     {
       "id": "frog",
@@ -21831,7 +23267,9 @@
       "accept": [
         "青蛙"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The frog jumps into water.",
+      "exampleZh": "青蛙跳进水里。"
     },
     {
       "id": "strawberry",
@@ -21843,7 +23281,9 @@
       "accept": [
         "草莓"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "I like strawberry ice cream.",
+      "exampleZh": "我喜欢草莓冰淇淋。"
     },
     {
       "id": "hometown",
@@ -21857,7 +23297,9 @@
         "故乡",
         "家乡"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Shanghai is my hometown.",
+      "exampleZh": "上海是我的家乡。"
     },
     {
       "id": "eighteen",
@@ -21871,7 +23313,9 @@
         "十八",
         "十八个"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "He will be eighteen soon.",
+      "exampleZh": "他快十八岁了。"
     },
     {
       "id": "polite",
@@ -21901,7 +23345,9 @@
         "十四",
         "十四个"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "Fourteen students are absent.",
+      "exampleZh": "十四名学生缺席。"
     },
     {
       "id": "supper",
@@ -21913,7 +23359,9 @@
       "accept": [
         "晚餐"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We had supper at six.",
+      "exampleZh": "我们六点吃晚饭。"
     },
     {
       "id": "absent",
@@ -21928,7 +23376,9 @@
         "缺席的",
         "不在的",
         "使缺席"
-      ]
+      ],
+      "example": "Tom was absent yesterday.",
+      "exampleZh": "汤姆昨天缺席了。"
     },
     {
       "id": "goose",
@@ -21945,7 +23395,9 @@
         "雌鹅",
         "与……性交",
         "突然加大油门"
-      ]
+      ],
+      "example": "The goose swims in the pond.",
+      "exampleZh": "鹅在池塘里游。"
     },
     {
       "id": "keyboard",
@@ -21957,7 +23409,9 @@
       "accept": [
         "键盘"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Type on the keyboard.",
+      "exampleZh": "在键盘上打字。"
     },
     {
       "id": "ruler",
@@ -21973,7 +23427,9 @@
         "管理者",
         "划线板"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The ruler is thirty centimetres.",
+      "exampleZh": "这把尺三十厘米。"
     },
     {
       "id": "goodbye",
@@ -22001,7 +23457,9 @@
         "小羊",
         "羔羊",
         "产羊羔"
-      ]
+      ],
+      "example": "The little lamb is white.",
+      "exampleZh": "小羊是白色的。"
     },
     {
       "id": "picnic",
@@ -22016,7 +23474,9 @@
         "野餐",
         "远足",
         "去野餐"
-      ]
+      ],
+      "example": "We had a picnic in the park.",
+      "exampleZh": "我们在公园野餐。"
     },
     {
       "id": "sixty",
@@ -22030,7 +23490,9 @@
         "六十",
         "六十个"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "My grandpa is sixty.",
+      "exampleZh": "我爷爷六十岁了。"
     },
     {
       "id": "thirteen",
@@ -22044,7 +23506,9 @@
         "十三",
         "十三个"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "Thirteen is my lucky number.",
+      "exampleZh": "十三是我的幸运数字。"
     },
     {
       "id": "flu",
@@ -22058,7 +23522,9 @@
         "流感",
         "流行性感冒"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "She is in bed with flu.",
+      "exampleZh": "她因流感卧床休息。"
     },
     {
       "id": "umbrella",
@@ -22076,7 +23542,9 @@
         "伞的",
         "包罗万象的",
         "用伞遮掩"
-      ]
+      ],
+      "example": "Take an umbrella with you.",
+      "exampleZh": "带上雨伞。"
     },
     {
       "id": "aloud",
@@ -22090,7 +23558,9 @@
         "出声地",
         "大声地"
       ],
-      "pos": "副词"
+      "pos": "副词",
+      "example": "Read the text aloud.",
+      "exampleZh": "大声朗读课文。"
     },
     {
       "id": "skate",
@@ -22107,7 +23577,9 @@
         "冰鞋",
         "滑冰",
         "滑过"
-      ]
+      ],
+      "example": "They skate on the ice.",
+      "exampleZh": "他们在冰上滑冰。"
     },
     {
       "id": "lively",
@@ -22121,7 +23593,9 @@
         "活泼的",
         "鲜明的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "The classroom is lively today.",
+      "exampleZh": "今天课堂很活跃。"
     },
     {
       "id": "playground",
@@ -22135,7 +23609,9 @@
         "运动场",
         "操场"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Kids play on the playground.",
+      "exampleZh": "孩子们在操场上玩。"
     },
     {
       "id": "ant",
@@ -22147,7 +23623,9 @@
       "accept": [
         "蚂蚁"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "An ant is very small.",
+      "exampleZh": "蚂蚁很小。"
     },
     {
       "id": "tiger",
@@ -22161,7 +23639,9 @@
         "老虎",
         "虎"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The tiger lives in the zoo.",
+      "exampleZh": "老虎住在动物园。"
     },
     {
       "id": "advertisement",
@@ -22175,7 +23655,9 @@
         "广告",
         "启事"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "I saw an advertisement on TV.",
+      "exampleZh": "我在电视上看到一则广告。"
     },
     {
       "id": "recorder",
@@ -22191,7 +23673,9 @@
         "录音机",
         "记录器"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Use the recorder in class.",
+      "exampleZh": "上课用录音机。"
     },
     {
       "id": "motorcycle",
@@ -22203,7 +23687,9 @@
       "accept": [
         "摩托车"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "He rides a motorcycle.",
+      "exampleZh": "他骑摩托车。"
     },
     {
       "id": "scarf",
@@ -22220,7 +23706,9 @@
         "头巾",
         "用围巾围",
         "嵌接"
-      ]
+      ],
+      "example": "Wear a warm scarf today.",
+      "exampleZh": "今天戴条厚围巾。"
     },
     {
       "id": "cough",
@@ -22253,7 +23741,9 @@
         "过火的",
         "做作的",
         "演得过火"
-      ]
+      ],
+      "example": "I like ham sandwiches.",
+      "exampleZh": "我喜欢火腿三明治。"
     },
     {
       "id": "sausage",
@@ -22267,7 +23757,9 @@
         "香肠",
         "腊肠"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We ate sausage for breakfast.",
+      "exampleZh": "我们早餐吃了香肠。"
     },
     {
       "id": "lazy",
@@ -22298,7 +23790,9 @@
         "护照",
         "手段"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Show me your passport, please.",
+      "exampleZh": "请出示护照。"
     },
     {
       "id": "zoo",
@@ -22324,7 +23818,9 @@
       "accept": [
         "牙科医生"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "I visit the dentist twice a year.",
+      "exampleZh": "我每年看两次牙医。"
     },
     {
       "id": "seventeen",
@@ -22338,7 +23834,9 @@
         "十七",
         "十七个"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "There are seventeen apples.",
+      "exampleZh": "有十七个苹果。"
     },
     {
       "id": "greeting",
@@ -22352,7 +23850,9 @@
         "祝贺",
         "问候"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Say a greeting to guests.",
+      "exampleZh": "向客人问好。"
     },
     {
       "id": "recite",
@@ -22366,7 +23866,9 @@
         "背诵",
         "朗读"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Please recite the poem.",
+      "exampleZh": "请背诵这首诗。"
     },
     {
       "id": "fox",
@@ -22385,7 +23887,9 @@
         "生斑",
         "欺骗",
         "使变酸"
-      ]
+      ],
+      "example": "The fox is very clever.",
+      "exampleZh": "狐狸很聪明。"
     },
     {
       "id": "hobby",
@@ -22415,7 +23919,9 @@
         "孙子",
         "外孙"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "His grandson is five.",
+      "exampleZh": "他的孙子五岁了。"
     },
     {
       "id": "violin",
@@ -22427,7 +23933,9 @@
       "accept": [
         "小提琴"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "She plays the violin well.",
+      "exampleZh": "她小提琴拉得好。"
     },
     {
       "id": "clap",
@@ -22444,7 +23952,9 @@
         "拍手声",
         "鼓掌",
         "啪地关上"
-      ]
+      ],
+      "example": "Clap your hands for her.",
+      "exampleZh": "为她鼓掌。"
     },
     {
       "id": "fetch",
@@ -22463,7 +23973,9 @@
         "取来",
         "取物",
         "前进"
-      ]
+      ],
+      "example": "Fetch me a glass of water.",
+      "exampleZh": "给我拿杯水来。"
     },
     {
       "id": "deaf",
@@ -22475,7 +23987,9 @@
       "accept": [
         "聋的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "He is deaf in one ear.",
+      "exampleZh": "他一只耳朵聋了。"
     },
     {
       "id": "pear",
@@ -22489,7 +24003,9 @@
         "梨子",
         "梨树"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The pear is juicy.",
+      "exampleZh": "梨子很多汁。"
     },
     {
       "id": "chant",
@@ -22506,7 +24022,9 @@
         "赞美诗",
         "吟唱",
         "诵扬"
-      ]
+      ],
+      "example": "We chant together every morning.",
+      "exampleZh": "我们每天早上一起吟唱。"
     },
     {
       "id": "postcard",
@@ -22518,7 +24036,9 @@
       "accept": [
         "明信片"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "I sent you a postcard.",
+      "exampleZh": "我给你寄了明信片。"
     },
     {
       "id": "pity",
@@ -22536,7 +24056,9 @@
         "怜悯",
         "觉得可怜",
         "有同情心"
-      ]
+      ],
+      "example": "What a pity you can't come!",
+      "exampleZh": "你不能来真遗憾！"
     },
     {
       "id": "chess",
@@ -22548,7 +24070,9 @@
       "accept": [
         "国际象棋"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Do you know how to play chess?",
+      "exampleZh": "你会下国际象棋吗？"
     },
     {
       "id": "camel",
@@ -22562,7 +24086,9 @@
         "骆驼",
         "打捞浮筒"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The camel lives in the desert.",
+      "exampleZh": "骆驼生活在沙漠。"
     },
     {
       "id": "cabbage",
@@ -22574,7 +24100,9 @@
       "accept": [
         "卷心菜"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Cabbage is good for health.",
+      "exampleZh": "卷心菜有益健康。"
     },
     {
       "id": "trousers",
@@ -22587,7 +24115,9 @@
       "accept": [
         "裤子",
         "长裤"
-      ]
+      ],
+      "example": "These trousers are too long.",
+      "exampleZh": "这条裤子太长了。"
     },
     {
       "id": "pancake",
@@ -22601,7 +24131,9 @@
         "薄烤饼",
         "薄煎饼"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Mom made pancakes for breakfast.",
+      "exampleZh": "妈妈早餐做了煎饼。"
     },
     {
       "id": "sleepy",
@@ -22615,7 +24147,9 @@
         "困乏的",
         "欲睡的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "I feel sleepy after lunch.",
+      "exampleZh": "午饭后我觉得困。"
     },
     {
       "id": "rainy",
@@ -22629,7 +24163,9 @@
         "下雨的",
         "多雨的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "It is a rainy day.",
+      "exampleZh": "今天下雨。"
     },
     {
       "id": "hamburger",
@@ -22643,7 +24179,9 @@
         "汉堡",
         "肉饼"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "I ordered a hamburger.",
+      "exampleZh": "我点了一个汉堡。"
     },
     {
       "id": "eighty",
@@ -22657,7 +24195,9 @@
         "八十",
         "八十个"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "Eighty students took the test.",
+      "exampleZh": "八十名学生参加了考试。"
     },
     {
       "id": "tenth",
@@ -22671,7 +24211,9 @@
         "第十",
         "十分之一"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "She came in tenth place.",
+      "exampleZh": "她得了第十名。"
     },
     {
       "id": "oneself",
@@ -22685,7 +24227,9 @@
         "自己",
         "亲自"
       ],
-      "pos": "代词"
+      "pos": "代词",
+      "example": "You should believe in oneself.",
+      "exampleZh": "你应该相信自己。"
     },
     {
       "id": "ache",
@@ -22700,7 +24244,9 @@
         "疼痛",
         "痛",
         "哀怜"
-      ]
+      ],
+      "example": "My head began to ache.",
+      "exampleZh": "我的头开始疼。"
     },
     {
       "id": "nineteen",
@@ -22714,7 +24260,9 @@
         "十九",
         "十九个"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "Nineteen birds flew away.",
+      "exampleZh": "十九只鸟飞走了。"
     },
     {
       "id": "pardon",
@@ -22725,7 +24273,9 @@
       ],
       "accept": [
         "原谅"
-      ]
+      ],
+      "example": "Pardon me, I am late.",
+      "exampleZh": "对不起，我迟到了。"
     },
     {
       "id": "seventy",
@@ -22739,7 +24289,9 @@
         "七十",
         "七十个"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "The speed limit is seventy.",
+      "exampleZh": "限速是七十。"
     },
     {
       "id": "volleyball",
@@ -22751,7 +24303,9 @@
       "accept": [
         "排球"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We play volleyball after school.",
+      "exampleZh": "我们放学后打排球。"
     },
     {
       "id": "hen",
@@ -22765,7 +24319,9 @@
         "母鸡",
         "雌禽"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The hen laid an egg.",
+      "exampleZh": "母鸡下了一个蛋。"
     },
     {
       "id": "noodle",
@@ -22825,7 +24381,9 @@
       "accept": [
         "饼干"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Would you like a biscuit?",
+      "exampleZh": "你想吃块饼干吗？"
     },
     {
       "id": "litter",
@@ -22844,7 +24402,9 @@
         "铺草",
         "产仔",
         "乱丢垃圾"
-      ]
+      ],
+      "example": "Don't litter in the park.",
+      "exampleZh": "不要在公园里乱扔垃圾。"
     },
     {
       "id": "cinema",
@@ -22878,7 +24438,9 @@
         "慢慢前进",
         "慢慢移动",
         "使缓慢地移动"
-      ]
+      ],
+      "example": "The fish is ten inches long.",
+      "exampleZh": "这条鱼十英寸长。"
     },
     {
       "id": "bamboo",
@@ -22890,7 +24452,9 @@
       "accept": [
         "竹子"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Pandas eat bamboo.",
+      "exampleZh": "熊猫吃竹子。"
     },
     {
       "id": "ninety",
@@ -22904,7 +24468,9 @@
         "九十",
         "九十个"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "My grandma is ninety.",
+      "exampleZh": "我奶奶九十岁了。"
     },
     {
       "id": "weekday",
@@ -22918,7 +24484,9 @@
         "周日",
         "平日"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "I go to school on weekdays.",
+      "exampleZh": "平日我去上学。"
     },
     {
       "id": "grammar",
@@ -22949,7 +24517,9 @@
         "铁路",
         "轨道"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The railway station is near.",
+      "exampleZh": "火车站很近。"
     },
     {
       "id": "dictionary",
@@ -22977,7 +24547,9 @@
         "孙女",
         "外孙女"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Her granddaughter is cute.",
+      "exampleZh": "她的孙女很可爱。"
     },
     {
       "id": "windy",
@@ -22991,7 +24563,9 @@
         "多风的",
         "风强的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "It is windy outside.",
+      "exampleZh": "外面风很大。"
     },
     {
       "id": "clone",
@@ -23003,7 +24577,9 @@
       "accept": [
         "无性系"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Scientists can clone some animals.",
+      "exampleZh": "科学家能克隆一些动物。"
     },
     {
       "id": "chalk",
@@ -23020,7 +24596,9 @@
         "白垩",
         "用粉笔写",
         "记录"
-      ]
+      ],
+      "example": "The teacher writes with chalk.",
+      "exampleZh": "老师用粉笔写字。"
     },
     {
       "id": "handwriting",
@@ -23032,7 +24610,9 @@
       "accept": [
         "笔迹"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Your handwriting is neat.",
+      "exampleZh": "你的笔迹很工整。"
     },
     {
       "id": "fridge",
@@ -23044,7 +24624,9 @@
       "accept": [
         "电冰箱"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Milk is in the fridge.",
+      "exampleZh": "牛奶在冰箱里。"
     },
     {
       "id": "kite",
@@ -23063,7 +24645,9 @@
         "轻快地移动",
         "使上升",
         "骗钱"
-      ]
+      ],
+      "example": "We flew a kite in spring.",
+      "exampleZh": "春天我们放了风筝。"
     },
     {
       "id": "snowy",
@@ -23077,7 +24661,9 @@
         "多雪的",
         "雪的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "It was a snowy night.",
+      "exampleZh": "那是一个雪夜。"
     },
     {
       "id": "grandma",
@@ -23091,7 +24677,9 @@
         "奶奶",
         "外婆"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Grandma tells me stories.",
+      "exampleZh": "奶奶给我讲故事。"
     },
     {
       "id": "tidy",
@@ -23110,7 +24698,9 @@
         "有条理的",
         "弄整齐",
         "收拾"
-      ]
+      ],
+      "example": "Keep your desk tidy.",
+      "exampleZh": "保持书桌整洁。"
     },
     {
       "id": "humorous",
@@ -23124,7 +24714,9 @@
         "富幽默感的",
         "滑稽的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "He is a humorous man.",
+      "exampleZh": "他是个风趣的人。"
     },
     {
       "id": "careless",
@@ -23154,7 +24746,9 @@
         "多云的",
         "有愁容的"
       ],
-      "pos": "形容词"
+      "pos": "形容词",
+      "example": "The sky is cloudy today.",
+      "exampleZh": "今天多云。"
     },
     {
       "id": "thirsty",
@@ -23182,7 +24776,9 @@
         "行为",
         "举止"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Good behaviour matters at school.",
+      "exampleZh": "在学校里举止得体很重要。"
     },
     {
       "id": "mend",
@@ -23200,7 +24796,9 @@
         "修改",
         "好转",
         "改善"
-      ]
+      ],
+      "example": "Can you mend my bike?",
+      "exampleZh": "你能修我的自行车吗？"
     },
     {
       "id": "lemonade",
@@ -23212,7 +24810,9 @@
       "accept": [
         "柠檬水"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "I drank a glass of lemonade.",
+      "exampleZh": "我喝了一杯柠檬水。"
     },
     {
       "id": "riddle",
@@ -23230,7 +24830,9 @@
         "解谜",
         "给……出谜",
         "出谜"
-      ]
+      ],
+      "example": "Can you answer this riddle?",
+      "exampleZh": "你能猜这个谜语吗？"
     },
     {
       "id": "handbag",
@@ -23242,7 +24844,9 @@
       "accept": [
         "手提包"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "She carried a small handbag.",
+      "exampleZh": "她拿着一个小手提包。"
     },
     {
       "id": "coke",
@@ -23257,7 +24861,9 @@
         "可口可乐",
         "焦炭",
         "成焦炭"
-      ]
+      ],
+      "example": "Would you like some Coke?",
+      "exampleZh": "你想喝点可乐吗？"
     },
     {
       "id": "crayon",
@@ -23272,7 +24878,9 @@
         "蜡笔",
         "蜡笔画",
         "以蜡笔作画"
-      ]
+      ],
+      "example": "Draw with a red crayon.",
+      "exampleZh": "用红色蜡笔画画。"
     },
     {
       "id": "twelfth",
@@ -23286,7 +24894,9 @@
         "第十二",
         "十二分之一"
       ],
-      "pos": "数词"
+      "pos": "数词",
+      "example": "December is the twelfth month.",
+      "exampleZh": "十二月是第十二个月。"
     },
     {
       "id": "overcoat",
@@ -23298,7 +24908,9 @@
       "accept": [
         "外套大衣"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Wear your overcoat in winter.",
+      "exampleZh": "冬天穿上大衣。"
     },
     {
       "id": "gymnasium",
@@ -23312,7 +24924,9 @@
         "健身房",
         "体育馆"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We exercise in the gymnasium.",
+      "exampleZh": "我们在体育馆锻炼。"
     },
     {
       "id": "blackboard",
@@ -23324,7 +24938,9 @@
       "accept": [
         "黑板"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Look at the blackboard, please.",
+      "exampleZh": "请看黑板。"
     },
     {
       "id": "cooker",
@@ -23338,7 +24954,9 @@
         "炊事用具",
         "炉灶"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The cooker is in the kitchen.",
+      "exampleZh": "炉灶在厨房里。"
     },
     {
       "id": "toothbrush",
@@ -23350,7 +24968,9 @@
       "accept": [
         "牙刷"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Use your toothbrush every day.",
+      "exampleZh": "每天都要用牙刷。"
     },
     {
       "id": "zebra",
@@ -23362,7 +24982,9 @@
       "accept": [
         "斑马"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The zebra has black stripes.",
+      "exampleZh": "斑马有黑色条纹。"
     },
     {
       "id": "toothpaste",
@@ -23374,7 +24996,9 @@
       "accept": [
         "牙膏"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Squeeze some toothpaste on.",
+      "exampleZh": "挤点牙膏。"
     },
     {
       "id": "panda",
@@ -23388,7 +25012,9 @@
         "大熊猫",
         "小熊猫"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The panda eats bamboo.",
+      "exampleZh": "大熊猫吃竹子。"
     },
     {
       "id": "rubbish",
@@ -23402,7 +25028,9 @@
         "废物",
         "垃圾"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Put the rubbish in the bin.",
+      "exampleZh": "把垃圾扔进垃圾桶。"
     },
     {
       "id": "raincoat",
@@ -23414,7 +25042,9 @@
       "accept": [
         "雨衣"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Take your raincoat today.",
+      "exampleZh": "今天带上雨衣。"
     },
     {
       "id": "pronunciation",
@@ -23445,7 +25075,9 @@
         "家事",
         "家务"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "I help with housework.",
+      "exampleZh": "我帮忙做家务。"
     },
     {
       "id": "labour",
@@ -23462,7 +25094,9 @@
         "努力",
         "详细分析",
         "使厌烦"
-      ]
+      ],
+      "example": "Hard labour makes us tired.",
+      "exampleZh": "辛苦的劳动使我们疲惫。"
     },
     {
       "id": "madam",
@@ -23476,7 +25110,9 @@
         "女士",
         "夫人"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Good morning, madam.",
+      "exampleZh": "早上好，女士。"
     },
     {
       "id": "bye",
@@ -23503,7 +25139,9 @@
         "奶奶",
         "老奶奶"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Granny lives with us.",
+      "exampleZh": "奶奶和我们住在一起。"
     },
     {
       "id": "postman",
@@ -23515,7 +25153,9 @@
       "accept": [
         "邮递员"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The postman brings letters.",
+      "exampleZh": "邮递员送信来。"
     },
     {
       "id": "august",
@@ -23530,7 +25170,9 @@
         "八月",
         "威严的",
         "令人敬畏的"
-      ]
+      ],
+      "example": "School starts in August.",
+      "exampleZh": "八月开学。"
     },
     {
       "id": "favourite",
@@ -23545,7 +25187,9 @@
         "喜欢的事物",
         "喜爱的",
         "宠爱的"
-      ]
+      ],
+      "example": "Chocolate is my favourite.",
+      "exampleZh": "巧克力是我最喜欢的。"
     },
     {
       "id": "practise",
@@ -23559,7 +25203,9 @@
         "实践",
         "实行"
       ],
-      "pos": "动词"
+      "pos": "动词",
+      "example": "Practise English every day.",
+      "exampleZh": "每天练习英语。"
     },
     {
       "id": "rose",
@@ -23577,7 +25223,9 @@
         "玫瑰色的",
         "玫瑰花的",
         "使成玫瑰色"
-      ]
+      ],
+      "example": "The rose smells sweet.",
+      "exampleZh": "玫瑰闻起来很香。"
     },
     {
       "id": "honour",
@@ -23594,7 +25242,9 @@
         "头衔",
         "尊敬",
         "授予荣誉"
-      ]
+      ],
+      "example": "It is an honour to meet you.",
+      "exampleZh": "见到您是荣幸。"
     },
     {
       "id": "queen",
@@ -23611,7 +25261,9 @@
         "女王",
         "立为女王",
         "做女王"
-      ]
+      ],
+      "example": "The queen waved to people.",
+      "exampleZh": "女王向人们挥手。"
     },
     {
       "id": "centre",
@@ -23630,7 +25282,9 @@
         "位在正中的",
         "集中",
         "定中心"
-      ]
+      ],
+      "example": "The shop is in the town centre.",
+      "exampleZh": "商店在市中心。"
     },
     {
       "id": "programme",
@@ -23649,7 +25303,9 @@
         "拟……计划",
         "安排节目",
         "编程序"
-      ]
+      ],
+      "example": "What is on the programme tonight?",
+      "exampleZh": "今晚节目单上有什么？"
     },
     {
       "id": "colour",
@@ -23667,7 +25323,9 @@
         "把……涂上颜色",
         "粉饰",
         "变色"
-      ]
+      ],
+      "example": "What colour is your bag?",
+      "exampleZh": "你的包是什么颜色？"
     },
     {
       "id": "april",
@@ -23679,7 +25337,9 @@
       "accept": [
         "四月"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "April comes after March.",
+      "exampleZh": "四月在三月之后。"
     },
     {
       "id": "june",
@@ -23691,7 +25351,9 @@
       "accept": [
         "六月"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "School ends in June.",
+      "exampleZh": "六月学期结束。"
     },
     {
       "id": "mile",
@@ -23705,7 +25367,9 @@
         "英里",
         "很大距离"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We walked a mile home.",
+      "exampleZh": "我们走了一英里回家。"
     },
     {
       "id": "july",
@@ -23717,7 +25381,9 @@
       "accept": [
         "七月"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "It is hot in July.",
+      "exampleZh": "七月很热。"
     },
     {
       "id": "october",
@@ -23729,7 +25395,9 @@
       "accept": [
         "十月"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "National Day is in October.",
+      "exampleZh": "国庆节在十月。"
     },
     {
       "id": "september",
@@ -23741,7 +25409,9 @@
       "accept": [
         "九月"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "September is the ninth month.",
+      "exampleZh": "九月是第九个月。"
     },
     {
       "id": "january",
@@ -23753,7 +25423,9 @@
       "accept": [
         "一月"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "January is the first month.",
+      "exampleZh": "一月是第一个月。"
     },
     {
       "id": "sunday",
@@ -23770,7 +25442,9 @@
         "星期日的",
         "业余的",
         "度星期日"
-      ]
+      ],
+      "example": "We rest on Sunday.",
+      "exampleZh": "星期天我们休息。"
     },
     {
       "id": "november",
@@ -23782,7 +25456,9 @@
       "accept": [
         "十一月"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "November is often cold.",
+      "exampleZh": "十一月常常很冷。"
     },
     {
       "id": "december",
@@ -23794,7 +25470,9 @@
       "accept": [
         "十二月"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "December has thirty-one days.",
+      "exampleZh": "十二月有三十一天。"
     },
     {
       "id": "saturday",
@@ -23806,7 +25484,9 @@
       "accept": [
         "星期六"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We play football on Saturday.",
+      "exampleZh": "星期六我们踢足球。"
     },
     {
       "id": "february",
@@ -23818,7 +25498,9 @@
       "accept": [
         "二月"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "February is very short.",
+      "exampleZh": "二月很短。"
     },
     {
       "id": "theatre",
@@ -23833,7 +25515,9 @@
         "电影院",
         "剧院"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We went to the theatre.",
+      "exampleZh": "我们去了戏院。"
     },
     {
       "id": "friday",
@@ -23845,7 +25529,9 @@
       "accept": [
         "星期五"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Friday is my favourite day.",
+      "exampleZh": "星期五是我最喜欢的日子。"
     },
     {
       "id": "monday",
@@ -23857,7 +25543,9 @@
       "accept": [
         "星期一"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Classes begin on Monday.",
+      "exampleZh": "星期一开始上课。"
     },
     {
       "id": "neighbour",
@@ -23890,7 +25578,9 @@
       "accept": [
         "星期三"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "We have a test on Wednesday.",
+      "exampleZh": "星期三我们测验。"
     },
     {
       "id": "metre",
@@ -23904,7 +25594,9 @@
         "公尺",
         "格律"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The desk is one metre long.",
+      "exampleZh": "桌子一米长。"
     },
     {
       "id": "thursday",
@@ -23916,7 +25608,9 @@
       "accept": [
         "星期四"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Thursday comes after Wednesday.",
+      "exampleZh": "星期四在星期三之后。"
     },
     {
       "id": "dollar",
@@ -23944,7 +25638,9 @@
       "accept": [
         "星期二"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "I was born on a Tuesday.",
+      "exampleZh": "我出生在星期二。"
     },
     {
       "id": "percent",
@@ -23958,7 +25654,9 @@
         "百分比",
         "百分数"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "Fifty percent passed the exam.",
+      "exampleZh": "百分之五十的人通过了考试。"
     },
     {
       "id": "ton",
@@ -23970,7 +25668,9 @@
       "accept": [
         "吨"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The truck carried two tons.",
+      "exampleZh": "卡车运了两吨货。"
     },
     {
       "id": "penny",
@@ -23984,7 +25684,9 @@
         "便士",
         "一分"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "It costs one penny.",
+      "exampleZh": "这要一便士。"
     },
     {
       "id": "kilometre",
@@ -23998,7 +25700,9 @@
         "公里",
         "千米"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "It is five kilometres away.",
+      "exampleZh": "有五公里远。"
     },
     {
       "id": "cent",
@@ -24010,7 +25714,9 @@
       "accept": [
         "分"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "It costs fifty cents.",
+      "exampleZh": "这要五美分。"
     },
     {
       "id": "kilo",
@@ -24022,7 +25728,9 @@
       "accept": [
         "千"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "This bag weighs two kilos.",
+      "exampleZh": "这袋重两公斤。"
     },
     {
       "id": "kilogram",
@@ -24036,7 +25744,9 @@
         "千克",
         "公斤"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The box is one kilogram.",
+      "exampleZh": "这箱子一公斤重。"
     },
     {
       "id": "cd",
@@ -24050,7 +25760,9 @@
         "镭射碟",
         "镭射唱片"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "I bought a new CD.",
+      "exampleZh": "我买了一张新光盘。"
     },
     {
       "id": "cd-rom",
@@ -24062,7 +25774,9 @@
       "accept": [
         "光盘驱动器"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "The CD-ROM has our photos.",
+      "exampleZh": "光盘里有我们的照片。"
     },
     {
       "id": "t-shirt",
@@ -24077,7 +25791,9 @@
         "T恤",
         "体恤"
       ],
-      "pos": "名词"
+      "pos": "名词",
+      "example": "He wore a blue T-shirt.",
+      "exampleZh": "他穿了件蓝色T恤。"
     },
     {
       "id": "ice cream",
@@ -24089,7 +25805,9 @@
       "accept": [
         "冰淇淋",
         "冰激凌"
-      ]
+      ],
+      "example": "I want some ice cream.",
+      "exampleZh": "我想要点冰淇淋。"
     },
     {
       "id": "x-ray",
@@ -24106,7 +25824,9 @@
         "用X光检查",
         "照X光",
         "使用X光"
-      ]
+      ],
+      "example": "The doctor took an x-ray.",
+      "exampleZh": "医生拍了X光片。"
     }
   ]
 }
