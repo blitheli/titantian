@@ -1,0 +1,3442 @@
+{
+  "ability": {
+    "en": "She has the ability to sing.",
+    "zh": "她有唱歌的能力。"
+  },
+  "abroad": {
+    "en": "She studies abroad.",
+    "zh": "她在国外学习。"
+  },
+  "absent": {
+    "en": "Tom was absent yesterday.",
+    "zh": "汤姆昨天缺席了。"
+  },
+  "accent": {
+    "en": "She has a British accent.",
+    "zh": "她有英国口音。"
+  },
+  "accept": {
+    "en": "Please accept my thanks.",
+    "zh": "请接受我的感谢。"
+  },
+  "accident": {
+    "en": "He had a car accident.",
+    "zh": "他出了车祸。"
+  },
+  "ache": {
+    "en": "My head began to ache.",
+    "zh": "我的头开始疼。"
+  },
+  "achieve": {
+    "en": "Work hard to achieve your dream.",
+    "zh": "努力实现你的梦想。"
+  },
+  "act": {
+    "en": "Act now, do not wait.",
+    "zh": "现在就行动，别等。"
+  },
+  "action": {
+    "en": "Actions speak louder than words.",
+    "zh": "行动胜于言语。"
+  },
+  "activity": {
+    "en": "Reading is a good activity.",
+    "zh": "阅读是一项好活动。"
+  },
+  "add": {
+    "en": "Add sugar to the tea.",
+    "zh": "往茶里加糖。"
+  },
+  "address": {
+    "en": "Write your address on the form.",
+    "zh": "在表格上写下你的地址。"
+  },
+  "advantage": {
+    "en": "Reading has many advantages.",
+    "zh": "阅读有很多好处。"
+  },
+  "advertisement": {
+    "en": "I saw an advertisement on TV.",
+    "zh": "我在电视上看到一则广告。"
+  },
+  "advise": {
+    "en": "Teachers advise us to study hard.",
+    "zh": "老师劝我们努力学习。"
+  },
+  "afford": {
+    "en": "I can't afford it.",
+    "zh": "我买不起它。"
+  },
+  "against": {
+    "en": "We played against them.",
+    "zh": "我们和他们比赛。"
+  },
+  "age": {
+    "en": "What is your age?",
+    "zh": "你多大了？"
+  },
+  "agreement": {
+    "en": "They signed an agreement.",
+    "zh": "他们签了一份协议。"
+  },
+  "air": {
+    "en": "The air is fresh today.",
+    "zh": "今天的空气很新鲜。"
+  },
+  "airline": {
+    "en": "Which airline did you take?",
+    "zh": "你坐哪家航空公司？"
+  },
+  "airplane": {
+    "en": "The airplane took off.",
+    "zh": "飞机起飞了。"
+  },
+  "alive": {
+    "en": "The fish is still alive.",
+    "zh": "鱼还活着。"
+  },
+  "allow": {
+    "en": "Parents allow me to go out.",
+    "zh": "父母允许我出去。"
+  },
+  "alone": {
+    "en": "She lives alone in the city.",
+    "zh": "她独自住在城里。"
+  },
+  "aloud": {
+    "en": "Read the text aloud.",
+    "zh": "大声朗读课文。"
+  },
+  "ancient": {
+    "en": "This is an ancient city.",
+    "zh": "这是一座古城。"
+  },
+  "answer": {
+    "en": "Answer the question, please.",
+    "zh": "请回答问题。"
+  },
+  "ant": {
+    "en": "An ant is very small.",
+    "zh": "蚂蚁很小。"
+  },
+  "anybody": {
+    "en": "Can anybody answer the question?",
+    "zh": "有人能回答这个问题吗？"
+  },
+  "anyway": {
+    "en": "I am tired, but I will go anyway.",
+    "zh": "我很累，但我还是会去。"
+  },
+  "anywhere": {
+    "en": "You can sit anywhere.",
+    "zh": "你可以坐任何地方。"
+  },
+  "appear": {
+    "en": "Stars appear at night.",
+    "zh": "星星在晚上出现。"
+  },
+  "april": {
+    "en": "April comes after March.",
+    "zh": "四月在三月之后。"
+  },
+  "area": {
+    "en": "This is a quiet area.",
+    "zh": "这是一个安静的区域。"
+  },
+  "army": {
+    "en": "He joined the army last year.",
+    "zh": "他去年参军了。"
+  },
+  "asleep": {
+    "en": "The baby is asleep.",
+    "zh": "婴儿睡着了。"
+  },
+  "attention": {
+    "en": "Pay attention in class.",
+    "zh": "上课要注意听讲。"
+  },
+  "august": {
+    "en": "School starts in August.",
+    "zh": "八月开学。"
+  },
+  "autumn": {
+    "en": "Leaves fall in autumn.",
+    "zh": "秋天树叶落下。"
+  },
+  "available": {
+    "en": "Tickets are still available.",
+    "zh": "票还有。"
+  },
+  "avoid": {
+    "en": "Try to avoid fast food.",
+    "zh": "尽量少吃快餐。"
+  },
+  "awake": {
+    "en": "I am still awake.",
+    "zh": "我还醒着。"
+  },
+  "background": {
+    "en": "Trees are in the background.",
+    "zh": "背景里有树。"
+  },
+  "balloon": {
+    "en": "The balloon is red.",
+    "zh": "气球是红色的。"
+  },
+  "bamboo": {
+    "en": "Pandas eat bamboo.",
+    "zh": "熊猫吃竹子。"
+  },
+  "baseball": {
+    "en": "We play baseball after school.",
+    "zh": "我们放学后打棒球。"
+  },
+  "basic": {
+    "en": "Learn the basic rules first.",
+    "zh": "先学基本规则。"
+  },
+  "basket": {
+    "en": "Put the apples in the basket.",
+    "zh": "把苹果放进篮子里。"
+  },
+  "basketball": {
+    "en": "He plays basketball every day.",
+    "zh": "他每天打篮球。"
+  },
+  "bathroom": {
+    "en": "The bathroom is upstairs.",
+    "zh": "浴室在楼上。"
+  },
+  "beach": {
+    "en": "We play on the beach.",
+    "zh": "我们在海滩上玩。"
+  },
+  "beat": {
+    "en": "Don't beat the drum at night.",
+    "zh": "晚上别敲鼓。"
+  },
+  "bed": {
+    "en": "I go to bed at ten.",
+    "zh": "我十点睡觉。"
+  },
+  "bedroom": {
+    "en": "My bedroom is small.",
+    "zh": "我的卧室很小。"
+  },
+  "bee": {
+    "en": "A bee makes honey.",
+    "zh": "蜜蜂酿蜜。"
+  },
+  "behaviour": {
+    "en": "Good behaviour matters at school.",
+    "zh": "在学校里举止得体很重要。"
+  },
+  "bell": {
+    "en": "The school bell rings.",
+    "zh": "学校的铃响了。"
+  },
+  "besides": {
+    "en": "Besides math, I like English.",
+    "zh": "除了数学，我还喜欢英语。"
+  },
+  "beyond": {
+    "en": "The shop is beyond the bridge.",
+    "zh": "商店在桥那边。"
+  },
+  "birth": {
+    "en": "The birth of the baby was happy.",
+    "zh": "宝宝的出生令人高兴。"
+  },
+  "biscuit": {
+    "en": "Would you like a biscuit?",
+    "zh": "你想吃块饼干吗？"
+  },
+  "bit": {
+    "en": "Wait a bit, please.",
+    "zh": "请等一下。"
+  },
+  "bitter": {
+    "en": "The medicine tastes bitter.",
+    "zh": "药很苦。"
+  },
+  "blackboard": {
+    "en": "Look at the blackboard, please.",
+    "zh": "请看黑板。"
+  },
+  "blind": {
+    "en": "The blind man needs help.",
+    "zh": "盲人需要帮助。"
+  },
+  "blood": {
+    "en": "Blood is red.",
+    "zh": "血是红色的。"
+  },
+  "blow": {
+    "en": "The wind began to blow hard.",
+    "zh": "风开始用力地吹。"
+  },
+  "board": {
+    "en": "He wrote on the board.",
+    "zh": "他在黑板上写字。"
+  },
+  "boat": {
+    "en": "We crossed the river by boat.",
+    "zh": "我们坐船过了河。"
+  },
+  "borrow": {
+    "en": "May I borrow your pen?",
+    "zh": "我可以借你的笔吗？"
+  },
+  "bottom": {
+    "en": "The key is at the bottom.",
+    "zh": "钥匙在最下面。"
+  },
+  "box": {
+    "en": "Put toys in the box.",
+    "zh": "把玩具放进盒子里。"
+  },
+  "brain": {
+    "en": "Use your brain to solve it.",
+    "zh": "动脑筋解决它。"
+  },
+  "breath": {
+    "en": "Take a deep breath, please.",
+    "zh": "请深呼吸。"
+  },
+  "breathe": {
+    "en": "Breathe deeply and relax.",
+    "zh": "深呼吸，放松。"
+  },
+  "bridge": {
+    "en": "We walked across the bridge.",
+    "zh": "我们走过了桥。"
+  },
+  "bright": {
+    "en": "The sun is bright today.",
+    "zh": "今天阳光很明亮。"
+  },
+  "brown": {
+    "en": "She has brown eyes.",
+    "zh": "她有棕色的眼睛。"
+  },
+  "brush": {
+    "en": "Brush your teeth every day.",
+    "zh": "每天要刷牙。"
+  },
+  "building": {
+    "en": "That building is very tall.",
+    "zh": "那栋楼很高。"
+  },
+  "burn": {
+    "en": "The fire will burn the paper.",
+    "zh": "火会把纸烧掉。"
+  },
+  "business": {
+    "en": "Her business is doing well.",
+    "zh": "她的生意很好。"
+  },
+  "butter": {
+    "en": "Spread butter on the bread.",
+    "zh": "在面包上涂黄油。"
+  },
+  "butterfly": {
+    "en": "A butterfly is flying.",
+    "zh": "一只蝴蝶在飞。"
+  },
+  "cabbage": {
+    "en": "Cabbage is good for health.",
+    "zh": "卷心菜有益健康。"
+  },
+  "camel": {
+    "en": "The camel lives in the desert.",
+    "zh": "骆驼生活在沙漠。"
+  },
+  "camera": {
+    "en": "Take a photo with your camera.",
+    "zh": "用相机拍张照片。"
+  },
+  "camp": {
+    "en": "We will camp by the lake.",
+    "zh": "我们将在湖边露营。"
+  },
+  "cancel": {
+    "en": "They canceled the meeting.",
+    "zh": "他们取消了会议。"
+  },
+  "cancer": {
+    "en": "Cancer is a serious illness.",
+    "zh": "癌症是一种严重的病。"
+  },
+  "candle": {
+    "en": "Light a candle, please.",
+    "zh": "请点一根蜡烛。"
+  },
+  "cap": {
+    "en": "He wore a red cap.",
+    "zh": "他戴着一顶红帽子。"
+  },
+  "captain": {
+    "en": "The captain led the team.",
+    "zh": "队长带领队伍。"
+  },
+  "card": {
+    "en": "I sent her a birthday card.",
+    "zh": "我给她寄了一张生日贺卡。"
+  },
+  "cause": {
+    "en": "What caused the fire?",
+    "zh": "什么引起了火灾？"
+  },
+  "cd": {
+    "en": "I bought a new CD.",
+    "zh": "我买了一张新光盘。"
+  },
+  "cd-rom": {
+    "en": "The CD-ROM has our photos.",
+    "zh": "光盘里有我们的照片。"
+  },
+  "ceiling": {
+    "en": "There is a fan on the ceiling.",
+    "zh": "天花板上有个电扇。"
+  },
+  "celebrate": {
+    "en": "We celebrate Spring Festival.",
+    "zh": "我们庆祝春节。"
+  },
+  "cent": {
+    "en": "It costs fifty cents.",
+    "zh": "这要五美分。"
+  },
+  "centre": {
+    "en": "The shop is in the town centre.",
+    "zh": "商店在市中心。"
+  },
+  "century": {
+    "en": "We live in the twenty-first century.",
+    "zh": "我们生活在二十一世纪。"
+  },
+  "certain": {
+    "en": "I am certain about the answer.",
+    "zh": "我对答案很确定。"
+  },
+  "chairman": {
+    "en": "The chairman opened the meeting.",
+    "zh": "主席宣布会议开始。"
+  },
+  "chalk": {
+    "en": "The teacher writes with chalk.",
+    "zh": "老师用粉笔写字。"
+  },
+  "change": {
+    "en": "We need to change the plan.",
+    "zh": "我们需要改变计划。"
+  },
+  "chant": {
+    "en": "We chant together every morning.",
+    "zh": "我们每天早上一起吟唱。"
+  },
+  "cheat": {
+    "en": "Don't cheat on the test.",
+    "zh": "考试不要作弊。"
+  },
+  "check": {
+    "en": "Check your answers again.",
+    "zh": "再检查一遍答案。"
+  },
+  "cheer": {
+    "en": "Let's cheer for our team.",
+    "zh": "让我们为队加油。"
+  },
+  "cheese": {
+    "en": "I like cheese on bread.",
+    "zh": "我喜欢面包加奶酪。"
+  },
+  "chemistry": {
+    "en": "Chemistry is hard for me.",
+    "zh": "化学对我来说很难。"
+  },
+  "chess": {
+    "en": "Do you know how to play chess?",
+    "zh": "你会下国际象棋吗？"
+  },
+  "chest": {
+    "en": "Put your hands on your chest.",
+    "zh": "把手放在胸口。"
+  },
+  "christmas": {
+    "en": "We get gifts at Christmas.",
+    "zh": "圣诞节我们收礼物。"
+  },
+  "church": {
+    "en": "They go to church on Sunday.",
+    "zh": "他们星期天去教堂。"
+  },
+  "circle": {
+    "en": "Draw a circle on the paper.",
+    "zh": "在纸上画一个圆。"
+  },
+  "clap": {
+    "en": "Clap your hands for her.",
+    "zh": "为她鼓掌。"
+  },
+  "climb": {
+    "en": "We climb the hill slowly.",
+    "zh": "我们慢慢爬山。"
+  },
+  "clone": {
+    "en": "Scientists can clone some animals.",
+    "zh": "科学家能克隆一些动物。"
+  },
+  "cloud": {
+    "en": "There is a white cloud.",
+    "zh": "有一朵白云。"
+  },
+  "cloudy": {
+    "en": "The sky is cloudy today.",
+    "zh": "今天多云。"
+  },
+  "coach": {
+    "en": "Our coach is very kind.",
+    "zh": "我们的教练很和蔼。"
+  },
+  "coal": {
+    "en": "They burn coal for heat.",
+    "zh": "他们烧煤取暖。"
+  },
+  "coast": {
+    "en": "We walked along the coast.",
+    "zh": "我们沿着海岸散步。"
+  },
+  "coat": {
+    "en": "Put on your warm coat.",
+    "zh": "穿上你的厚外套。"
+  },
+  "coin": {
+    "en": "He put a coin in.",
+    "zh": "他投了一枚硬币。"
+  },
+  "coke": {
+    "en": "Would you like some Coke?",
+    "zh": "你想喝点可乐吗？"
+  },
+  "collect": {
+    "en": "I collect old stamps.",
+    "zh": "我收集旧邮票。"
+  },
+  "college": {
+    "en": "She wants to go to college.",
+    "zh": "她想上大学。"
+  },
+  "colour": {
+    "en": "What colour is your bag?",
+    "zh": "你的包是什么颜色？"
+  },
+  "comfortable": {
+    "en": "This chair is very comfortable.",
+    "zh": "这把椅子很舒服。"
+  },
+  "communicate": {
+    "en": "We communicate by email.",
+    "zh": "我们用电子邮件交流。"
+  },
+  "communication": {
+    "en": "Good communication helps us learn.",
+    "zh": "良好的交流有助于学习。"
+  },
+  "company": {
+    "en": "He works for a big company.",
+    "zh": "他在一家大公司工作。"
+  },
+  "compare": {
+    "en": "Compare the two pictures.",
+    "zh": "比较这两幅图。"
+  },
+  "competition": {
+    "en": "She won the singing competition.",
+    "zh": "她赢得了歌唱比赛。"
+  },
+  "complete": {
+    "en": "Please complete the form.",
+    "zh": "请把表格填完整。"
+  },
+  "composition": {
+    "en": "I wrote a composition.",
+    "zh": "我写了一篇作文。"
+  },
+  "concert": {
+    "en": "We went to a concert.",
+    "zh": "我们去听了一场音乐会。"
+  },
+  "condition": {
+    "en": "The car is in good condition.",
+    "zh": "这辆车状况良好。"
+  },
+  "conference": {
+    "en": "The conference starts at nine.",
+    "zh": "会议九点开始。"
+  },
+  "connect": {
+    "en": "Connect the phone to Wi-Fi.",
+    "zh": "把手机连上无线网络。"
+  },
+  "consider": {
+    "en": "Please consider my idea.",
+    "zh": "请考虑我的意见。"
+  },
+  "continue": {
+    "en": "Please continue reading.",
+    "zh": "请继续读。"
+  },
+  "control": {
+    "en": "Control your voice in class.",
+    "zh": "在课堂上控制好你的声音。"
+  },
+  "conversation": {
+    "en": "We had a long conversation.",
+    "zh": "我们聊了很久。"
+  },
+  "cooker": {
+    "en": "The cooker is in the kitchen.",
+    "zh": "炉灶在厨房里。"
+  },
+  "cool": {
+    "en": "The water feels cool and nice.",
+    "zh": "水凉凉的，很舒服。"
+  },
+  "copy": {
+    "en": "Please copy this page.",
+    "zh": "请复印这一页。"
+  },
+  "corner": {
+    "en": "The shop is on the corner.",
+    "zh": "商店在街角。"
+  },
+  "cotton": {
+    "en": "This shirt is cotton.",
+    "zh": "这件衬衫是棉的。"
+  },
+  "count": {
+    "en": "Count from one to ten.",
+    "zh": "从一数到十。"
+  },
+  "countryside": {
+    "en": "We walked in the countryside.",
+    "zh": "我们在乡下散步。"
+  },
+  "couple": {
+    "en": "A couple walked in the park.",
+    "zh": "一对夫妇在公园里散步。"
+  },
+  "courage": {
+    "en": "It takes courage to try.",
+    "zh": "尝试需要勇气。"
+  },
+  "course": {
+    "en": "I take an English course.",
+    "zh": "我上英语课。"
+  },
+  "cover": {
+    "en": "Cover the pot with a lid.",
+    "zh": "用盖子盖住锅。"
+  },
+  "cow": {
+    "en": "The cow gives us milk.",
+    "zh": "奶牛给我们牛奶。"
+  },
+  "crayon": {
+    "en": "Draw with a red crayon.",
+    "zh": "用红色蜡笔画画。"
+  },
+  "crazy": {
+    "en": "That idea is crazy.",
+    "zh": "那个想法太疯狂了。"
+  },
+  "create": {
+    "en": "Artists create beautiful works.",
+    "zh": "艺术家创造美丽的作品。"
+  },
+  "cross": {
+    "en": "Look both ways before you cross.",
+    "zh": "过马路前两边都要看。"
+  },
+  "cruel": {
+    "en": "It is cruel to hit dogs.",
+    "zh": "打狗很残忍。"
+  },
+  "culture": {
+    "en": "China has a long culture.",
+    "zh": "中国有悠久的文化。"
+  },
+  "daily": {
+    "en": "Exercise is part of my daily life.",
+    "zh": "锻炼是我日常生活的一部分。"
+  },
+  "dare": {
+    "en": "I dare not tell the truth.",
+    "zh": "我不敢说实话。"
+  },
+  "dark": {
+    "en": "It is dark outside.",
+    "zh": "外面很黑。"
+  },
+  "date": {
+    "en": "What is the date today?",
+    "zh": "今天几号？"
+  },
+  "dead": {
+    "en": "The plant is dead.",
+    "zh": "这株植物死了。"
+  },
+  "deaf": {
+    "en": "He is deaf in one ear.",
+    "zh": "他一只耳朵聋了。"
+  },
+  "deal": {
+    "en": "It is a good deal.",
+    "zh": "这笔交易很划算。"
+  },
+  "dear": {
+    "en": "Dear Mom, I miss you.",
+    "zh": "亲爱的妈妈，我想你。"
+  },
+  "death": {
+    "en": "Death is part of life.",
+    "zh": "死亡是生命的一部分。"
+  },
+  "december": {
+    "en": "December has thirty-one days.",
+    "zh": "十二月有三十一天。"
+  },
+  "deep": {
+    "en": "The lake is very deep.",
+    "zh": "这个湖很深。"
+  },
+  "degree": {
+    "en": "Water freezes at zero degrees.",
+    "zh": "水在零度结冰。"
+  },
+  "dentist": {
+    "en": "I visit the dentist twice a year.",
+    "zh": "我每年看两次牙医。"
+  },
+  "depend": {
+    "en": "Plans depend on the weather.",
+    "zh": "计划要看天气。"
+  },
+  "describe": {
+    "en": "Describe your hometown.",
+    "zh": "描述一下你的家乡。"
+  },
+  "develop": {
+    "en": "Children develop quickly.",
+    "zh": "孩子们成长得很快。"
+  },
+  "development": {
+    "en": "City development is fast.",
+    "zh": "城市发展很快。"
+  },
+  "dialogue": {
+    "en": "Read the dialogue aloud.",
+    "zh": "大声朗读这段对话。"
+  },
+  "diary": {
+    "en": "I write in my diary.",
+    "zh": "我写日记。"
+  },
+  "difference": {
+    "en": "What is the difference?",
+    "zh": "有什么区别？"
+  },
+  "difficulty": {
+    "en": "I had difficulty with math.",
+    "zh": "我学数学有困难。"
+  },
+  "dig": {
+    "en": "They dig a hole in the ground.",
+    "zh": "他们在地上挖了个洞。"
+  },
+  "direct": {
+    "en": "Take the direct bus home.",
+    "zh": "坐直达车回家。"
+  },
+  "direction": {
+    "en": "Which direction should we go?",
+    "zh": "我们该往哪个方向走？"
+  },
+  "director": {
+    "en": "She is the school director.",
+    "zh": "她是校长。"
+  },
+  "discover": {
+    "en": "Scientists discover new stars.",
+    "zh": "科学家发现新的星星。"
+  },
+  "discovery": {
+    "en": "It was an important discovery.",
+    "zh": "那是一项重要发现。"
+  },
+  "discuss": {
+    "en": "Let us discuss the plan.",
+    "zh": "我们讨论一下计划。"
+  },
+  "discussion": {
+    "en": "We had a class discussion.",
+    "zh": "我们进行了一次课堂讨论。"
+  },
+  "disease": {
+    "en": "Wash hands to stop disease.",
+    "zh": "洗手预防疾病。"
+  },
+  "dish": {
+    "en": "Put the dish on the table.",
+    "zh": "把盘子放在桌上。"
+  },
+  "dismiss": {
+    "en": "The teacher dismissed the class.",
+    "zh": "老师让学生下课了。"
+  },
+  "disturb": {
+    "en": "Don't disturb me now.",
+    "zh": "现在别打扰我。"
+  },
+  "divide": {
+    "en": "Divide ten by two.",
+    "zh": "十除以二。"
+  },
+  "doll": {
+    "en": "The girl has a doll.",
+    "zh": "女孩有一个洋娃娃。"
+  },
+  "double": {
+    "en": "I'll have a double room.",
+    "zh": "我要一间双人房。"
+  },
+  "doubt": {
+    "en": "I doubt his words.",
+    "zh": "我怀疑他的话。"
+  },
+  "dozen": {
+    "en": "A dozen eggs cost twelve yuan.",
+    "zh": "一打鸡蛋十二元。"
+  },
+  "drawer": {
+    "en": "Keys are in the drawer.",
+    "zh": "钥匙在抽屉里。"
+  },
+  "drop": {
+    "en": "Do not drop the glass.",
+    "zh": "别把玻璃杯摔了。"
+  },
+  "drug": {
+    "en": "Take this drug after meals.",
+    "zh": "饭后吃这种药。"
+  },
+  "drum": {
+    "en": "He plays the drum.",
+    "zh": "他打鼓。"
+  },
+  "dry": {
+    "en": "Hang the clothes until dry.",
+    "zh": "把衣服晾到干为止。"
+  },
+  "duck": {
+    "en": "The duck swims in the pond.",
+    "zh": "鸭子在池塘里游泳。"
+  },
+  "east": {
+    "en": "Japan is east of China.",
+    "zh": "日本在中国的东面。"
+  },
+  "edge": {
+    "en": "Be careful near the edge.",
+    "zh": "靠近边缘时要小心。"
+  },
+  "education": {
+    "en": "Education is very important.",
+    "zh": "教育很重要。"
+  },
+  "eight": {
+    "en": "School starts at eight.",
+    "zh": "学校八点开始上课。"
+  },
+  "eighteen": {
+    "en": "He will be eighteen soon.",
+    "zh": "他快十八岁了。"
+  },
+  "eighth": {
+    "en": "This is the eighth lesson.",
+    "zh": "这是第八课。"
+  },
+  "eighty": {
+    "en": "Eighty students took the test.",
+    "zh": "八十名学生参加了考试。"
+  },
+  "elder": {
+    "en": "My elder brother is kind.",
+    "zh": "我哥哥很和蔼。"
+  },
+  "electric": {
+    "en": "This is an electric fan.",
+    "zh": "这是一台电风扇。"
+  },
+  "elephant": {
+    "en": "The elephant is huge.",
+    "zh": "大象很大。"
+  },
+  "eleven": {
+    "en": "There are eleven boys.",
+    "zh": "有十一个男孩。"
+  },
+  "else": {
+    "en": "What else do you need?",
+    "zh": "你还需要什么？"
+  },
+  "encourage": {
+    "en": "Teachers encourage us every day.",
+    "zh": "老师每天都鼓励我们。"
+  },
+  "end": {
+    "en": "The game will end soon.",
+    "zh": "比赛很快就要结束了。"
+  },
+  "enemy": {
+    "en": "They were once enemies.",
+    "zh": "他们曾经是敌人。"
+  },
+  "energy": {
+    "en": "Eat well for more energy.",
+    "zh": "吃好才有精力。"
+  },
+  "engineer": {
+    "en": "My uncle is an engineer.",
+    "zh": "我叔叔是工程师。"
+  },
+  "enter": {
+    "en": "Enter the room quietly.",
+    "zh": "安静地进房间。"
+  },
+  "environment": {
+    "en": "Keep our environment clean.",
+    "zh": "保持环境清洁。"
+  },
+  "especially": {
+    "en": "I like fruit, especially apples.",
+    "zh": "我喜欢水果，尤其是苹果。"
+  },
+  "ever": {
+    "en": "Have you ever been there?",
+    "zh": "你去过那里吗？"
+  },
+  "everybody": {
+    "en": "Everybody is here now.",
+    "zh": "大家现在都到了。"
+  },
+  "everyday": {
+    "en": "These are everyday problems.",
+    "zh": "这些是日常问题。"
+  },
+  "everywhere": {
+    "en": "Flowers are everywhere.",
+    "zh": "到处都有花。"
+  },
+  "examination": {
+    "en": "We have an examination next week.",
+    "zh": "我们下周有考试。"
+  },
+  "examine": {
+    "en": "The doctor will examine you.",
+    "zh": "医生会给你检查。"
+  },
+  "excite": {
+    "en": "The news will excite him.",
+    "zh": "这消息会让他兴奋。"
+  },
+  "expect": {
+    "en": "I expect good news.",
+    "zh": "我期待好消息。"
+  },
+  "experience": {
+    "en": "It was a good experience.",
+    "zh": "那是一次很好的经历。"
+  },
+  "experiment": {
+    "en": "We did a science experiment.",
+    "zh": "我们做了一个科学实验。"
+  },
+  "explain": {
+    "en": "Can you explain this word?",
+    "zh": "你能解释这个词吗？"
+  },
+  "express": {
+    "en": "Please express your ideas clearly.",
+    "zh": "请清楚地表达你的想法。"
+  },
+  "fair": {
+    "en": "That is not fair to us.",
+    "zh": "这对我们不公平。"
+  },
+  "fan": {
+    "en": "I am a football fan.",
+    "zh": "我是足球迷。"
+  },
+  "fantastic": {
+    "en": "Your idea is fantastic.",
+    "zh": "你的想法太棒了。"
+  },
+  "favourite": {
+    "en": "Chocolate is my favourite.",
+    "zh": "巧克力是我最喜欢的。"
+  },
+  "february": {
+    "en": "February is very short.",
+    "zh": "二月很短。"
+  },
+  "feed": {
+    "en": "Don't forget to feed the fish.",
+    "zh": "别忘了喂鱼。"
+  },
+  "feeling": {
+    "en": "I have a good feeling.",
+    "zh": "我感觉很好。"
+  },
+  "festival": {
+    "en": "Spring Festival is important.",
+    "zh": "春节很重要。"
+  },
+  "fetch": {
+    "en": "Fetch me a glass of water.",
+    "zh": "给我拿杯水来。"
+  },
+  "field": {
+    "en": "Cows are in the field.",
+    "zh": "牛在田里。"
+  },
+  "fifteen": {
+    "en": "Fifteen minus five is ten.",
+    "zh": "十五减五等于十。"
+  },
+  "fifth": {
+    "en": "May is the fifth month.",
+    "zh": "五月是第五个月。"
+  },
+  "fifty": {
+    "en": "My grandpa is fifty.",
+    "zh": "我爷爷五十岁。"
+  },
+  "fight": {
+    "en": "Do not fight with your brother.",
+    "zh": "不要和你弟弟打架。"
+  },
+  "fill": {
+    "en": "Fill the cup with water.",
+    "zh": "把杯子装满水。"
+  },
+  "final": {
+    "en": "We have a final exam tomorrow.",
+    "zh": "我们明天有期末考试。"
+  },
+  "finish": {
+    "en": "Please finish your homework.",
+    "zh": "请完成你的作业。"
+  },
+  "fire": {
+    "en": "Do not play with fire.",
+    "zh": "不要玩火。"
+  },
+  "fisherman": {
+    "en": "The fisherman caught a fish.",
+    "zh": "渔夫捕到了鱼。"
+  },
+  "fit": {
+    "en": "These shoes fit me well.",
+    "zh": "这双鞋我穿很合脚。"
+  },
+  "five": {
+    "en": "There are five apples.",
+    "zh": "有五个苹果。"
+  },
+  "fix": {
+    "en": "Can you fix my bike?",
+    "zh": "你能修我的自行车吗？"
+  },
+  "flag": {
+    "en": "Raise the national flag.",
+    "zh": "升起国旗。"
+  },
+  "flat": {
+    "en": "The land here is flat.",
+    "zh": "这里的地势很平坦。"
+  },
+  "floor": {
+    "en": "My room is on the third floor.",
+    "zh": "我的房间在三楼。"
+  },
+  "flu": {
+    "en": "She is in bed with flu.",
+    "zh": "她因流感卧床休息。"
+  },
+  "follow": {
+    "en": "Follow me, please.",
+    "zh": "请跟着我。"
+  },
+  "force": {
+    "en": "Push with more force.",
+    "zh": "用更大的力推。"
+  },
+  "foreign": {
+    "en": "She speaks a foreign language.",
+    "zh": "她说一门外语。"
+  },
+  "foreigner": {
+    "en": "The foreigner asked for help.",
+    "zh": "那位外国人求助。"
+  },
+  "fork": {
+    "en": "Use a fork to eat.",
+    "zh": "用餐叉吃饭。"
+  },
+  "form": {
+    "en": "Fill in this form, please.",
+    "zh": "请填写这张表格。"
+  },
+  "forty": {
+    "en": "Forty students passed the test.",
+    "zh": "四十名学生通过了测验。"
+  },
+  "forward": {
+    "en": "Move forward, please.",
+    "zh": "请往前走。"
+  },
+  "four": {
+    "en": "I have four books.",
+    "zh": "我有四本书。"
+  },
+  "fourteen": {
+    "en": "Fourteen students are absent.",
+    "zh": "十四名学生缺席。"
+  },
+  "fourth": {
+    "en": "Today is the fourth of May.",
+    "zh": "今天是五月四日。"
+  },
+  "fox": {
+    "en": "The fox is very clever.",
+    "zh": "狐狸很聪明。"
+  },
+  "freeze": {
+    "en": "Water will freeze in winter.",
+    "zh": "水在冬天会结冰。"
+  },
+  "friday": {
+    "en": "Friday is my favourite day.",
+    "zh": "星期五是我最喜欢的日子。"
+  },
+  "fridge": {
+    "en": "Milk is in the fridge.",
+    "zh": "牛奶在冰箱里。"
+  },
+  "frog": {
+    "en": "The frog jumps into water.",
+    "zh": "青蛙跳进水里。"
+  },
+  "front": {
+    "en": "Stand in front of the class.",
+    "zh": "站到全班同学前面。"
+  },
+  "fun": {
+    "en": "We had fun today.",
+    "zh": "我们今天玩得很开心。"
+  },
+  "furniture": {
+    "en": "We bought new furniture.",
+    "zh": "我们买了新家具。"
+  },
+  "gate": {
+    "en": "Close the gate, please.",
+    "zh": "请把大门关上。"
+  },
+  "general": {
+    "en": "In general, I like school.",
+    "zh": "总的来说，我喜欢学校。"
+  },
+  "gentleman": {
+    "en": "He is a true gentleman.",
+    "zh": "他是个真正的绅士。"
+  },
+  "geography": {
+    "en": "We study geography on Monday.",
+    "zh": "我们周一学地理。"
+  },
+  "gesture": {
+    "en": "He made a friendly gesture.",
+    "zh": "他做了一个友好的手势。"
+  },
+  "glove": {
+    "en": "Wear gloves in winter.",
+    "zh": "冬天戴手套。"
+  },
+  "goat": {
+    "en": "The goat climbed the hill.",
+    "zh": "山羊爬上了小山。"
+  },
+  "god": {
+    "en": "Many people believe in God.",
+    "zh": "许多人相信上帝。"
+  },
+  "gold": {
+    "en": "The ring is made of gold.",
+    "zh": "这枚戒指是金子做的。"
+  },
+  "golden": {
+    "en": "She has golden hair.",
+    "zh": "她有一头金发。"
+  },
+  "goose": {
+    "en": "The goose swims in the pond.",
+    "zh": "鹅在池塘里游。"
+  },
+  "government": {
+    "en": "The government helps people.",
+    "zh": "政府帮助人民。"
+  },
+  "grandchild": {
+    "en": "She has one grandchild.",
+    "zh": "她有一个孙辈。"
+  },
+  "granddaughter": {
+    "en": "Her granddaughter is cute.",
+    "zh": "她的孙女很可爱。"
+  },
+  "grandma": {
+    "en": "Grandma tells me stories.",
+    "zh": "奶奶给我讲故事。"
+  },
+  "grandparent": {
+    "en": "I visit my grandparent often.",
+    "zh": "我常去看望祖父母。"
+  },
+  "grandson": {
+    "en": "His grandson is five.",
+    "zh": "他的孙子五岁了。"
+  },
+  "granny": {
+    "en": "Granny lives with us.",
+    "zh": "奶奶和我们住在一起。"
+  },
+  "grape": {
+    "en": "These grapes are sweet.",
+    "zh": "这些葡萄很甜。"
+  },
+  "grass": {
+    "en": "Don't walk on the grass.",
+    "zh": "勿践踏草地。"
+  },
+  "greeting": {
+    "en": "Say a greeting to guests.",
+    "zh": "向客人问好。"
+  },
+  "ground": {
+    "en": "The ball is on the ground.",
+    "zh": "球在地上。"
+  },
+  "group": {
+    "en": "We work in a group.",
+    "zh": "我们分组工作。"
+  },
+  "guard": {
+    "en": "The guard stands at the gate.",
+    "zh": "卫兵站在大门口。"
+  },
+  "guess": {
+    "en": "Can you guess the answer?",
+    "zh": "你能猜出答案吗？"
+  },
+  "guest": {
+    "en": "We have a guest tonight.",
+    "zh": "今晚我们有客人。"
+  },
+  "guitar": {
+    "en": "He plays the guitar.",
+    "zh": "他弹吉他。"
+  },
+  "gun": {
+    "en": "Police carry a gun.",
+    "zh": "警察带枪。"
+  },
+  "gym": {
+    "en": "We have PE in the gym.",
+    "zh": "我们在体育馆上体育课。"
+  },
+  "gymnasium": {
+    "en": "We exercise in the gymnasium.",
+    "zh": "我们在体育馆锻炼。"
+  },
+  "half": {
+    "en": "I ate half the apple.",
+    "zh": "我吃了半个苹果。"
+  },
+  "hall": {
+    "en": "Wait in the hall.",
+    "zh": "在大厅里等。"
+  },
+  "ham": {
+    "en": "I like ham sandwiches.",
+    "zh": "我喜欢火腿三明治。"
+  },
+  "hamburger": {
+    "en": "I ordered a hamburger.",
+    "zh": "我点了一个汉堡。"
+  },
+  "handbag": {
+    "en": "She carried a small handbag.",
+    "zh": "她拿着一个小手提包。"
+  },
+  "handsome": {
+    "en": "He is a handsome boy.",
+    "zh": "他是个英俊的男孩。"
+  },
+  "handwriting": {
+    "en": "Your handwriting is neat.",
+    "zh": "你的笔迹很工整。"
+  },
+  "hang": {
+    "en": "Hang your coat on the hook.",
+    "zh": "把外套挂在钩子上。"
+  },
+  "hardly": {
+    "en": "I hardly know him.",
+    "zh": "我几乎不认识他。"
+  },
+  "hat": {
+    "en": "He wears a black hat.",
+    "zh": "他戴着一顶黑帽子。"
+  },
+  "heat": {
+    "en": "The heat makes me thirsty.",
+    "zh": "天热让我口渴。"
+  },
+  "heaven": {
+    "en": "The sky looks like heaven.",
+    "zh": "天空美得像天堂。"
+  },
+  "height": {
+    "en": "What is your height?",
+    "zh": "你的身高是多少？"
+  },
+  "helpful": {
+    "en": "You are very helpful.",
+    "zh": "你很有帮助。"
+  },
+  "hen": {
+    "en": "The hen laid an egg.",
+    "zh": "母鸡下了一个蛋。"
+  },
+  "hers": {
+    "en": "The red bag is hers.",
+    "zh": "红色的包是她的。"
+  },
+  "herself": {
+    "en": "She made it herself.",
+    "zh": "她自己做的。"
+  },
+  "hide": {
+    "en": "The cat likes to hide.",
+    "zh": "猫喜欢躲起来。"
+  },
+  "hill": {
+    "en": "We climb the hill.",
+    "zh": "我们爬这座小山。"
+  },
+  "himself": {
+    "en": "He did it himself.",
+    "zh": "他自己做的。"
+  },
+  "hit": {
+    "en": "The ball hit the wall.",
+    "zh": "球打中了墙。"
+  },
+  "hold": {
+    "en": "Hold my hand, please.",
+    "zh": "请握住我的手。"
+  },
+  "hole": {
+    "en": "There is a hole in my sock.",
+    "zh": "我的袜子有个洞。"
+  },
+  "hometown": {
+    "en": "Shanghai is my hometown.",
+    "zh": "上海是我的家乡。"
+  },
+  "honour": {
+    "en": "It is an honour to meet you.",
+    "zh": "见到您是荣幸。"
+  },
+  "horse": {
+    "en": "The horse runs on the field.",
+    "zh": "马在田野上奔跑。"
+  },
+  "housework": {
+    "en": "I help with housework.",
+    "zh": "我帮忙做家务。"
+  },
+  "huge": {
+    "en": "The elephant is huge.",
+    "zh": "这头大象非常大。"
+  },
+  "human": {
+    "en": "Every human needs water.",
+    "zh": "每个人都需要水。"
+  },
+  "humorous": {
+    "en": "He is a humorous man.",
+    "zh": "他是个风趣的人。"
+  },
+  "hundred": {
+    "en": "One hundred students came.",
+    "zh": "一百名学生来了。"
+  },
+  "ice": {
+    "en": "The drink has ice in it.",
+    "zh": "饮料里加了冰。"
+  },
+  "ice cream": {
+    "en": "I want some ice cream.",
+    "zh": "我想要点冰淇淋。"
+  },
+  "imagine": {
+    "en": "Can you imagine life on Mars?",
+    "zh": "你能想象火星上的生活吗？"
+  },
+  "immediately": {
+    "en": "Come here immediately, please.",
+    "zh": "请马上过来。"
+  },
+  "improve": {
+    "en": "Practice can improve your English.",
+    "zh": "练习能提高你的英语。"
+  },
+  "inch": {
+    "en": "The fish is ten inches long.",
+    "zh": "这条鱼十英寸长。"
+  },
+  "include": {
+    "en": "The price includes breakfast.",
+    "zh": "价格包括早餐。"
+  },
+  "increase": {
+    "en": "We increase our effort.",
+    "zh": "我们加大努力。"
+  },
+  "industry": {
+    "en": "Shanghai has a big industry.",
+    "zh": "上海工业发达。"
+  },
+  "influence": {
+    "en": "Parents influence their children.",
+    "zh": "父母会影响孩子。"
+  },
+  "ink": {
+    "en": "The ink is blue.",
+    "zh": "墨水是蓝色的。"
+  },
+  "insist": {
+    "en": "I insist on telling the truth.",
+    "zh": "我坚持要说实话。"
+  },
+  "instead": {
+    "en": "Drink water instead of cola.",
+    "zh": "喝水，不要喝可乐。"
+  },
+  "instruction": {
+    "en": "Read the instruction carefully.",
+    "zh": "仔细阅读说明。"
+  },
+  "intention": {
+    "en": "What is your intention?",
+    "zh": "你的意图是什么？"
+  },
+  "international": {
+    "en": "English is an international language.",
+    "zh": "英语是一门国际语言。"
+  },
+  "interview": {
+    "en": "She had a job interview today.",
+    "zh": "她今天有个工作面试。"
+  },
+  "introduce": {
+    "en": "Let me introduce my friend.",
+    "zh": "我来介绍我的朋友。"
+  },
+  "introduction": {
+    "en": "Let me make an introduction.",
+    "zh": "让我来介绍一下。"
+  },
+  "invent": {
+    "en": "Who invented the telephone?",
+    "zh": "谁发明了电话？"
+  },
+  "invention": {
+    "en": "The telephone is a great invention.",
+    "zh": "电话是一项伟大发明。"
+  },
+  "invite": {
+    "en": "I invite you to my party.",
+    "zh": "我邀请你来我的聚会。"
+  },
+  "iron": {
+    "en": "Pans are often made of iron.",
+    "zh": "平底锅常用铁制成。"
+  },
+  "island": {
+    "en": "We visited a small island.",
+    "zh": "我们参观了一座小岛。"
+  },
+  "itself": {
+    "en": "The door opened by itself.",
+    "zh": "门自己开了。"
+  },
+  "jacket": {
+    "en": "She bought a new jacket.",
+    "zh": "她买了一件新夹克。"
+  },
+  "january": {
+    "en": "January is the first month.",
+    "zh": "一月是第一个月。"
+  },
+  "jeans": {
+    "en": "He wears blue jeans.",
+    "zh": "他穿着蓝色牛仔裤。"
+  },
+  "joke": {
+    "en": "He told a funny joke.",
+    "zh": "他讲了个有趣的笑话。"
+  },
+  "joy": {
+    "en": "The news filled us with joy.",
+    "zh": "这消息让我们充满喜悦。"
+  },
+  "july": {
+    "en": "It is hot in July.",
+    "zh": "七月很热。"
+  },
+  "jump": {
+    "en": "The cat can jump high.",
+    "zh": "猫能跳得很高。"
+  },
+  "june": {
+    "en": "School ends in June.",
+    "zh": "六月学期结束。"
+  },
+  "keyboard": {
+    "en": "Type on the keyboard.",
+    "zh": "在键盘上打字。"
+  },
+  "kick": {
+    "en": "Don't kick the ball hard.",
+    "zh": "别用力踢球。"
+  },
+  "kill": {
+    "en": "Too much sun can kill plants.",
+    "zh": "烈日会晒死植物。"
+  },
+  "kilo": {
+    "en": "This bag weighs two kilos.",
+    "zh": "这袋重两公斤。"
+  },
+  "kilogram": {
+    "en": "The box is one kilogram.",
+    "zh": "这箱子一公斤重。"
+  },
+  "kilometre": {
+    "en": "It is five kilometres away.",
+    "zh": "有五公里远。"
+  },
+  "kiss": {
+    "en": "Mom gave me a kiss.",
+    "zh": "妈妈亲了我一下。"
+  },
+  "kite": {
+    "en": "We flew a kite in spring.",
+    "zh": "春天我们放了风筝。"
+  },
+  "knee": {
+    "en": "He hurt his knee playing football.",
+    "zh": "他踢球时膝盖受伤了。"
+  },
+  "knock": {
+    "en": "Knock on the door first.",
+    "zh": "先敲敲门。"
+  },
+  "knowledge": {
+    "en": "Reading gives us knowledge.",
+    "zh": "阅读给我们知识。"
+  },
+  "lab": {
+    "en": "We study in the lab.",
+    "zh": "我们在实验室学习。"
+  },
+  "laboratory": {
+    "en": "Meet me in the laboratory.",
+    "zh": "在实验室见我。"
+  },
+  "labour": {
+    "en": "Hard labour makes us tired.",
+    "zh": "辛苦的劳动使我们疲惫。"
+  },
+  "lady": {
+    "en": "The lady smiled at the child.",
+    "zh": "那位女士对孩子笑了笑。"
+  },
+  "lamb": {
+    "en": "The little lamb is white.",
+    "zh": "小羊是白色的。"
+  },
+  "lamp": {
+    "en": "Turn on the lamp.",
+    "zh": "打开灯。"
+  },
+  "land": {
+    "en": "China has much land.",
+    "zh": "中国土地辽阔。"
+  },
+  "large": {
+    "en": "This room is very large.",
+    "zh": "这个房间很大。"
+  },
+  "lay": {
+    "en": "Lay the book on the desk.",
+    "zh": "把书放在桌上。"
+  },
+  "lead": {
+    "en": "You lead, I will follow.",
+    "zh": "你带路，我跟着。"
+  },
+  "leader": {
+    "en": "He is our team leader.",
+    "zh": "他是我们队的队长。"
+  },
+  "leaf": {
+    "en": "A yellow leaf fell down.",
+    "zh": "一片黄叶落了下来。"
+  },
+  "least": {
+    "en": "At least try once.",
+    "zh": "至少试一次。"
+  },
+  "lemonade": {
+    "en": "I drank a glass of lemonade.",
+    "zh": "我喝了一杯柠檬水。"
+  },
+  "lend": {
+    "en": "Can you lend me ten yuan?",
+    "zh": "你能借我十元吗？"
+  },
+  "level": {
+    "en": "What is your English level?",
+    "zh": "你的英语水平怎么样？"
+  },
+  "license": {
+    "en": "You need a driver's license.",
+    "zh": "你需要驾驶执照。"
+  },
+  "lift": {
+    "en": "Can you lift this box?",
+    "zh": "你能举起这个箱子吗？"
+  },
+  "line": {
+    "en": "Draw a straight line.",
+    "zh": "画一条直线。"
+  },
+  "lion": {
+    "en": "The lion is strong.",
+    "zh": "狮子很强壮。"
+  },
+  "list": {
+    "en": "Make a list of books.",
+    "zh": "列一份书单。"
+  },
+  "litter": {
+    "en": "Don't litter in the park.",
+    "zh": "不要在公园里乱扔垃圾。"
+  },
+  "lively": {
+    "en": "The classroom is lively today.",
+    "zh": "今天课堂很活跃。"
+  },
+  "lock": {
+    "en": "Lock the door at night.",
+    "zh": "晚上把门锁上。"
+  },
+  "loud": {
+    "en": "Don't speak so loud.",
+    "zh": "别那么大声说话。"
+  },
+  "low": {
+    "en": "The price is very low.",
+    "zh": "价格很低。"
+  },
+  "machine": {
+    "en": "The washing machine is broken.",
+    "zh": "洗衣机坏了。"
+  },
+  "mad": {
+    "en": "Don't get mad at me.",
+    "zh": "别对我生气。"
+  },
+  "madam": {
+    "en": "Good morning, madam.",
+    "zh": "早上好，女士。"
+  },
+  "magazine": {
+    "en": "I read a fashion magazine.",
+    "zh": "我看了一本时尚杂志。"
+  },
+  "magic": {
+    "en": "The children love magic shows.",
+    "zh": "孩子们喜欢魔术表演。"
+  },
+  "mail": {
+    "en": "I got some mail today.",
+    "zh": "我今天收到一些邮件。"
+  },
+  "main": {
+    "en": "The main idea is simple.",
+    "zh": "主要意思很简单。"
+  },
+  "manage": {
+    "en": "I can manage the small shop.",
+    "zh": "我能管理这家小店。"
+  },
+  "march": {
+    "en": "We march on March eighth.",
+    "zh": "我们在三月八日游行。"
+  },
+  "marriage": {
+    "en": "Their marriage is happy.",
+    "zh": "他们的婚姻很幸福。"
+  },
+  "master": {
+    "en": "The dog obeyed its master.",
+    "zh": "狗听主人的话。"
+  },
+  "match": {
+    "en": "We watched a football match.",
+    "zh": "我们看了一场足球赛。"
+  },
+  "mathematics": {
+    "en": "I like mathematics.",
+    "zh": "我喜欢数学。"
+  },
+  "meal": {
+    "en": "We had a big meal together.",
+    "zh": "我们一起吃了一顿大餐。"
+  },
+  "medical": {
+    "en": "She needs medical help.",
+    "zh": "她需要医疗帮助。"
+  },
+  "meet": {
+    "en": "Nice to meet you.",
+    "zh": "很高兴认识你。"
+  },
+  "memory": {
+    "en": "I have a good memory.",
+    "zh": "我记忆力很好。"
+  },
+  "mend": {
+    "en": "Can you mend my bike?",
+    "zh": "你能修我的自行车吗？"
+  },
+  "mention": {
+    "en": "Don't mention it to anyone.",
+    "zh": "别对任何人提起这事。"
+  },
+  "metal": {
+    "en": "Iron is a kind of metal.",
+    "zh": "铁是一种金属。"
+  },
+  "method": {
+    "en": "This is a good study method.",
+    "zh": "这是个好的学习方法。"
+  },
+  "metre": {
+    "en": "The desk is one metre long.",
+    "zh": "桌子一米长。"
+  },
+  "middle": {
+    "en": "She sits in the middle.",
+    "zh": "她坐在中间。"
+  },
+  "might": {
+    "en": "It might rain today.",
+    "zh": "今天可能会下雨。"
+  },
+  "mile": {
+    "en": "We walked a mile home.",
+    "zh": "我们走了一英里回家。"
+  },
+  "mind": {
+    "en": "Do you mind the noise?",
+    "zh": "你介意这噪音吗？"
+  },
+  "mirror": {
+    "en": "Look in the mirror.",
+    "zh": "照照镜子。"
+  },
+  "model": {
+    "en": "This is a model plane.",
+    "zh": "这是一架模型飞机。"
+  },
+  "modern": {
+    "en": "This is a modern building.",
+    "zh": "这是一座现代建筑。"
+  },
+  "moment": {
+    "en": "Wait a moment, please.",
+    "zh": "请等一下。"
+  },
+  "monday": {
+    "en": "Classes begin on Monday.",
+    "zh": "星期一开始上课。"
+  },
+  "monitor": {
+    "en": "He is our class monitor.",
+    "zh": "他是我们班长。"
+  },
+  "monkey": {
+    "en": "The monkey likes bananas.",
+    "zh": "猴子喜欢香蕉。"
+  },
+  "month": {
+    "en": "Next month is July.",
+    "zh": "下个月是七月。"
+  },
+  "moon": {
+    "en": "The moon is bright tonight.",
+    "zh": "今晚月亮很亮。"
+  },
+  "motorcycle": {
+    "en": "He rides a motorcycle.",
+    "zh": "他骑摩托车。"
+  },
+  "mouse": {
+    "en": "A mouse ran under the table.",
+    "zh": "一只老鼠从桌下跑过。"
+  },
+  "murder": {
+    "en": "Murder is a terrible crime.",
+    "zh": "谋杀是可怕的罪行。"
+  },
+  "myself": {
+    "en": "I did it by myself.",
+    "zh": "我自己做的。"
+  },
+  "national": {
+    "en": "It is a national holiday.",
+    "zh": "今天是国定假日。"
+  },
+  "natural": {
+    "en": "It is natural to feel nervous.",
+    "zh": "紧张是自然的。"
+  },
+  "nature": {
+    "en": "We should protect nature.",
+    "zh": "我们应该保护大自然。"
+  },
+  "nearly": {
+    "en": "It is nearly eight o'clock.",
+    "zh": "快八点了。"
+  },
+  "neck": {
+    "en": "Wear a scarf around your neck.",
+    "zh": "脖子上围条围巾。"
+  },
+  "newspaper": {
+    "en": "My dad reads the newspaper.",
+    "zh": "我爸爸看报纸。"
+  },
+  "nine": {
+    "en": "There are nine boys here.",
+    "zh": "这里有九个男孩。"
+  },
+  "nineteen": {
+    "en": "Nineteen birds flew away.",
+    "zh": "十九只鸟飞走了。"
+  },
+  "ninety": {
+    "en": "My grandma is ninety.",
+    "zh": "我奶奶九十岁了。"
+  },
+  "ninth": {
+    "en": "Room nine is on the ninth floor.",
+    "zh": "九号房在九楼。"
+  },
+  "nobody": {
+    "en": "Nobody knows the answer.",
+    "zh": "没人知道答案。"
+  },
+  "nod": {
+    "en": "He nodded to say yes.",
+    "zh": "他点头表示同意。"
+  },
+  "noon": {
+    "en": "We eat lunch at noon.",
+    "zh": "我们中午吃午饭。"
+  },
+  "nor": {
+    "en": "He can't swim, nor can I.",
+    "zh": "他不会游泳，我也不会。"
+  },
+  "normal": {
+    "en": "This is quite normal.",
+    "zh": "这很正常。"
+  },
+  "north": {
+    "en": "Beijing is in the north.",
+    "zh": "北京在北方。"
+  },
+  "note": {
+    "en": "Take notes in class.",
+    "zh": "上课做笔记。"
+  },
+  "notebook": {
+    "en": "Open your notebook, please.",
+    "zh": "请打开笔记本。"
+  },
+  "notice": {
+    "en": "Did you see the notice on the wall?",
+    "zh": "你看到墙上的通知了吗？"
+  },
+  "november": {
+    "en": "November is often cold.",
+    "zh": "十一月常常很冷。"
+  },
+  "object": {
+    "en": "Don't throw hard objects.",
+    "zh": "不要扔硬东西。"
+  },
+  "ocean": {
+    "en": "The ocean is very big.",
+    "zh": "海洋非常大。"
+  },
+  "october": {
+    "en": "National Day is in October.",
+    "zh": "国庆节在十月。"
+  },
+  "off": {
+    "en": "Turn the light off.",
+    "zh": "把灯关掉。"
+  },
+  "offer": {
+    "en": "They offer free help.",
+    "zh": "他们提供免费帮助。"
+  },
+  "officer": {
+    "en": "The police officer helped us.",
+    "zh": "警察帮助了我们。"
+  },
+  "oil": {
+    "en": "Cook with a little oil.",
+    "zh": "用一点油做饭。"
+  },
+  "oneself": {
+    "en": "You should believe in oneself.",
+    "zh": "你应该相信自己。"
+  },
+  "operation": {
+    "en": "The operation was successful.",
+    "zh": "手术很成功。"
+  },
+  "ours": {
+    "en": "This house is ours.",
+    "zh": "这房子是我们的。"
+  },
+  "ourselves": {
+    "en": "We cooked dinner ourselves.",
+    "zh": "我们自己做了晚饭。"
+  },
+  "overcoat": {
+    "en": "Wear your overcoat in winter.",
+    "zh": "冬天穿上大衣。"
+  },
+  "owner": {
+    "en": "The owner of the dog smiled.",
+    "zh": "狗的主人笑了。"
+  },
+  "package": {
+    "en": "A package came for you.",
+    "zh": "有个包裹是给你的。"
+  },
+  "paint": {
+    "en": "We paint the wall white.",
+    "zh": "我们把墙刷成白色。"
+  },
+  "pair": {
+    "en": "I bought a pair of gloves.",
+    "zh": "我买了一副手套。"
+  },
+  "palace": {
+    "en": "The palace is beautiful.",
+    "zh": "宫殿很美。"
+  },
+  "pale": {
+    "en": "You look pale today.",
+    "zh": "你今天脸色苍白。"
+  },
+  "pancake": {
+    "en": "Mom made pancakes for breakfast.",
+    "zh": "妈妈早餐做了煎饼。"
+  },
+  "panda": {
+    "en": "The panda eats bamboo.",
+    "zh": "大熊猫吃竹子。"
+  },
+  "pardon": {
+    "en": "Pardon me, I am late.",
+    "zh": "对不起，我迟到了。"
+  },
+  "parent": {
+    "en": "A parent loves their child.",
+    "zh": "父母爱自己的孩子。"
+  },
+  "pass": {
+    "en": "Please pass the salt.",
+    "zh": "请把盐递过来。"
+  },
+  "passenger": {
+    "en": "The bus is full of passengers.",
+    "zh": "公共汽车上满是乘客。"
+  },
+  "passport": {
+    "en": "Show me your passport, please.",
+    "zh": "请出示护照。"
+  },
+  "path": {
+    "en": "Follow the path to the hill.",
+    "zh": "沿着小路到小山。"
+  },
+  "pear": {
+    "en": "The pear is juicy.",
+    "zh": "梨子很多汁。"
+  },
+  "penny": {
+    "en": "It costs one penny.",
+    "zh": "这要一便士。"
+  },
+  "percent": {
+    "en": "Fifty percent passed the exam.",
+    "zh": "百分之五十的人通过了考试。"
+  },
+  "period": {
+    "en": "We have a break period.",
+    "zh": "我们有一段休息时间。"
+  },
+  "personal": {
+    "en": "This is my personal diary.",
+    "zh": "这是我的私人日记。"
+  },
+  "pet": {
+    "en": "I have a pet cat.",
+    "zh": "我有一只宠物猫。"
+  },
+  "photograph": {
+    "en": "She took a photograph of me.",
+    "zh": "她给我拍了一张照片。"
+  },
+  "physics": {
+    "en": "Physics is not easy.",
+    "zh": "物理不容易。"
+  },
+  "piano": {
+    "en": "She plays the piano well.",
+    "zh": "她钢琴弹得很好。"
+  },
+  "pick": {
+    "en": "Pick a card from the box.",
+    "zh": "从盒子里抽一张牌。"
+  },
+  "picnic": {
+    "en": "We had a picnic in the park.",
+    "zh": "我们在公园野餐。"
+  },
+  "piece": {
+    "en": "Give me a piece of cake.",
+    "zh": "给我一块蛋糕。"
+  },
+  "pig": {
+    "en": "The pig is pink.",
+    "zh": "猪是粉色的。"
+  },
+  "pink": {
+    "en": "She likes pink flowers.",
+    "zh": "她喜欢粉色的花。"
+  },
+  "pioneer": {
+    "en": "He is a young pioneer.",
+    "zh": "他是少先队员。"
+  },
+  "pity": {
+    "en": "What a pity you can't come!",
+    "zh": "你不能来真遗憾！"
+  },
+  "plain": {
+    "en": "The answer is plain.",
+    "zh": "答案很明显。"
+  },
+  "plane": {
+    "en": "The plane landed safely.",
+    "zh": "飞机安全降落了。"
+  },
+  "planet": {
+    "en": "Earth is our home planet.",
+    "zh": "地球是我们居住的行星。"
+  },
+  "plant": {
+    "en": "Water the plant every day.",
+    "zh": "每天给植物浇水。"
+  },
+  "plastic": {
+    "en": "This bottle is made of plastic.",
+    "zh": "这个瓶子是塑料做的。"
+  },
+  "playground": {
+    "en": "Kids play on the playground.",
+    "zh": "孩子们在操场上玩。"
+  },
+  "pleasant": {
+    "en": "We had a pleasant trip.",
+    "zh": "我们旅途愉快。"
+  },
+  "pleasure": {
+    "en": "It's a pleasure to meet you.",
+    "zh": "很高兴见到你。"
+  },
+  "plenty": {
+    "en": "We have plenty of time.",
+    "zh": "我们有充足的时间。"
+  },
+  "pocket": {
+    "en": "Put the coin in your pocket.",
+    "zh": "把硬币放进口袋。"
+  },
+  "poem": {
+    "en": "He wrote a short poem.",
+    "zh": "他写了一首短诗。"
+  },
+  "point": {
+    "en": "That is a good point.",
+    "zh": "那是个好观点。"
+  },
+  "policy": {
+    "en": "School has a new policy.",
+    "zh": "学校有了新政策。"
+  },
+  "pond": {
+    "en": "Fish live in the pond.",
+    "zh": "鱼生活在池塘里。"
+  },
+  "pool": {
+    "en": "Kids swim in the pool.",
+    "zh": "孩子们在游泳池里游泳。"
+  },
+  "poor": {
+    "en": "He is a poor student.",
+    "zh": "他是个穷学生。"
+  },
+  "pop": {
+    "en": "I like pop music.",
+    "zh": "我喜欢流行音乐。"
+  },
+  "population": {
+    "en": "China has a large population.",
+    "zh": "中国人口很多。"
+  },
+  "pork": {
+    "en": "We had pork for lunch.",
+    "zh": "我们午饭吃了猪肉。"
+  },
+  "position": {
+    "en": "What is your position on the team?",
+    "zh": "你在队里是什么位置？"
+  },
+  "post": {
+    "en": "I will post the letter.",
+    "zh": "我会把信寄出去。"
+  },
+  "postcard": {
+    "en": "I sent you a postcard.",
+    "zh": "我给你寄了明信片。"
+  },
+  "postman": {
+    "en": "The postman brings letters.",
+    "zh": "邮递员送信来。"
+  },
+  "pound": {
+    "en": "This bag weighs one pound.",
+    "zh": "这个包重一磅。"
+  },
+  "practise": {
+    "en": "Practise English every day.",
+    "zh": "每天练习英语。"
+  },
+  "praise": {
+    "en": "The teacher praised her.",
+    "zh": "老师表扬了她。"
+  },
+  "prepare": {
+    "en": "Prepare for the test.",
+    "zh": "为考试做准备。"
+  },
+  "president": {
+    "en": "He is the class president.",
+    "zh": "他是班长。"
+  },
+  "pretty": {
+    "en": "The flowers are pretty.",
+    "zh": "花儿很漂亮。"
+  },
+  "prevent": {
+    "en": "Wash hands to prevent illness.",
+    "zh": "洗手可以预防疾病。"
+  },
+  "pride": {
+    "en": "She takes pride in her work.",
+    "zh": "她对自己的工作感到自豪。"
+  },
+  "primary": {
+    "en": "Math is a primary subject.",
+    "zh": "数学是主科。"
+  },
+  "print": {
+    "en": "Please print this file.",
+    "zh": "请打印这个文件。"
+  },
+  "prison": {
+    "en": "He went to prison for theft.",
+    "zh": "他因盗窃进了监狱。"
+  },
+  "prisoner": {
+    "en": "The prisoner escaped.",
+    "zh": "囚犯逃跑了。"
+  },
+  "private": {
+    "en": "This is a private letter.",
+    "zh": "这是一封私人信件。"
+  },
+  "prize": {
+    "en": "She won first prize.",
+    "zh": "她赢得了一等奖。"
+  },
+  "produce": {
+    "en": "Farms produce food for us.",
+    "zh": "农场为我们生产食物。"
+  },
+  "programme": {
+    "en": "What is on the programme tonight?",
+    "zh": "今晚节目单上有什么？"
+  },
+  "progress": {
+    "en": "You are making good progress.",
+    "zh": "你进步很大。"
+  },
+  "pronounce": {
+    "en": "How do you pronounce this word?",
+    "zh": "这个词怎么发音？"
+  },
+  "proper": {
+    "en": "Wear proper clothes.",
+    "zh": "穿合适的衣服。"
+  },
+  "protect": {
+    "en": "Wear a hat to protect your skin.",
+    "zh": "戴帽子保护皮肤。"
+  },
+  "prove": {
+    "en": "You must prove you are right.",
+    "zh": "你必须证明你是对的。"
+  },
+  "provide": {
+    "en": "Schools provide free lunch.",
+    "zh": "学校提供免费午餐。"
+  },
+  "public": {
+    "en": "The park is open to the public.",
+    "zh": "公园对公众开放。"
+  },
+  "pull": {
+    "en": "Pull the door open.",
+    "zh": "把门拉开。"
+  },
+  "punish": {
+    "en": "Cheating will be punished.",
+    "zh": "作弊会受到惩罚。"
+  },
+  "pupil": {
+    "en": "Every pupil must listen.",
+    "zh": "每个学生都要听。"
+  },
+  "purple": {
+    "en": "She likes purple grapes.",
+    "zh": "她喜欢紫色的葡萄。"
+  },
+  "purpose": {
+    "en": "What is the purpose of this?",
+    "zh": "这样做目的是什么？"
+  },
+  "purse": {
+    "en": "She lost her purse.",
+    "zh": "她丢了钱包。"
+  },
+  "push": {
+    "en": "Push the door to open it.",
+    "zh": "推开门。"
+  },
+  "quarter": {
+    "en": "It is a quarter past three.",
+    "zh": "现在三点一刻。"
+  },
+  "queen": {
+    "en": "The queen waved to people.",
+    "zh": "女王向人们挥手。"
+  },
+  "rabbit": {
+    "en": "The rabbit has long ears.",
+    "zh": "兔子耳朵很长。"
+  },
+  "race": {
+    "en": "They race to the finish line.",
+    "zh": "他们冲向终点。"
+  },
+  "radio": {
+    "en": "Turn on the radio, please.",
+    "zh": "请打开收音机。"
+  },
+  "railway": {
+    "en": "The railway station is near.",
+    "zh": "火车站很近。"
+  },
+  "raincoat": {
+    "en": "Take your raincoat today.",
+    "zh": "今天带上雨衣。"
+  },
+  "rainy": {
+    "en": "It is a rainy day.",
+    "zh": "今天下雨。"
+  },
+  "raise": {
+    "en": "Raise your hand, please.",
+    "zh": "请举手。"
+  },
+  "rapid": {
+    "en": "He made rapid progress.",
+    "zh": "他进步很快。"
+  },
+  "rat": {
+    "en": "A rat ran into the hole.",
+    "zh": "一只老鼠跑进了洞。"
+  },
+  "rather": {
+    "en": "I am rather tired today.",
+    "zh": "我今天有点累。"
+  },
+  "reach": {
+    "en": "We reach school at eight.",
+    "zh": "我们八点到学校。"
+  },
+  "real": {
+    "en": "This is a real problem.",
+    "zh": "这是一个真正的问题。"
+  },
+  "receive": {
+    "en": "I receive a letter today.",
+    "zh": "我今天收到一封信。"
+  },
+  "recent": {
+    "en": "This is recent news.",
+    "zh": "这是最近的新闻。"
+  },
+  "recite": {
+    "en": "Please recite the poem.",
+    "zh": "请背诵这首诗。"
+  },
+  "record": {
+    "en": "She broke the world record.",
+    "zh": "她打破了世界纪录。"
+  },
+  "recorder": {
+    "en": "Use the recorder in class.",
+    "zh": "上课用录音机。"
+  },
+  "refuse": {
+    "en": "I refuse to tell lies.",
+    "zh": "我拒绝说谎。"
+  },
+  "regard": {
+    "en": "I regard her as my friend.",
+    "zh": "我把她当作朋友。"
+  },
+  "regret": {
+    "en": "I regret my mistake.",
+    "zh": "我为错误感到后悔。"
+  },
+  "relation": {
+    "en": "We have a good relation.",
+    "zh": "我们关系很好。"
+  },
+  "relax": {
+    "en": "Sit down and relax.",
+    "zh": "坐下放松一下。"
+  },
+  "remain": {
+    "en": "Please remain seated.",
+    "zh": "请保持就座。"
+  },
+  "repair": {
+    "en": "He can repair the watch.",
+    "zh": "他能修这块表。"
+  },
+  "repeat": {
+    "en": "Please repeat the sentence.",
+    "zh": "请重复这个句子。"
+  },
+  "reply": {
+    "en": "Please reply soon.",
+    "zh": "请尽快回复。"
+  },
+  "report": {
+    "en": "Write a short report.",
+    "zh": "写一份简短的报告。"
+  },
+  "require": {
+    "en": "This job requires hard work.",
+    "zh": "这份工作需要努力。"
+  },
+  "research": {
+    "en": "We do research at school.",
+    "zh": "我们在学校做研究。"
+  },
+  "review": {
+    "en": "Let's review the lesson tonight.",
+    "zh": "今晚我们复习这一课。"
+  },
+  "rich": {
+    "en": "The rich man helped the school.",
+    "zh": "那个有钱人帮助了学校。"
+  },
+  "riddle": {
+    "en": "Can you answer this riddle?",
+    "zh": "你能猜这个谜语吗？"
+  },
+  "ring": {
+    "en": "The phone will ring soon.",
+    "zh": "电话很快会响。"
+  },
+  "rise": {
+    "en": "Prices rise every year.",
+    "zh": "物价每年上涨。"
+  },
+  "risk": {
+    "en": "Smoking is a health risk.",
+    "zh": "吸烟有害健康。"
+  },
+  "robot": {
+    "en": "The robot can talk.",
+    "zh": "这个机器人会说话。"
+  },
+  "rock": {
+    "en": "The rock is very hard.",
+    "zh": "这块岩石很硬。"
+  },
+  "role": {
+    "en": "She plays an important role.",
+    "zh": "她扮演重要角色。"
+  },
+  "rope": {
+    "en": "Tie it with a rope.",
+    "zh": "用绳子把它系紧。"
+  },
+  "rose": {
+    "en": "The rose smells sweet.",
+    "zh": "玫瑰闻起来很香。"
+  },
+  "round": {
+    "en": "The ball is round.",
+    "zh": "球是圆的。"
+  },
+  "row": {
+    "en": "Sit in the front row.",
+    "zh": "坐在前排。"
+  },
+  "rubber": {
+    "en": "May I borrow your rubber?",
+    "zh": "我能借你的橡皮吗？"
+  },
+  "rubbish": {
+    "en": "Put the rubbish in the bin.",
+    "zh": "把垃圾扔进垃圾桶。"
+  },
+  "ruler": {
+    "en": "The ruler is thirty centimetres.",
+    "zh": "这把尺三十厘米。"
+  },
+  "rush": {
+    "en": "Don't rush to school.",
+    "zh": "别匆忙去学校。"
+  },
+  "sail": {
+    "en": "We sail on the lake.",
+    "zh": "我们在湖上航行。"
+  },
+  "salad": {
+    "en": "I'd like a fruit salad.",
+    "zh": "我想要一份水果色拉。"
+  },
+  "sale": {
+    "en": "These shoes are on sale.",
+    "zh": "这些鞋正在打折。"
+  },
+  "salt": {
+    "en": "Add a little salt, please.",
+    "zh": "请加一点盐。"
+  },
+  "sand": {
+    "en": "Children play in the sand.",
+    "zh": "孩子们在沙子里玩。"
+  },
+  "sandwich": {
+    "en": "I ate a ham sandwich.",
+    "zh": "我吃了一个火腿三明治。"
+  },
+  "satisfy": {
+    "en": "Does it satisfy you?",
+    "zh": "这让你满意吗？"
+  },
+  "saturday": {
+    "en": "We play football on Saturday.",
+    "zh": "星期六我们踢足球。"
+  },
+  "sausage": {
+    "en": "We ate sausage for breakfast.",
+    "zh": "我们早餐吃了香肠。"
+  },
+  "scarf": {
+    "en": "Wear a warm scarf today.",
+    "zh": "今天戴条厚围巾。"
+  },
+  "screen": {
+    "en": "Don't sit too close to the screen.",
+    "zh": "别坐得离屏幕太近。"
+  },
+  "search": {
+    "en": "They search for the lost dog.",
+    "zh": "他们在找丢失的狗。"
+  },
+  "season": {
+    "en": "Spring is my favorite season.",
+    "zh": "春天是我最喜欢的季节。"
+  },
+  "secretary": {
+    "en": "She works as a secretary.",
+    "zh": "她做秘书工作。"
+  },
+  "seldom": {
+    "en": "I seldom eat fast food.",
+    "zh": "我很少吃快餐。"
+  },
+  "send": {
+    "en": "Please send me a message.",
+    "zh": "请给我发一条消息。"
+  },
+  "sense": {
+    "en": "Use your common sense.",
+    "zh": "用常识想一想。"
+  },
+  "separate": {
+    "en": "Please separate the books.",
+    "zh": "请把书分开。"
+  },
+  "september": {
+    "en": "September is the ninth month.",
+    "zh": "九月是第九个月。"
+  },
+  "servant": {
+    "en": "The servant cleaned the room.",
+    "zh": "仆人打扫了房间。"
+  },
+  "serve": {
+    "en": "Waiters serve food to guests.",
+    "zh": "服务员给客人上菜。"
+  },
+  "service": {
+    "en": "Thank you for your service.",
+    "zh": "谢谢你的服务。"
+  },
+  "set": {
+    "en": "Set the table for dinner.",
+    "zh": "摆好餐桌准备吃晚饭。"
+  },
+  "seven": {
+    "en": "A week has seven days.",
+    "zh": "一周有七天。"
+  },
+  "seventeen": {
+    "en": "There are seventeen apples.",
+    "zh": "有十七个苹果。"
+  },
+  "seventh": {
+    "en": "July is the seventh month.",
+    "zh": "七月是第七个月。"
+  },
+  "seventy": {
+    "en": "The speed limit is seventy.",
+    "zh": "限速是七十。"
+  },
+  "several": {
+    "en": "I have several friends.",
+    "zh": "我有几个朋友。"
+  },
+  "shake": {
+    "en": "Shake the bottle before you drink.",
+    "zh": "喝之前先摇一摇瓶子。"
+  },
+  "shall": {
+    "en": "We shall meet tomorrow.",
+    "zh": "我们明天见面。"
+  },
+  "shame": {
+    "en": "What a shame!",
+    "zh": "真可惜！"
+  },
+  "shape": {
+    "en": "What shape is the table?",
+    "zh": "桌子是什么形状？"
+  },
+  "share": {
+    "en": "Share the cake with friends.",
+    "zh": "和朋友分蛋糕。"
+  },
+  "sheep": {
+    "en": "The sheep eats grass.",
+    "zh": "羊吃草。"
+  },
+  "shelf": {
+    "en": "Put the book on the shelf.",
+    "zh": "把书放在架子上。"
+  },
+  "shine": {
+    "en": "The sun will shine tomorrow.",
+    "zh": "明天太阳会照耀。"
+  },
+  "ship": {
+    "en": "The big ship left the port.",
+    "zh": "大船离开了港口。"
+  },
+  "shirt": {
+    "en": "He wore a white shirt.",
+    "zh": "他穿了一件白衬衫。"
+  },
+  "shoe": {
+    "en": "I need a new pair of shoes.",
+    "zh": "我需要一双新鞋。"
+  },
+  "shoulder": {
+    "en": "My shoulder hurts a little.",
+    "zh": "我的肩膀有点疼。"
+  },
+  "shower": {
+    "en": "I take a shower every day.",
+    "zh": "我每天淋浴。"
+  },
+  "shut": {
+    "en": "Please shut the door quietly.",
+    "zh": "请轻轻关上门。"
+  },
+  "side": {
+    "en": "Sit on this side.",
+    "zh": "坐这一边。"
+  },
+  "sight": {
+    "en": "The sunset is a beautiful sight.",
+    "zh": "日落是美丽的景象。"
+  },
+  "silence": {
+    "en": "Please keep silence.",
+    "zh": "请保持安静。"
+  },
+  "silent": {
+    "en": "The room was silent.",
+    "zh": "房间里鸦雀无声。"
+  },
+  "silk": {
+    "en": "China is famous for silk.",
+    "zh": "中国以丝绸闻名。"
+  },
+  "silly": {
+    "en": "Don't be silly.",
+    "zh": "别犯傻。"
+  },
+  "silver": {
+    "en": "She wore a silver ring.",
+    "zh": "她戴着一枚银戒指。"
+  },
+  "similar": {
+    "en": "Our ideas are similar.",
+    "zh": "我们的想法相似。"
+  },
+  "single": {
+    "en": "I did not hear a single word.",
+    "zh": "我一个字也没听到。"
+  },
+  "sir": {
+    "en": "Yes, sir.",
+    "zh": "是的，先生。"
+  },
+  "situation": {
+    "en": "The situation is getting better.",
+    "zh": "情况正在好转。"
+  },
+  "six": {
+    "en": "I have six pencils.",
+    "zh": "我有六支铅笔。"
+  },
+  "sixteen": {
+    "en": "She is sixteen years old.",
+    "zh": "她十六岁了。"
+  },
+  "sixth": {
+    "en": "She lives on the sixth floor.",
+    "zh": "她住在六楼。"
+  },
+  "sixty": {
+    "en": "My grandpa is sixty.",
+    "zh": "我爷爷六十岁了。"
+  },
+  "size": {
+    "en": "What size shoes do you wear?",
+    "zh": "你穿多大号的鞋？"
+  },
+  "skate": {
+    "en": "They skate on the ice.",
+    "zh": "他们在冰上滑冰。"
+  },
+  "skill": {
+    "en": "Practice improves your skill.",
+    "zh": "练习能提高你的技能。"
+  },
+  "skirt": {
+    "en": "She wore a long skirt.",
+    "zh": "她穿着一条长裙。"
+  },
+  "sky": {
+    "en": "The sky is blue today.",
+    "zh": "今天天空很蓝。"
+  },
+  "sleepy": {
+    "en": "I feel sleepy after lunch.",
+    "zh": "午饭后我觉得困。"
+  },
+  "slow": {
+    "en": "The old bus is slow.",
+    "zh": "这辆旧公交车很慢。"
+  },
+  "smoke": {
+    "en": "Don't smoke here.",
+    "zh": "别在这里吸烟。"
+  },
+  "smooth": {
+    "en": "The table feels smooth.",
+    "zh": "桌子摸上去很光滑。"
+  },
+  "snake": {
+    "en": "I saw a snake in the zoo.",
+    "zh": "我在动物园看见一条蛇。"
+  },
+  "snow": {
+    "en": "It will snow tomorrow.",
+    "zh": "明天会下雪。"
+  },
+  "snowy": {
+    "en": "It was a snowy night.",
+    "zh": "那是一个雪夜。"
+  },
+  "soap": {
+    "en": "Wash your hands with soap.",
+    "zh": "用肥皂洗手。"
+  },
+  "social": {
+    "en": "We have a social studies class.",
+    "zh": "我们有社会课。"
+  },
+  "society": {
+    "en": "We live in a modern society.",
+    "zh": "我们生活在现代社会。"
+  },
+  "sofa": {
+    "en": "Sit on the sofa, please.",
+    "zh": "请坐在沙发上。"
+  },
+  "soft": {
+    "en": "The bed is soft and warm.",
+    "zh": "床又软又暖和。"
+  },
+  "solid": {
+    "en": "Ice is solid water.",
+    "zh": "冰是固态的水。"
+  },
+  "somebody": {
+    "en": "Somebody is at the door.",
+    "zh": "有人在门口。"
+  },
+  "somewhere": {
+    "en": "My keys are somewhere here.",
+    "zh": "我的钥匙在这附近。"
+  },
+  "sort": {
+    "en": "What sort of music do you like?",
+    "zh": "你喜欢哪种音乐？"
+  },
+  "sour": {
+    "en": "The lemon tastes sour.",
+    "zh": "柠檬尝起来很酸。"
+  },
+  "south": {
+    "en": "Guangzhou is in the south.",
+    "zh": "广州在南方。"
+  },
+  "southern": {
+    "en": "Guangzhou is a southern city.",
+    "zh": "广州是一座南方城市。"
+  },
+  "space": {
+    "en": "There is little space left.",
+    "zh": "剩下的空间很少。"
+  },
+  "spare": {
+    "en": "Do you have spare time?",
+    "zh": "你有空吗？"
+  },
+  "speaker": {
+    "en": "The speaker spoke clearly.",
+    "zh": "演讲者讲得很清楚。"
+  },
+  "speech": {
+    "en": "He gave a short speech.",
+    "zh": "他作了一个简短的演讲。"
+  },
+  "speed": {
+    "en": "The car moved at high speed.",
+    "zh": "汽车高速行驶。"
+  },
+  "spirit": {
+    "en": "Team spirit is very important.",
+    "zh": "团队精神很重要。"
+  },
+  "sport": {
+    "en": "Basketball is a popular sport.",
+    "zh": "篮球是一项受欢迎的运动。"
+  },
+  "spread": {
+    "en": "Don't spread rumors at school.",
+    "zh": "别在学校里传谣言。"
+  },
+  "square": {
+    "en": "Draw a square on the paper.",
+    "zh": "在纸上画一个正方形。"
+  },
+  "stamp": {
+    "en": "Put a stamp on the letter.",
+    "zh": "在信上贴邮票。"
+  },
+  "standard": {
+    "en": "This is the gold standard.",
+    "zh": "这是黄金标准。"
+  },
+  "star": {
+    "en": "I see a bright star.",
+    "zh": "我看到一颗明亮的星星。"
+  },
+  "state": {
+    "en": "New York is a state.",
+    "zh": "纽约是一个州。"
+  },
+  "steal": {
+    "en": "Do not steal other people's things.",
+    "zh": "不要偷别人的东西。"
+  },
+  "steel": {
+    "en": "The bridge is made of steel.",
+    "zh": "这座桥是钢制的。"
+  },
+  "step": {
+    "en": "Take one step at a time.",
+    "zh": "一步一步来。"
+  },
+  "stick": {
+    "en": "Don't stick gum on the desk.",
+    "zh": "别把口香糖粘在桌子上。"
+  },
+  "stomach": {
+    "en": "My stomach hurts.",
+    "zh": "我胃疼。"
+  },
+  "stone": {
+    "en": "He picked up a small stone.",
+    "zh": "他捡起一块小石头。"
+  },
+  "store": {
+    "en": "I buy milk at the store.",
+    "zh": "我在商店买牛奶。"
+  },
+  "storm": {
+    "en": "A storm is coming tonight.",
+    "zh": "今晚要来暴风雨。"
+  },
+  "strange": {
+    "en": "That is a strange noise.",
+    "zh": "那是奇怪的声音。"
+  },
+  "strawberry": {
+    "en": "I like strawberry ice cream.",
+    "zh": "我喜欢草莓冰淇淋。"
+  },
+  "stream": {
+    "en": "A stream runs by the village.",
+    "zh": "一条小溪流过村子。"
+  },
+  "stupid": {
+    "en": "That was a stupid mistake.",
+    "zh": "那是个愚蠢的错误。"
+  },
+  "succeed": {
+    "en": "I hope you succeed.",
+    "zh": "我希望你成功。"
+  },
+  "such": {
+    "en": "I have never seen such a dog.",
+    "zh": "我从没见过这样的狗。"
+  },
+  "sudden": {
+    "en": "There was a sudden noise.",
+    "zh": "突然传来一声响。"
+  },
+  "suggest": {
+    "en": "I suggest we leave early.",
+    "zh": "我建议我们早点走。"
+  },
+  "summer": {
+    "en": "Summer is very hot here.",
+    "zh": "这里的夏天很热。"
+  },
+  "sunday": {
+    "en": "We rest on Sunday.",
+    "zh": "星期天我们休息。"
+  },
+  "sunny": {
+    "en": "It is sunny today.",
+    "zh": "今天阳光充足。"
+  },
+  "supermarket": {
+    "en": "We shop at the supermarket.",
+    "zh": "我们在超市购物。"
+  },
+  "supper": {
+    "en": "We had supper at six.",
+    "zh": "我们六点吃晚饭。"
+  },
+  "supply": {
+    "en": "Schools supply books to students.",
+    "zh": "学校给学生发书本。"
+  },
+  "suppose": {
+    "en": "I suppose you are right.",
+    "zh": "我想你是对的。"
+  },
+  "surface": {
+    "en": "The table has a smooth surface.",
+    "zh": "这张桌子表面很光滑。"
+  },
+  "surprise": {
+    "en": "The gift was a big surprise.",
+    "zh": "这份礼物是个大惊喜。"
+  },
+  "sweater": {
+    "en": "Put on your sweater.",
+    "zh": "穿上你的毛衣。"
+  },
+  "sweep": {
+    "en": "Sweep the floor, please.",
+    "zh": "请扫地。"
+  },
+  "swimming": {
+    "en": "Swimming is good exercise.",
+    "zh": "游泳是很好的运动。"
+  },
+  "swing": {
+    "en": "The kids play on the swing.",
+    "zh": "孩子们在秋千上玩。"
+  },
+  "symbol": {
+    "en": "The dove is a symbol of peace.",
+    "zh": "鸽子是和平的象征。"
+  },
+  "t-shirt": {
+    "en": "He wore a blue T-shirt.",
+    "zh": "他穿了件蓝色T恤。"
+  },
+  "table": {
+    "en": "The book is on the table.",
+    "zh": "书在桌子上。"
+  },
+  "tail": {
+    "en": "The dog wagged its tail.",
+    "zh": "狗摇了摇尾巴。"
+  },
+  "tale": {
+    "en": "Grandma told us a tale.",
+    "zh": "奶奶给我们讲了一个故事。"
+  },
+  "tape": {
+    "en": "Stick the note with tape.",
+    "zh": "用胶带把便条贴好。"
+  },
+  "task": {
+    "en": "Finish the task on time.",
+    "zh": "按时完成任务。"
+  },
+  "taxi": {
+    "en": "Let's take a taxi.",
+    "zh": "我们打车吧。"
+  },
+  "technology": {
+    "en": "Technology changes our lives.",
+    "zh": "科技改变我们的生活。"
+  },
+  "telephone": {
+    "en": "The telephone is ringing.",
+    "zh": "电话在响。"
+  },
+  "television": {
+    "en": "We watch television at night.",
+    "zh": "我们晚上看电视。"
+  },
+  "temperature": {
+    "en": "The temperature is very high.",
+    "zh": "温度很高。"
+  },
+  "ten": {
+    "en": "I can count to ten.",
+    "zh": "我能数到十。"
+  },
+  "tennis": {
+    "en": "Do you play tennis?",
+    "zh": "你打网球吗？"
+  },
+  "tent": {
+    "en": "They slept in a tent.",
+    "zh": "他们睡在帐篷里。"
+  },
+  "tenth": {
+    "en": "She came in tenth place.",
+    "zh": "她得了第十名。"
+  },
+  "term": {
+    "en": "Learn new terms in science.",
+    "zh": "在科学课上学新术语。"
+  },
+  "theatre": {
+    "en": "We went to the theatre.",
+    "zh": "我们去了戏院。"
+  },
+  "themselves": {
+    "en": "They did it themselves.",
+    "zh": "他们自己做这件事。"
+  },
+  "thick": {
+    "en": "The book is very thick.",
+    "zh": "这本书很厚。"
+  },
+  "thirteen": {
+    "en": "Thirteen is my lucky number.",
+    "zh": "十三是我的幸运数字。"
+  },
+  "thirty": {
+    "en": "There are thirty students here.",
+    "zh": "这里有三十名学生。"
+  },
+  "thought": {
+    "en": "That is a good thought.",
+    "zh": "那是个好想法。"
+  },
+  "thousand": {
+    "en": "It costs two thousand yuan.",
+    "zh": "它要两千元。"
+  },
+  "thread": {
+    "en": "Use thread to sew it.",
+    "zh": "用线把它缝起来。"
+  },
+  "throw": {
+    "en": "Throw the ball to me.",
+    "zh": "把球扔给我。"
+  },
+  "thursday": {
+    "en": "Thursday comes after Wednesday.",
+    "zh": "星期四在星期三之后。"
+  },
+  "tidy": {
+    "en": "Keep your desk tidy.",
+    "zh": "保持书桌整洁。"
+  },
+  "tie": {
+    "en": "Tie your shoes before running.",
+    "zh": "跑步前先系好鞋带。"
+  },
+  "tiger": {
+    "en": "The tiger lives in the zoo.",
+    "zh": "老虎住在动物园。"
+  },
+  "till": {
+    "en": "Wait till tomorrow.",
+    "zh": "等到明天。"
+  },
+  "tiny": {
+    "en": "The baby has tiny hands.",
+    "zh": "宝宝的手很小。"
+  },
+  "toilet": {
+    "en": "Where is the toilet?",
+    "zh": "厕所在哪里？"
+  },
+  "ton": {
+    "en": "The truck carried two tons.",
+    "zh": "卡车运了两吨货。"
+  },
+  "tongue": {
+    "en": "The doctor looked at my tongue.",
+    "zh": "医生看了我的舌头。"
+  },
+  "tonight": {
+    "en": "We will study together tonight.",
+    "zh": "我们今晚一起学习。"
+  },
+  "tool": {
+    "en": "A hammer is a useful tool.",
+    "zh": "锤子是有用的工具。"
+  },
+  "toothbrush": {
+    "en": "Use your toothbrush every day.",
+    "zh": "每天都要用牙刷。"
+  },
+  "toothpaste": {
+    "en": "Squeeze some toothpaste on.",
+    "zh": "挤点牙膏。"
+  },
+  "top": {
+    "en": "Put the book on top.",
+    "zh": "把书放在最上面。"
+  },
+  "total": {
+    "en": "The total price is fifty yuan.",
+    "zh": "总价是五十元。"
+  },
+  "touch": {
+    "en": "Please do not touch the art.",
+    "zh": "请不要碰艺术品。"
+  },
+  "tour": {
+    "en": "We took a tour of the city.",
+    "zh": "我们游览了这座城市。"
+  },
+  "tourist": {
+    "en": "Many tourists visit Shanghai.",
+    "zh": "许多游客来上海。"
+  },
+  "towel": {
+    "en": "Dry your hands with a towel.",
+    "zh": "用毛巾擦干手。"
+  },
+  "tower": {
+    "en": "The tower is very tall.",
+    "zh": "这座塔很高。"
+  },
+  "toy": {
+    "en": "The child got a new toy.",
+    "zh": "孩子得到了一个新玩具。"
+  },
+  "trade": {
+    "en": "China does trade with many countries.",
+    "zh": "中国与许多国家贸易。"
+  },
+  "traditional": {
+    "en": "We eat traditional food.",
+    "zh": "我们吃传统食物。"
+  },
+  "traffic": {
+    "en": "The traffic is heavy today.",
+    "zh": "今天交通很拥堵。"
+  },
+  "translate": {
+    "en": "Can you translate this sentence?",
+    "zh": "你能翻译这个句子吗？"
+  },
+  "treasure": {
+    "en": "You are my treasure.",
+    "zh": "你是我的宝贝。"
+  },
+  "treatment": {
+    "en": "He needs medical treatment.",
+    "zh": "他需要治疗。"
+  },
+  "trousers": {
+    "en": "These trousers are too long.",
+    "zh": "这条裤子太长了。"
+  },
+  "truck": {
+    "en": "The truck is very big.",
+    "zh": "这辆卡车很大。"
+  },
+  "trust": {
+    "en": "I trust my parents.",
+    "zh": "我信任我的父母。"
+  },
+  "tuesday": {
+    "en": "I was born on a Tuesday.",
+    "zh": "我出生在星期二。"
+  },
+  "twelfth": {
+    "en": "December is the twelfth month.",
+    "zh": "十二月是第十二个月。"
+  },
+  "twelve": {
+    "en": "There are twelve months.",
+    "zh": "一年有十二个月。"
+  },
+  "twentieth": {
+    "en": "Today is the twentieth.",
+    "zh": "今天是二十号。"
+  },
+  "twenty": {
+    "en": "I am twenty years old.",
+    "zh": "我二十岁。"
+  },
+  "ugly": {
+    "en": "The building looks ugly.",
+    "zh": "那栋楼看起来很丑。"
+  },
+  "umbrella": {
+    "en": "Take an umbrella with you.",
+    "zh": "带上雨伞。"
+  },
+  "underground": {
+    "en": "We take the underground home.",
+    "zh": "我们乘地铁回家。"
+  },
+  "unit": {
+    "en": "A meter is a unit of length.",
+    "zh": "米是长度单位。"
+  },
+  "unless": {
+    "en": "You can't go unless you finish.",
+    "zh": "不完成作业不能走。"
+  },
+  "upon": {
+    "en": "Once upon a time…",
+    "zh": "从前……"
+  },
+  "upstairs": {
+    "en": "My room is upstairs.",
+    "zh": "我的房间在楼上。"
+  },
+  "used": {
+    "en": "This is a used book.",
+    "zh": "这是一本旧书。"
+  },
+  "vacation": {
+    "en": "We are on vacation.",
+    "zh": "我们在度假。"
+  },
+  "value": {
+    "en": "Honesty has great value.",
+    "zh": "诚实很有价值。"
+  },
+  "vehicle": {
+    "en": "Cars are common vehicles.",
+    "zh": "汽车是常见的交通工具。"
+  },
+  "victory": {
+    "en": "Our team won the victory.",
+    "zh": "我们队赢得了胜利。"
+  },
+  "video": {
+    "en": "We watched a funny video.",
+    "zh": "我们看了一个有趣的视频。"
+  },
+  "violin": {
+    "en": "She plays the violin well.",
+    "zh": "她小提琴拉得好。"
+  },
+  "volleyball": {
+    "en": "We play volleyball after school.",
+    "zh": "我们放学后打排球。"
+  },
+  "wall": {
+    "en": "There is a map on the wall.",
+    "zh": "墙上有一张地图。"
+  },
+  "warn": {
+    "en": "I warn you not to run.",
+    "zh": "我警告你别跑。"
+  },
+  "waste": {
+    "en": "Don't waste water.",
+    "zh": "别浪费水。"
+  },
+  "wealth": {
+    "en": "Health is better than wealth.",
+    "zh": "健康胜过财富。"
+  },
+  "wednesday": {
+    "en": "We have a test on Wednesday.",
+    "zh": "星期三我们测验。"
+  },
+  "weekday": {
+    "en": "I go to school on weekdays.",
+    "zh": "平日我去上学。"
+  },
+  "weekend": {
+    "en": "I rest at the weekend.",
+    "zh": "我周末休息。"
+  },
+  "weigh": {
+    "en": "How much do you weigh?",
+    "zh": "你体重多少？"
+  },
+  "weight": {
+    "en": "What is your weight?",
+    "zh": "你的体重是多少？"
+  },
+  "west": {
+    "en": "The sun sets in the west.",
+    "zh": "太阳从西边落下。"
+  },
+  "wet": {
+    "en": "My shoes are wet.",
+    "zh": "我的鞋湿了。"
+  },
+  "whale": {
+    "en": "The whale is very big.",
+    "zh": "鲸鱼很大。"
+  },
+  "whatever": {
+    "en": "Do whatever you like.",
+    "zh": "你想做什么就做什么。"
+  },
+  "wheat": {
+    "en": "Farmers grow wheat here.",
+    "zh": "农民在这里种小麦。"
+  },
+  "wheel": {
+    "en": "The car has four wheels.",
+    "zh": "这辆车有四个轮子。"
+  },
+  "whenever": {
+    "en": "Call me whenever you need help.",
+    "zh": "需要帮助时随时给我打电话。"
+  },
+  "whether": {
+    "en": "I do not know whether to go.",
+    "zh": "我不知道去不去。"
+  },
+  "whole": {
+    "en": "I ate the whole cake.",
+    "zh": "我把整个蛋糕都吃了。"
+  },
+  "whom": {
+    "en": "Whom did you call yesterday?",
+    "zh": "你昨天给谁打电话了？"
+  },
+  "whose": {
+    "en": "Whose book is this?",
+    "zh": "这是谁的书？"
+  },
+  "wide": {
+    "en": "The river is very wide.",
+    "zh": "这条河很宽。"
+  },
+  "wind": {
+    "en": "The wind is very strong.",
+    "zh": "风很大。"
+  },
+  "windy": {
+    "en": "It is windy outside.",
+    "zh": "外面风很大。"
+  },
+  "wine": {
+    "en": "Adults sometimes drink red wine.",
+    "zh": "大人有时喝红酒。"
+  },
+  "wing": {
+    "en": "The bird has a broken wing.",
+    "zh": "鸟儿的一只翅膀断了。"
+  },
+  "winner": {
+    "en": "She is the winner.",
+    "zh": "她是获胜者。"
+  },
+  "winter": {
+    "en": "It snows a lot in winter.",
+    "zh": "冬天雪下得很多。"
+  },
+  "wise": {
+    "en": "It is wise to save money.",
+    "zh": "存钱是明智的。"
+  },
+  "wolf": {
+    "en": "The wolf is dangerous.",
+    "zh": "狼很危险。"
+  },
+  "wonder": {
+    "en": "I wonder what time it is.",
+    "zh": "我想知道几点了。"
+  },
+  "wood": {
+    "en": "The chair is made of wood.",
+    "zh": "椅子是木头做的。"
+  },
+  "worth": {
+    "en": "This book is worth reading.",
+    "zh": "这本书值得一读。"
+  },
+  "wound": {
+    "en": "He had a wound on his leg.",
+    "zh": "他腿上有一道伤口。"
+  },
+  "x-ray": {
+    "en": "The doctor took an x-ray.",
+    "zh": "医生拍了X光片。"
+  },
+  "yard": {
+    "en": "The kids play in the yard.",
+    "zh": "孩子们在院子里玩。"
+  },
+  "yellow": {
+    "en": "The banana is yellow.",
+    "zh": "香蕉是黄色的。"
+  },
+  "yours": {
+    "en": "This pen is yours.",
+    "zh": "这支笔是你的。"
+  },
+  "yourself": {
+    "en": "You must do it yourself.",
+    "zh": "你必须自己做。"
+  },
+  "zebra": {
+    "en": "The zebra has black stripes.",
+    "zh": "斑马有黑色条纹。"
+  },
+  "zero": {
+    "en": "Ten minus ten is zero.",
+    "zh": "十减十等于零。"
+  }
+}

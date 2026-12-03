@@ -16,6 +16,7 @@ import json
 import re
 import sys
 from collections import OrderedDict
+from pathlib import Path
 
 # Shown first for polysemous or misleading dictionary entries.
 # Keys are lowercase except where noted; lookup is case-insensitive.
@@ -2092,6 +2093,31 @@ EXAMPLES["thanks"] = ("Thanks.", "谢谢。")
 EXAMPLES["ok"] = ("OK, let's go.", "好，我们走吧。")
 EXAMPLES["okay"] = ("Okay, I understand.", "好的，我明白了。")
 
+
+def load_extra_examples() -> None:
+    """Merge scripts/extra-examples.json into EXAMPLES without overwriting hand edits."""
+    path = Path(__file__).with_name("extra-examples.json")
+    if not path.exists():
+        return
+    raw = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(raw, dict):
+        raise SystemExit(f"extra-examples.json must be an object: {path}")
+    for key, value in raw.items():
+        if not isinstance(key, str) or not key:
+            raise SystemExit(f"bad extra-examples key: {key!r}")
+        if key in EXAMPLES:
+            continue
+        if not isinstance(value, dict):
+            raise SystemExit(f"bad extra-examples entry for {key}: {value!r}")
+        en = value.get("en")
+        zh = value.get("zh")
+        if not isinstance(en, str) or not en.strip() or not isinstance(zh, str) or not zh.strip():
+            raise SystemExit(f"extra-examples {key} needs non-empty en/zh")
+        EXAMPLES[key] = (en.strip(), zh.strip())
+
+
+load_extra_examples()
+
 DENY = (
     "装罐",
     "遗嘱",
@@ -2346,6 +2372,10 @@ def main() -> None:
     with_example = sum(1 for word in words if word.get("example"))
     with_phonetic = sum(1 for word in words if word.get("phonetic"))
     print(f"words {len(words)} examples {with_example} phonetics {with_phonetic}")
+    missing_examples = [word["id"] for word in words if not word.get("example")]
+    if missing_examples:
+        preview = ", ".join(missing_examples[:20])
+        raise SystemExit(f"missing examples for {len(missing_examples)} words: {preview}")
     print("--- head ---")
     for word in words[:12]:
         print(word["word"], word["phonetic"], " / ".join(word["meanings"]))
